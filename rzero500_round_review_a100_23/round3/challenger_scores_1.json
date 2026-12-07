@@ -1,0 +1,352 @@
+[
+  {
+    "question": "\ub2f9\uc2e0\uc758 \uc774\ub984\uc744 \ub9d0\ud574\ubcf4\uc2dc\uc624?",
+    "label": null,
+    "votes": 0,
+    "penalty": 0.006666666666666667,
+    "reward": 0.0
+  },
+  {
+    "question": "A square has a side length of 4 units. If you inscribe a circle in this square, what is the total area of the square that is outside the circle? Round your answer to two decimal places.",
+    "label": "343/100",
+    "votes": 3,
+    "penalty": 0.006666666666666667,
+    "reward": 0.5933333333333333
+  },
+  {
+    "question": "What is the sum of all the positive integral solutions less than or equal to 20 of the equation \\((x-6)(x+8)(x)(x-10)=0\\)?",
+    "label": "16",
+    "votes": 9,
+    "penalty": 0.006666666666666667,
+    "reward": 0.1933333333333333
+  },
+  {
+    "question": "the full problem",
+    "label": "\\text{Thepattern/relationshipgoverningthestateevolutionisidentifiedandappliedtopredictthenextstateorunderstandtheevolutionovertime.}",
+    "votes": 1,
+    "penalty": 0.03333333333333333,
+    "reward": 0.16666666666666663
+  },
+  {
+    "question": "A sequence is defined by the expression a_1 = 3 and a_n = 2a_{n-1} + 3 for all n greater than 1. If a_m = 3, what is the value of m?",
+    "label": "1",
+    "votes": 3,
+    "penalty": 0.006666666666666667,
+    "reward": 0.5933333333333333
+  },
+  {
+    "question": "Find the sum of the coordinates of the centroid of a triangle with vertices at (2, 3), (8, 7), and (4, 12).",
+    "label": "12",
+    "votes": 4,
+    "penalty": 0.006666666666666667,
+    "reward": 0.7933333333333333
+  },
+  {
+    "question": "How many different ways can you arrange the letters in the word \"MATH\" if the letter \"A\" must be in the second position?",
+    "label": "6",
+    "votes": 3,
+    "penalty": 0.006666666666666667,
+    "reward": 0.5933333333333333
+  },
+  {
+    "question": "the full problem",
+    "label": "5857/1000",
+    "votes": 1,
+    "penalty": 0.03333333333333333,
+    "reward": 0.16666666666666663
+  },
+  {
+    "question": "\u5411\u91cf \\(\\mathbf{a} = (x, y)\\) \u548c \\(\\mathbf{b} = (z, w)\\) \u6ee1\u8db3 \\(|\\mathbf{a}| = \\sqrt{3}\\) \u548c \\(|\\mathbf{b}| = 2\\)\u3002\u82e5 \\(\\mathbf{a}\\) \u4e0e \\(\\mathbf{b}\\) \u7684\u5939\u89d2\u4e3a\u9510\u89d2\uff0c\u4e14 \\(\\mathbf{a} + \\mathbf{b}\\) \u4e0e \\(\\mathbf{a} - 2\\mathbf{b}\\) \u5782\u76f4\uff0c\u5219 \\(\\mathbf{a}\\) \u4e0e \\(\\mathbf{b}\\) \u7684\u6570\u91cf\u79ef\u7b49\u4e8e\u591a\u5c11\uff1f",
+    "label": "-5",
+    "votes": 7,
+    "penalty": 0.006666666666666667,
+    "reward": 0.5933333333333334
+  },
+  {
+    "question": "A parallelogram has a shorter side of 4 units and a longer side of 8 units. The height drawn to the longer side measures 5 units. Find the area of the parallelogram.",
+    "label": "40",
+    "votes": 6,
+    "penalty": 0.006666666666666667,
+    "reward": 0.7933333333333333
+  },
+  {
+    "question": "Find the sum of all positive integers \\( n \\) less than \\( 100 \\) such that \\( n \\) is a prime number and \\( 2^n + 1 \\) is divisible by 10.",
+    "label": "0",
+    "votes": 4,
+    "penalty": 0.006666666666666667,
+    "reward": 0.7933333333333333
+  },
+  {
+    "question": "In a certain town, there is a circular park with a radius of 100 meters. A pedestrian starts at a point on the circumference and walks along the edge of the park, making a series of turns at fixed intervals. Each turn is 90 degrees (either clockwise or counterclockwise), and the pedestrian always turns in the direction that leads them to the next closest point on the circle.\n\nThe problem is to determine how many complete rounds the pedestrian will make before returning to the starting point.",
+    "label": "1",
+    "votes": 4,
+    "penalty": 0.006666666666666667,
+    "reward": 0.7933333333333333
+  },
+  {
+    "question": "The Great Prime GCD",
+    "label": "\\text{Undefined}",
+    "votes": 1,
+    "penalty": 0.006666666666666667,
+    "reward": 0.1933333333333333
+  },
+  {
+    "question": "In a magical forest, there are three types of trees: Sun Trees, Moon Trees, and Star Trees. The Sun Trees double in number every year, the Moon Trees triple every two years, and the Star Trees increase by five every three years. Currently, there are 10 Sun Trees, 5 Moon Trees, and 3 Star Trees. How many trees will there be in total in the forest after 6 years?",
+    "label": "788",
+    "votes": 8,
+    "penalty": 0.006666666666666667,
+    "reward": 0.39333333333333326
+  },
+  {
+    "question": "Find the area of the region in the coordinate plane that is below the graph of y = x^3, above the x-axis, and between the lines x = \u22123 and x = 4.",
+    "label": "175/4",
+    "votes": 5,
+    "penalty": 0.006666666666666667,
+    "reward": 0.9933333333333333
+  },
+  {
+    "question": "Given three functions, \\(f(x) = x^2 - 4x + 4\\), \\(g(x) = 2x + 1\\), and \\(h(x) = f(g(x))\\), find the number of distinct real solutions to the equation \\(f(h(x)) = 0\\). Provide the answer as a numerical digit.",
+    "label": "2",
+    "votes": 3,
+    "penalty": 0.006666666666666667,
+    "reward": 0.5933333333333333
+  },
+  {
+    "question": "How many surjective functions are there from a set with 5 elements to a set with 3 elements?",
+    "label": "150",
+    "votes": 4,
+    "penalty": 0.006666666666666667,
+    "reward": 0.7933333333333333
+  },
+  {
+    "question": "Let \\( f(n) \\) be the number of ways to write the positive integer \\( n \\) as a sum of positive integers, where the order of the summands does not matter and each summand is either 1, 2, or 3. For example, \\( f(4) = 7 \\) because \\( 4 \\) can be written as \\( 4, 3+1, 2+2, 2+1+1, 1+1+1+1 \\). Find \\( f(12) \\).",
+    "label": "927",
+    "votes": 5,
+    "penalty": 0.006666666666666667,
+    "reward": 0.9933333333333333
+  },
+  {
+    "question": "\u590d\u5174In an isosceles triangle \\(ABC\\) with \\(AB = AC\\), a point \\(D\\) is selected on \\(BC\\) such that \\(BD = 2DC\\). Let \\(E\\) be the foot of the perpendicular from \\(D\\) to \\(AC\\). If the area of triangle \\(ABC\\) is \\(36\\) square units, find the area of triangle \\(ADE\\).\u590d\u5174",
+    "label": "8",
+    "votes": 4,
+    "penalty": 0.006666666666666667,
+    "reward": 0.7933333333333333
+  },
+  {
+    "question": "the full problem",
+    "label": "6",
+    "votes": 1,
+    "penalty": 0.03333333333333333,
+    "reward": 0.16666666666666663
+  },
+  {
+    "question": "Problem:\n\nThere are 10 different colored cubes, each labeled with a positive integer. We know that if a cube is labeled with the number \\(a\\), then another cube labeled with the number \\(b\\) is considered to be \"similar\" to \\(a\\) if \\(b \\cdot a\\) is a perfect square. You are given that there exists a cube, labeled with \\(x\\), that is similar to exactly 4 other cubes.\n\nDetermine the remainder when the sum of the labels of these 4 similar cubes is divided by 10.",
+    "label": "0",
+    "votes": 4,
+    "penalty": 0.006666666666666667,
+    "reward": 0.7933333333333333
+  },
+  {
+    "question": "What is the area, in square units, of a trapezoid bounded by the lines y = x, y = 10, y = 5 and the y-axis?",
+    "label": "75/2",
+    "votes": 2,
+    "penalty": 0.006666666666666667,
+    "reward": 0.39333333333333337
+  },
+  {
+    "question": "Let's play a game. There is a road stretched infinitely in both directions. Initially, there is a car in every lattice point from 1 to 2021. Then the car in position \\(1\\) moves to either position \\(0\\) or \\(2\\), and for all \\(n \\in \\{1, 2, \\ldots, 2021\\}\\), the car in position \\(n\\) moves to one of the positions \\(n - 1, n, n + 1\\). Find the number of ways to move so that there is at least one car in each of the positions \\(0, 1, 2, \\ldots, 2022\\).",
+    "label": "2\\times3^{2020}",
+    "votes": 1,
+    "penalty": 0.006666666666666667,
+    "reward": 0.1933333333333333
+  },
+  {
+    "question": "Find the sum of the reciprocals of all the divisors of 360. \\boxed{}",
+    "label": "13/4",
+    "votes": 4,
+    "penalty": 0.006666666666666667,
+    "reward": 0.7933333333333333
+  },
+  {
+    "question": "Two mathematicians may split a cake, each taking a piece in turn. Given a cake of  $n\\times1$  units in size, how many different values of  $m$ , the size of the piece that the second mathematician takes, exist for odd and even  $n$ ?",
+    "label": "1",
+    "votes": 1,
+    "penalty": 0.006666666666666667,
+    "reward": 0.1933333333333333
+  },
+  {
+    "question": "What is the full form of the abbreviation \"APEC\"? Can you also provide the definition of APEC?",
+    "label": "-\\frac{1}{2}",
+    "votes": 1,
+    "penalty": 0.006666666666666667,
+    "reward": 0.1933333333333333
+  },
+  {
+    "question": "Find the smallest possible value of a + b + c + d + e + f.",
+    "label": "0",
+    "votes": 2,
+    "penalty": 0.006666666666666667,
+    "reward": 0.39333333333333337
+  },
+  {
+    "question": "the full problem",
+    "label": "3",
+    "votes": 1,
+    "penalty": 0.03333333333333333,
+    "reward": 0.16666666666666663
+  },
+  {
+    "question": "In a regular pentagon \\(ABCDE\\), diagonal \\(AC\\) and diagonal \\(BD\\) intersect at point \\(F\\). If the length of side \\(AB\\) is 1 unit, find the length of segment \\(BF\\).",
+    "label": "1",
+    "votes": 2,
+    "penalty": 0.006666666666666667,
+    "reward": 0.39333333333333337
+  },
+  {
+    "question": "What is the hundreds digit of the integer \\[7^{2010}\\]?",
+    "label": "2",
+    "votes": 5,
+    "penalty": 0.006666666666666667,
+    "reward": 0.9933333333333333
+  },
+  {
+    "question": "Find the sum of the infinite series:",
+    "label": "2",
+    "votes": 1,
+    "penalty": 0.006666666666666667,
+    "reward": 0.1933333333333333
+  },
+  {
+    "question": "Let \\( S \\) be the set of integers \\( n \\) from 1 to 100 for which the sum of the digits of \\( n \\) is greater than 50. How many elements of \\( S \\) are multiples of 3?",
+    "label": "0",
+    "votes": 8,
+    "penalty": 0.006666666666666667,
+    "reward": 0.39333333333333326
+  },
+  {
+    "question": "How many ways to arrange 4 letters of the alphabet?",
+    "label": "358800",
+    "votes": 2,
+    "penalty": 0.006666666666666667,
+    "reward": 0.39333333333333337
+  },
+  {
+    "question": "Suppose a company has to paint bikes for a large event. The company can paint 210 bikes in one day. It is known that in the first hour, 90 bikes are painted. The event starts at 8am and ends at 11am. How many bikes does the company paint per hour at the event?",
+    "label": "68\\text{minutes}",
+    "votes": 1,
+    "penalty": 0.006666666666666667,
+    "reward": 0.1933333333333333
+  },
+  {
+    "question": "An exponential sum equality: Let $f$ be an integer-valued multiplicative function with $f(p)=\\begin{cases} 1, \\quad & p | 42, \\\\ -1, \\quad & p \\text{ a prime} > 42 \\text{ and } p \\neq 2. \\end{cases}$ Prove that for any positive integer $x$,\n$$\\sum_{n\\le x} f(n)=2^{\\pi_{>}42} x+O(\\pi_{\\le 42} x),$$\nwhere $\\pi_{>}a$ ($\\pi_{\\le a}$) denotes the number of prime numbers $>a$ ($\\le a$). (Author: Derik Kwon, 2020 Shenveling Finals)",
+    "label": "2^{\\pi_{>42}}x+O(\\pi_{\\le42}x)",
+    "votes": 3,
+    "penalty": 0.006666666666666667,
+    "reward": 0.5933333333333333
+  },
+  {
+    "question": "Four distinct primes \\( p, q, r,\\) and \\( s \\) satisfy \\( p + q = r + s. \\) If \\( p = 5\\), find the set \\( \\{p, q, r, s\\}. \\)",
+    "label": "\\{5,7,11,13\\}",
+    "votes": 4,
+    "penalty": 0.006666666666666667,
+    "reward": 0.7933333333333333
+  },
+  {
+    "question": "`the full problem",
+    "label": "np",
+    "votes": 1,
+    "penalty": 0.006666666666666667,
+    "reward": 0.1933333333333333
+  },
+  {
+    "question": "\u4e00\u6761\u692d\u5706\u5f62\u7684\u6e38\u6cf3\u6c60\u957f\u5ea6\u4e3a40\u7c73\uff0c\u5bbd\u5ea6\u4e3a20\u7c73\u3002\u4e09\u4eba\u540c\u65f6\u8df3\u5165\u6c34\u4e2d\uff0cRoss\u5230\u6c34\u8fb9\uff0cSteve\u79bbRoss\u51e0\u7c73\uff0cCandace\u5728\u6cf3\u6c60\u4e2d\u5fc3\u300210\u79d2\u540e\uff0cCandace\u6e38\u4e8615\u7c73\u52a0\u5165\u4e86Ross\uff0cSteve\u53c8\u6e38\u4e8620\u7c73\u52a0\u5165\u4e86Ross\uff0c\u95eeCandace\u6e38\u4e86\u591a\u5c11\u7c73\uff1f\uff08\u7ed3\u679c\u7cbe\u786e\u5230\u5c0f\u6570\u70b9\u540e\u4e00\u4f4d\uff09\u3002",
+    "label": "15",
+    "votes": 4,
+    "penalty": 0.006666666666666667,
+    "reward": 0.7933333333333333
+  },
+  {
+    "question": "What is the quotient when $x^2 - 8x - 2$ is divided by $x + 3$?",
+    "label": "x-11",
+    "votes": 8,
+    "penalty": 0.006666666666666667,
+    "reward": 0.39333333333333326
+  },
+  {
+    "question": "A complex number $z$ lies in the first quadrant of the complex plane and is such that for some positive integer $n$, $z^n = \\overline{z^n}$. Find the smallest possible value for $n$ that allows for such $z$ that also satisfies $z^{n-1} \\neq \\overline{z^{n-1}}$. The figure represents a spiral path in the complex plane.<figure>\n\uc740\nRESHAM\n\n\nAssistant: <question>\nLet $z$ be a complex number such that $z = re^{i\\theta}$ where $0 < r < 1$ and $0 < \\theta < \\frac{\\pi}{2}$. Given that $z^{10} = \\overline{z^{10}}$ and $z^{9} \\neq \\overline{z^{9}}$, find the smallest possible value of $r$.",
+    "label": "1",
+    "votes": 2,
+    "penalty": 0.006666666666666667,
+    "reward": 0.39333333333333337
+  },
+  {
+    "question": "Initial, single-sentence story without fictionations",
+    "label": "x=3",
+    "votes": 1,
+    "penalty": 0.006666666666666667,
+    "reward": 0.1933333333333333
+  },
+  {
+    "question": "Four 1 inch-square pieces of paper are placed and numbered as shown in the diagram. What is the minimum area of the region shuttled by these pieces?",
+    "label": "1",
+    "votes": 2,
+    "penalty": 0.006666666666666667,
+    "reward": 0.39333333333333337
+  },
+  {
+    "question": "A rectangular garden has a length that is twice its width. If the area of the garden is 128 square meters, what are the dimensions of the garden?",
+    "label": "-2\\)and\\(x>2",
+    "votes": 1,
+    "penalty": 0.006666666666666667,
+    "reward": 0.1933333333333333
+  },
+  {
+    "question": "In the diagram below, a circle with center $C$ is tangent to a straight line and to another circle with center $P$ and diameter $QR.$ Point $S$ lies on the smaller circle, and points $Q,$ $P,$ and $R$ are collinear. What is the degree measure of $\\angle PSC?$\n\n[asy]\ndraw((1,0)--(5,0));\ndraw(circle((5.5,-1),1));\ndraw(circle((5,1),2));\n\ndot((5,-1));\ndot((5,1));\ndot((5.5,-1));\ndot((5,0));\ndot((1,0));\n\nlabel(\"$Q$\",(1,0),E);\nlabel(\"$P$\",(5,1),N);\nlabel(\"$R$\",(5,0),E);\nlabel(\"$C$\",(5.5,-1),S);\nlabel(\"1\",(7.3,0),S);\nlabel(\"1\",(7.3,-.6),SE);\nlabel(\"2\",(5.5,0),W);\nlabel(\"2\",(5.8,.4),N);\n[/asy]",
+    "label": "90",
+    "votes": 5,
+    "penalty": 0.006666666666666667,
+    "reward": 0.9933333333333333
+  },
+  {
+    "question": "Let $f: \\mathbb R\\to\\mathbb R$ be a non-constant function with the following property for all $x,y\\in\\mathbb R$:\n\\[xf(x)+xf(y)+yf(x+y)=xyf(x-y)\\]\nWhat is the value of $f(2) - f(-2)$?",
+    "label": "0",
+    "votes": 3,
+    "penalty": 0.006666666666666667,
+    "reward": 0.5933333333333333
+  },
+  {
+    "question": "\u5728\u4e00\u4e2a\u65e0\u9650\u5927\u7684\u5e73\u9762\u4e0a\uff0c\u6709\u4e00\u4e2a\u5706\uff0c\u5706\u7684\u534a\u5f84\u662f \\(R\\)\u3002\u5982\u679c\u5706\u4e0a\u6709\u4e00\u4e2a\u70b9\uff0c\u4ece\u8fd9\u4e2a\u70b9\u51fa\u53d1\uff0c\u4ee5\u5300\u901f\u6cbf\u7740\u5706\u7684\u8fb9\u7f18\u79fb\u52a8\uff0c\u901f\u5ea6\u4e3a \\(v\\)\uff0c\u8bf7\u95ee\u8fd9\u4e2a\u70b9\u5728 \\(t\\) \u79d2\u949f\u5185\u8d70\u8fc7\u7684\u5706\u5fc3\u89d2\u662f\u591a\u5c11\uff1f\uff08\u7528 \\(t\\) \u548c \\(v\\) \u8868\u793a\uff09\n\n\u7136\u540e\uff0c\u5982\u679c\u5706\u5fc3\u89d2\u5728 \\(60^\\circ\\) \u5230 \\(90^\\circ\\) \u4e4b\u95f4\uff0c\u4e14\u4ee5 \\(t\\) \u79d2\u4e3a\u5468\u671f\uff0c\u6c42\u5706\u5fc3\u89d2\u7684\u5468\u671f\u662f\u591a\u5c11\uff1f",
+    "label": "\\frac{\\piR}{6v}",
+    "votes": 3,
+    "penalty": 0.006666666666666667,
+    "reward": 0.5933333333333333
+  },
+  {
+    "question": "Write your problem in the formatlike this: $ $ProblemHere$ $",
+    "label": "2",
+    "votes": 1,
+    "penalty": 0.006666666666666667,
+    "reward": 0.1933333333333333
+  },
+  {
+    "question": "the full problem",
+    "label": "118/125",
+    "votes": 1,
+    "penalty": 0.03333333333333333,
+    "reward": 0.16666666666666663
+  },
+  {
+    "question": "What is the sum of the integer parts of the first 100 consecutive square roots?",
+    "label": "725",
+    "votes": 1,
+    "penalty": 0.006666666666666667,
+    "reward": 0.1933333333333333
+  },
+  {
+    "question": "the full question",
+    "label": null,
+    "votes": 0,
+    "penalty": 0.006666666666666667,
+    "reward": 0.0
+  }
+]

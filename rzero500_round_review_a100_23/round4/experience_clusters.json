@@ -1,0 +1,20 @@
+[
+  {
+    "inquiries": [
+      "candidate-251"
+    ],
+    "method": "nested_evaluation",
+    "experience": "For a composed function, evaluate the innermost input first and substitute the result into the outer function. Check each intermediate input is in its domain.",
+    "usable": true,
+    "representative_question": "Let \\( f(x) = \\frac{1}{x^2 + 1} \\). Define the function \\( g(x) = f(f(x)) \\). Evaluate \\( g(x) \\) at \\( x = \\frac{\\sqrt{3}}{3} \\) and simplify your answer."
+  },
+  {
+    "inquiries": [
+      "candidate-478"
+    ],
+    "method": "floor_ceiling",
+    "experience": "For floor and ceiling, locate the input between consecutive integers. Floor takes the lower bound and ceiling the upper bound. At an integer both return that integer.",
+    "usable": true,
+    "representative_question": "Find the number of distinct solutions to the equation \\( \\lfloor x \\rfloor = \\lceil -x \\rceil + \\frac{1}{2} \\), where \\( x \\) is a real number."
+  }
+]

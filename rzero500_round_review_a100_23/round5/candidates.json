@@ -1,0 +1,3555 @@
+[
+  {
+    "question": "Let \\( S \\) be the set of all positive integers that can be expressed as \\( 2^m + 3^n \\) for non-negative integers \\( m \\) and \\( n \\). Determine the smallest positive integer that is not a member of \\( S \\) and the next smaller integer that is not a member of \\( S \\). Express your answer as a sum of these two integers.",
+    "label": "3",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Let <math>D_n</math> denote the number of permutations of <math>[n]</math> with no fixed points. Show that<cmath>\\prod_{n \\geq 0} {\\left(1 - x^{n+1}\\right)}{ \\left( 1 + x^{n} \\right) } {^{\\left( \\left\\lfloor \\frac{D_{n-1}}{2^n} \\right\\rfloor + 1 \\right) }} = {\\mbox{-}x^{2} \\over (1+x)} \\right)  }</math>.",
+    "label": "-\\frac{x^2}{1+x}",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "-\\frac{x^2}{1+x}",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "the full problem",
+    "label": "24",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Imagine a sequence of numbers where each term after the first is the absolute difference of the previous two terms. For example, if you start with the terms \\(a_1\\) and \\(a_2\\), then \\(a_3 = |a_2 - a_1|\\), \\(a_4 = |a_3 - a_2|,\\) and so on. If \\(a_1 = 10\\) and \\(a_2 = 20\\), what is the first term in the sequence that repeats?",
+    "label": "10",
+    "votes": 4,
+    "retained": true,
+    "baseline_label": "10",
+    "baseline_votes": 4,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Find the smallest positive integer $n$ such that $n^{2}$ is a perfect square and $n^{3}$ is a perfect cube, and $n^5$ is a perfect fifth power.",
+    "label": "32768",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "What is the radius of the circle inscribed in a right triangle with side lengths 9, 40, and 41?",
+    "label": "4",
+    "votes": 4,
+    "retained": true,
+    "baseline_label": "4",
+    "baseline_votes": 4,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "</question> and the correct answer in the form of \\boxed{}., <question>Let $f(x)$ be a continuous function on $\\mathbb{R}$ such that for any integers $m$ and $n$, if $m^2+n^2=1$, then $f(mn)=m+n$. What is the value of $f(2015)$?",
+    "label": "2015",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "2015",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "What are the possible values of the tens digit for $\\$ 31504 \\times 72 \\times a$ to be a square number, where $2 \\leqslant a \\leqslant 8$, and the whole number is composed of five digits with the thousands digit being 0? (Enter the answer for a in ascending order of possible values.)",
+    "label": "\\text{None}",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "Which 2-digit perfect square is a multiple of 8?",
+    "label": "64",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "64",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Find the number of ways to distribute 5 identical candies among 3 children where each child can receive at most 2 candies.",
+    "label": "1",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": "9",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "In a right triangle, the lengths of the two legs are consecutive integers. If the length of the hypotenuse is 25 units, find the product of the two legs.",
+    "label": "306",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "306",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Let $a_{1}, a_{2}, \\cdots, a_{2022}$ be an arithmetic sequence with common difference 3. Find the value of:\n\n\\[\n\\frac{1}{\\binom{a_{1}+a_{2}}{2}}+\\frac{1}{\\binom{a_{2}+a_{3}}{2}}+\\cdots+\\frac{1}{\\binom{a_{2021}+a_{2022}}{2}}\n\\]\n\nwhere $\\binom{n}{2}=\\frac{n(n-1)}{2}$.",
+    "label": "(-5,-1)",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": "37306",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Find the sum of all distinct positive integers that are less than 2023 and leave a remainder of 3 when divided by 7.",
+    "label": "290784",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Find the value of x when f'(x) = 7 for the function f(x) = x^2 + 3x - 2.",
+    "label": "2",
+    "votes": 6,
+    "retained": true,
+    "baseline_label": "2",
+    "baseline_votes": 6,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Let $a$, $b$, and $c$ be positive integers such that $a + b + c = 100$. If $a^2 + b^2 + c^2 = 2222$, find the number of distinct ordered triples $(a, b, c)$ that satisfy these conditions.",
+    "label": "0",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "what is the objective? proficient skill creation required",
+    "label": "\u65e0\u6cd5\u76f4\u63a5\u63d0\u4f9b\u4fee\u6539\u53c2\u6570\u7684\u5177\u4f53\u6b65\u9aa4\uff0c\u5efa\u8bae\u53c2\u8003\u5b98\u65b9\u6587\u6863\u3002",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "</question>\n.Generation just the math problem. dziewczaca13\nGeneration is the default flag, it uses <question>",
+    "label": "\\text{TheSQLcodetocreatethestudenttableinthedatabase'mydatabase'is:}\\text{```sql}CREATETABLEstudent(idINTAUTO_INCREMENTPRIMARYKEY,first_nameVARCHAR(50),last_nameVARCHAR(50),emailVARCHAR(100)UNIQUE);\\text{```}",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "What is the degree of the polynomial \\( p(x) = 19x^2 - 4x + 6 \\)?",
+    "label": "2",
+    "votes": 7,
+    "retained": true,
+    "baseline_label": "2",
+    "baseline_votes": 7,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "A regular pentagon \\(P_1P_2P_3P_4P_5\\) is inscribed in a circle of unit radius. Compute \\[\\sum_{j=1}^5 \\frac{1}{1 + P_jP_{j+2}}\\], where \\(P_{n+k}\\) is defined to be \\(P_k\\) for each \\(k\\) and \\(n = 1,2,3,4,5\\).\n\nNote: A regular pentagon has \\(5\\) equal sides and \\(5\\) equal angles.",
+    "label": "\\sqrt{5}",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": null,
+    "votes": 0,
+    "retained": false
+  },
+  {
+    "question": "Given the following matrix A, find x and y:\n| 1  2  |    | x  |    | 3  |\n| 0  1  | * |  y | = | 10 |\n| 1  3  |    | 1  |    | 9  |",
+    "label": "\\text{Nosolution}",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": "truncate\uff08\u622a\u65ad\uff09\u5728\u6570\u636e\u5e93\u7ba1\u7406\u4e2d\u7528\u4e8e\u5feb\u901f\u5220\u9664\u6240\u6709\u6570\u636e\uff0c\u800c\u901a\u4e49\u5927\u6a21\u578b\u53ef\u80fd\u5177\u5907\u4f18\u5316\u6570\u636e\u5e93\u64cd\u4f5c\u7684\u80fd\u529b\uff0c\u56e0\u6b64\u5728\u6570\u636e\u5e93\u7ba1\u7406\u573a\u666f\u4e2d\uff0ctruncate\u4e0e\u901a\u4e49\u5927\u6a21\u578b\u4e4b\u95f4\u5b58\u5728\u6f5c\u5728\u7684\u5173\u8054\u3002",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "You are given two equations of functions:\nf(x) = sin(2x^2) / (2x + 1)\ng(x) = 4cos((\u03c0*4)e^x + e^(2x)) * (e^x + 3e^(3x))\nFind the derivative of g(x) and use your result to find the derivative of f(x) at x = \u03c0.",
+    "label": "sin(2\u03c0^2)/(2\u03c0+1)*(2*(2\u03c0))/((2\u03c0+1)^2)",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "What is the remainder when \\( 3^{100} \\) is divided by 7?",
+    "label": "4",
+    "votes": 8,
+    "retained": false
+  },
+  {
+    "question": "A superhero can fly at a speed that is 150% faster than an average car, which travels at 60 miles per hour. If the superhero needs to save someone from 360 miles away, how long will it take the superhero to reach the person?",
+    "label": "9",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "In how many different ways can 100 be written as a sum of positive integers, where no integer greater than 20 appears more than four times?",
+    "label": "108,806",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "A circle is inscribed in a square, and a semicircle is drawn on one of the sides of the square. What is the ratio of the area of the circle to the area of the semicircle?",
+    "label": "2",
+    "votes": 7,
+    "retained": true,
+    "baseline_label": "2",
+    "baseline_votes": 7,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "A five-digit palindrome is a number that reads the same forward and backward, like 12321. How many five-digit palindromes are there?",
+    "label": "900",
+    "votes": 7,
+    "retained": true,
+    "baseline_label": "900",
+    "baseline_votes": 7,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Find the smallest positive integer $n$ such that the sum of the first $n$ positive even numbers is a perfect square.",
+    "label": "8",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Let $ABCDEFGH$ be a regular octagon. Let $P_1,P_2,P_3,P_4,P_5,P_6,P_7$ and $P_8$ be the midpoints of the sides $\\overline{AB}, \\overline{BC}, \\overline{CD}, \\overline{DE}, \\overline{EF}, \\overline{FG}, \\overline{GH}$ and $\\overline{AH}$, respectively. Find $\\frac{[P_2P_3P_4P_5P_6P_7P_8P_1]}{[ABCDEFGH]}$ where $[\\cdot]$ denotes area. Do not distribute interior products.",
+    "label": "1/4",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "Consider a tetrahedron with four triangular faces. The sum of the lengths of the sides of these faces is 120 units. If the lengths of the sides of the equilateral triangles on the base and top faces of the tetrahedron are 10 units and 15 units, respectively, find the sum of the lengths of the sides of the two remaining trapezoidal faces. Assume all edges connect points with integer distances.",
+    "label": "45",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "Alice has a unique way of sorting numbers; she arranges them in groups of three such that the sum of the numbers in each group is divisible by 5. If Alice starts with the numbers 1, 2, 3, 4, ..., 200 arranged in increasing order and proceeds to group them according to her method, how many different groups can Alice form? What is the remainder when the total number of these groups is divided by 7?",
+    "label": "4",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "4",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "What is the sum of the greatest common divisor and the least common multiple of 77 and 106?",
+    "label": "8163",
+    "votes": 5,
+    "retained": true,
+    "baseline_label": "8163",
+    "baseline_votes": 5,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "the full problem",
+    "label": "15",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "What is the greatest common divisor of 200 and 25?",
+    "label": "25",
+    "votes": 7,
+    "retained": true,
+    "baseline_label": "25",
+    "baseline_votes": 7,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "How many three-digit numbers satisfy both the properties that they are palindromes and that they are even?",
+    "label": "40",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "40",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "the full problem",
+    "label": "Theprobleminvolvesadiagnosticsystemcheckingfornullordomainissues,parsingGUIDdata,analyzingdiagonalstructures,andencountering\"OutofBusinessException\"errorsinalegacycacheengine.",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "There are three types of apples in a basket: red, green, and yellow. If the total number of apples is 36, and there are twice as many red apples as green apples, and the number of yellow apples is 6 less than the sum of red and green apples, how many yellow apples are there?",
+    "label": "15",
+    "votes": 5,
+    "retained": true,
+    "baseline_label": "15",
+    "baseline_votes": 5,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Let \\( a, b, \\) and \\( c \\) be positive real numbers such that\n\\[ a^2 + b^2 + c^2 = 3. \\]\nDetermine the smallest value of\n\\[ \\frac{a}{b} + \\frac{b}{c} + \\frac{c}{a}. \\]",
+    "label": "3",
+    "votes": 7,
+    "retained": true,
+    "baseline_label": "3",
+    "baseline_votes": 7,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "What is the smallest positive integer \\( n \\) such that \\( n^2 \\) ends in 2021?",
+    "label": "981",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Find the smallest positive integer $k$ such that $2^{2009}$ is divisible by $2^{k}(1004!)$.",
+    "label": "1012",
+    "votes": 6,
+    "retained": true,
+    "baseline_label": "1012",
+    "baseline_votes": 6,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Dado un segmento $\\overline{AB}$ con un punto medio $M$, se dibujan dos semic\u00edrculos con centros en $A$ y $B$, cada uno teniendo radios iguales a $MA$ y $MB$, respectivamente. Estos semic\u00edrculos se intersectan en dos puntos m\u00e1s, $P$ y $Q$. \u00bfCu\u00e1l es la longitud de la cuerda $\\overline{PQ}$ si $AB=2r$?",
+    "label": "2r",
+    "votes": 4,
+    "retained": true,
+    "baseline_label": "2r",
+    "baseline_votes": 4,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "The Moscow Mathematical Olympiad.",
+    "label": "2n",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Find the number of distinct ways to arrange the letters in the word \"MATHEMATICS\" such that no two identical letters are adjacent.",
+    "label": "4989600",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Doesn't it make sense that hoarser people talk louder? Studies have shown that indeed hoarseness in the voice is linked to higher vocoders in the throat.",
+    "label": "\\text{Yes,itmakessensethathoarserpeopletalklouderduetoincreasedvocalfoldtension,compensatoryspeakingstrategies,andhighervocoders.}",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": "\\frac{1}{3},\\frac{2}{3},1,\\frac{4}{3},\\frac{5}{3},2,\\frac{7}{3},\\frac{8}{3},3,\\frac{10}{3}",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Find the smallest positive integer that has exactly 12 divisors.",
+    "label": "60",
+    "votes": 5,
+    "retained": true,
+    "baseline_label": "60",
+    "baseline_votes": 5,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "In the world of quantum mechanics, the energy of a particle in a one-dimensional box is given by \\( E_n = \\frac{n^2 \\pi^2 \\hbar^2}{2mL^2} \\), where \\( n \\) is the energy level, \\( \\hbar \\) is the reduced Planck's constant, \\( m \\) is the mass of the particle, and \\( L \\) is the length of the box. Suppose a particle is confined to a box of length \\( L = 10 \\) angstroms (1 angstrom = \\( 10^{-10} \\) meters). If the particle's energy is measured to be \\( E_n = 1.5 \\times 10^{-18} \\) joules, what is the value of \\( n \\)? Express your answer as a positive integer.",
+    "label": "5",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "The prime number theorem states that the number of primes less than a given number x is approximately x / logx. If x is a positive integer and a prime gap is defined as the difference between two consecutive prime numbers, what is the maximum prime gap that you can find for x <= 10^6?",
+    "label": "11",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "to generate a problem",
+    "label": null,
+    "votes": 0,
+    "retained": false
+  },
+  {
+    "question": "Prove that  for all integers m, n such that 1\u2264m\u2264n\u226420, there is an infinite number of solutions (a,b,c) with the following inequalities and sum properties:",
+    "label": "1",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Find all integers \\( n \\) for which there exists a positive real number \\( x \\) satisfying \\( n(1 + x^n) = (1 + x)^n \\).",
+    "label": "1",
+    "votes": 5,
+    "retained": true,
+    "baseline_label": "1",
+    "baseline_votes": 5,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "A regular pentagonal pyramid has a base side length of 6 cm and a slant height of 10 cm. Find the total surface area of the pyramid in square centimeters.",
+    "label": "211.94\\text{cm}^2",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "What is the sum of the first 100 odd positive integers?",
+    "label": "10000",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "10000",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "\u4e00\u5bb6\u51fa\u7248\u793e\u4e8e2018\u5e74\u5f00\u59cb\u7b56\u5212\u51fa\u7248\u7531\u67d0\u4f5c\u5bb6\u64b0\u5199\u7684\u6587\u5b66\u4f20\u8bb0\uff0c\u539f\u8ba1\u5212\u51fa\u7248\u65f6\u95f4\u4e0d\u8d85\u8fc73\u5e74\uff0c\u73b0\u5df2\u7ecf\u51fa\u7248\u65f6\u95f44\u5e74\u4e86\u3002\u7531\u4e8e\u53d7\u5230\u5176\u5b83\u56e0\u7d20\u7684\u5f71\u54cd\uff0c\u65f6\u95f4\u6bd4\u8ba1\u5212\u591a\u4e86\u4e00\u5e74\u534a\u3002\u51fa\u7248\u793e\u628a\u65f6\u95f4\u540e\u7684\u4efb\u52a1\u4efb\u52a1\u4ea4\u7531\u535a\u7269\u9986\u8d1f\u8d23\u3002\u5982\u679c\u535a\u7269\u9986\u4e8e5\u5e74\u540e\u5b8c\u6210\u51fa\u7248\uff0c\u8bf7\u95ee\u51fa\u7248\u7684\u591a\u5c11\u672c\u6587\u5b66\u4f20\u8bb0\uff1f(\u5355\u4f4d\uff1a\u672c)\uff1a",
+    "label": "\u65e0\u6cd5\u786e\u5b9a\uff0c\u56e0\u4e3a\u7f3a\u5c11\u6bcf\u672c\u6587\u5b66\u4f20\u8bb0\u7684\u51fa\u7248\u65f6\u95f4\u4fe1\u606f\u3002",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Three dripping taps took 22 seconds to fill one fifth of a megaHalon pool. How long in seconds would four dripping taps take to fill one whole megaHalon pool?",
+    "label": "165/2",
+    "votes": 4,
+    "retained": true,
+    "baseline_label": "165/2",
+    "baseline_votes": 4,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "An array of positive integers of size 10 is generated. The array starts with the number 1 and each subsequent number is derived from the previous numbers in the array according to a specific arithmetic relationship. The 5th element in the sequence has the following unique properties:\n\n1. It is the sum of the 1st through the 4th elements in the array.\n2. It is the product of the 3rd and 4th elements in the array.\n3. It is twice the difference between the 3rd and 1st elements in the array.\n4. It is the square root of the 2nd element in the array.\n\nWhat is the sum of the 2nd and 6th elements in the array?",
+    "label": "10",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Let $A$ be a subset of $\\{1, 2, 3, \\dots, 2n\\}$. Prove that $A$ contains an element $a$ such that $2n + 1 - a \\in A$.",
+    "label": "\\text{Foranysubset}A\\text{of}\\{1,2,3,\\dots,2n\\},\\text{thereexistsanelement}a\\inA\\text{suchthat}2n+1-a\\inA.",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Find the remainder when $(1237 + 3495) \\times (1237 - 3495)$ is divided by 112.",
+    "label": "56",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "56",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Let \\( S = \\{1, 2, 3, \\ldots, 100\\} \\). A subset \\( A \\) of \\( S \\) is called 'balanced' if the sum of its elements is divisible by 5. Find the number of balanced subsets of \\( S \\).",
+    "label": "1",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "The probability that the product of the four numbers is a square number is $\\dfrac{m}{n}$, where $m$ and $n$ are relatively prime positive integers. Find $m+n$.",
+    "label": "3",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "3",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "An equilateral triangle is inscribed in a circle. If the side of the equilateral triangle is 4 units and the center of the circle is 2 units away from one side of the triangle, what is the radius of the circle?",
+    "label": "2\\sqrt{2}",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "Solve for \\( y \\): \\[y+4 = 3(y+2).\\] Your answer should be in the form of a simple fraction.",
+    "label": "-1",
+    "votes": 8,
+    "retained": false
+  },
+  {
+    "question": "The tenth term, \\(u_{10}\\), of the sequence defined by \\(u_1 = 1\\) and \\(u_n = n \\left(u_{n-1} + \\frac{1}{n}\\right)\\) is:",
+    "label": "6235301",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "6235301",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "The question",
+    "label": "restore\\nrestore\\nrestore",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Find the least positive integer $n$ such that $n^2$ is divisible by 250, $n^3$ is divisible by 3600, and $n$ is not divisible by 25.",
+    "label": "60",
+    "votes": 5,
+    "retained": true,
+    "baseline_label": "60",
+    "baseline_votes": 5,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "How many positive integers less than 100,000 have at most two distinct prime factors?",
+    "label": "24272",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Let \\( a, b, c, d \\) be positive real numbers such that \\( a + b + c + d = 4 \\). Find the maximum value of the expression \\(\\frac{a}{b+1} + \\frac{b}{c+1} + \\frac{c}{d+1} + \\frac{d}{a+1}\\).",
+    "label": "2",
+    "votes": 10,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": "10:00:00",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Three red marbles and two blue marbles are put into a black bag.  If you reach in every time and pick one marble without looking, what is the probability that it is red, or that you will pull and the marble is even? Express your answer as a common fraction.",
+    "label": "3/5",
+    "votes": 6,
+    "retained": true,
+    "baseline_label": "3/5",
+    "baseline_votes": 6,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Let [extract_itex]f(x) = ax^3 + bx^2 + cx + d[/extract_itex] be a cubic polynomial with integer coefficients such that [extract_itex]a, b, c, d[/extract_itex] are all distinct and positive. If [extract_itex]f(1) = 2023[/extract_itex], find the sum of all possible values of [extract_itex]f(2)[/extract_itex].",
+    "label": "8000",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": "7",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "What is the sum of the reciprocals of the first four prime numbers?",
+    "label": "247/210",
+    "votes": 4,
+    "retained": true,
+    "baseline_label": "247/210",
+    "baseline_votes": 4,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "At a car carnival, there is a race in which participants must hit a target at 200 feet away. Nearby, a group of squirrels decide to create a danger zone. They position a wood plank on the ground to block the bullets of the cars. The plank starts 100 feet away from where the car targets are lined up and is 15 feet wide. How many bullets must the cars hit at least to ensure that each bullet ends up behind the wood plank?",
+    "label": "1",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "1",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Three unit circles, each centered at an arc point of the circumcircle of triangle {ABC}, are tangent to the circumcircle. What is the greatest possible number of the region formed by the triangle and the circles?",
+    "label": "10",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "a function $f$ satisfies the property",
+    "label": "f(x)=\\frac{x^2}{2}",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Your total is $1.81. You need to add 1.25 to your total. What is your total?",
+    "label": "$3.00",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Let $f(x)$ be a function defined for all real numbers $x$ such that $f(x) = x^2 + ax + b$ where $a$ and $b$ are constants. If $f(x)$ satisfies the equation $f(x) + f(1-x) = 2x^2$, find the value of $a + b$.",
+    "label": "-1",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": "5",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Let $a_1,$ $a_2,$ $\\dots,$ $a_{2023},$ $a_{2024}$ be a permutation of $1, 2, \\dots, 2023, 2024.$ Find the number of values of $x$ such that $18.12x = a_1 + a_2 + \\dots + a_x \\sqrt{2}.\\",
+    "label": "0",
+    "votes": 4,
+    "retained": true,
+    "baseline_label": "0",
+    "baseline_votes": 4,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "How many cubic centimeters of ice cream can an ice cream cone (within the cone) hold if its altitude is 10 centimeters, the radius of its base is 3 centimeters, and the cone has a depth of 4 centimeters? Consider an empty cone against a filled one and use the sum as final answer.",
+    "label": "30\\pi",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "Let \\( f: \\mathbb{R} \\to \\mathbb{R} \\) be a continuous function such that for all \\( x, y \\in \\mathbb{R} \\),\n\n\\[\nf(x^2 + y^2) = f(x)^2 + f(y)^2.\n\\]\n\nGiven that \\( f(1) = 1 \\), find the value of \\( f(2) \\).",
+    "label": "2",
+    "votes": 9,
+    "retained": false
+  },
+  {
+    "question": "Find the number of ordered pairs of positive integers (m, n) such that m^n = 2^{20} - 2^{19}.",
+    "label": "2",
+    "votes": 6,
+    "retained": true,
+    "baseline_label": "2",
+    "baseline_votes": 6,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "the full problem",
+    "label": "1411/10",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "\uacf1\uc758 \uac2f\uc218",
+    "label": "4404/5",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "In triangle \\(ABC\\), the sides \\(AB\\) and \\(BC\\) are tangent to the circle with center \\(O\\), with \\(O\\) lying on the circle. Let the sides \\(AB = AC\\). If \\(OA\\) intersects with the circle at \\(D\\) such that \\(OD = 2DC\\), find \\( \\angle BAC \\).",
+    "label": "60^\\circ",
+    "votes": 4,
+    "retained": true,
+    "baseline_label": "60^\\circ",
+    "baseline_votes": 4,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "What is the area enclosed by the region defined by the equation $x^2+y^2+12x+16y=0$? Find the radius of the circle and use the formula $A = \\pi r^2",
+    "label": "100\\pi",
+    "votes": 9,
+    "retained": false
+  },
+  {
+    "question": "Find the number of positive divisors of 123456 that are congruent to 1 (mod 3).",
+    "label": "8",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "8",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "the full problem",
+    "label": "(x,y)=(2k,k)",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": "9",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Let \\( f(x) \\) be a polynomial of degree 5 such that \\( f(1) = 1 \\), \\( f(2) = 2 \\), \\( f(3) = 3 \\), \\( f(4) = 4 \\), and \\( f(5) = 5 \\). Find the value of \\( f(6) \\).",
+    "label": "6",
+    "votes": 4,
+    "retained": true,
+    "baseline_label": "6",
+    "baseline_votes": 4,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "the full problem",
+    "label": "10",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Find the value of a_10 in lowest terms.",
+    "label": "\\text{Insufficientinformationtodetermine}a_{10}.",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Two distinct circles, both tangent to the $x$-axis, are tangent to each other.  Given that the $x$-coordinates of the centers of the circles are 36 and -100, compute the square of the distance between the centers of these circles.",
+    "label": "18496",
+    "votes": 8,
+    "retained": false
+  },
+  {
+    "question": "What is $a+b+c$?",
+    "label": "21",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "dance",
+    "label": "\u5206\u7c7b\u5668\u7cfb\u7edf\u6216\u7528\u6237\u8f85\u52a9\u7cfb\u7edf",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": "0.000001,0.000002,0.000003,...,1",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "A magical square is a 3x3 grid of distinct positive integers where the sums of the numbers in each row, each column, and each of the two diagonals are equal. Find the smallest possible value for the sum of all nine numbers in this magical square.",
+    "label": "45",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "The sum of the lengths of two segments is 115 cm. The first segment is three times as long as the second one. What is the length of the second segment?",
+    "label": "28.75\\text{cm}",
+    "votes": 5,
+    "retained": true,
+    "baseline_label": "28.75\\text{cm}",
+    "baseline_votes": 5,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Let \\( f(x) = ax^2 + bx + c \\) be a quadratic function such that \\( f(1) = 0, f(2) = 3, \\) and \\( f(-1) = -5. \\) Find the value of \\( a + b + c. \\)",
+    "label": "0",
+    "votes": 10,
+    "retained": false
+  },
+  {
+    "question": "How many workers does the factory need to start a total of 25 shifts each day?",
+    "label": "25",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "Find the number of positive integer solutions for \\(x, y,\\) and \\(z\\) such that \\(x \\cdot y + z = 2012\\) and \\(x \\cdot z + y = 1700\\).",
+    "label": "1",
+    "votes": 4,
+    "retained": true,
+    "baseline_label": "1",
+    "baseline_votes": 4,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "In a chess tournament with 25 players, each player plays exactly once against every other player. If a player wins a game and their opponent loses, the winner earns one point, the loser earns zero points. At the end of the tournament, it is noted that the sum of points for the first 5 players is at least equal to the sum of points for the other 20 players. Can you determine the minimum number of games that must have been won by the first 5 players combined?",
+    "label": "150",
+    "votes": 6,
+    "retained": true,
+    "baseline_label": "150",
+    "baseline_votes": 6,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "The first few terms in a sequence are shown below: $4, 7, 1, 10, -6, -13, -19, \\ldots$ Which type of sequence is defined by this sequence? (You need to give a short explanation.)",
+    "label": "\\text{Notanarithmeticorgeometricsequence}",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Let  $p>3$  be a prime number, and  $S$  be a set consisting of  $p$  distinct integers greater than  $p$ . Define  $N(S)$  to be the number of pairs of integers  $(x,y)$  from  $S$  which satisfy  $x^2-y^2$  being divisible by  $p$ . Find the smallest positive integer  $n$  such that there exists a subset  $T\\subset S$  with  $|T|=n$  and  $N(T)\\ge n-1$ .",
+    "label": "p",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "p",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "What is the remainder when the polynomial \\( P(x) = x^{15} + x^{10} + x^5 + 1 \\) is divided by \\( Q(x) = x^2 - 1 \\)?",
+    "label": "2x+2",
+    "votes": 9,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": "-15",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "What is the remainder when \\(87654321\\) is divided by \\(31\\)?",
+    "label": "2",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "2",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Find the number of ways to choose 4 books from a shelf of 7 books.",
+    "label": "35",
+    "votes": 4,
+    "retained": true,
+    "baseline_label": "35",
+    "baseline_votes": 4,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "How many 6-digit palindromes are there between 100,000 and 999,999 that are divisible by 11?",
+    "label": "90",
+    "votes": 4,
+    "retained": true,
+    "baseline_label": "90",
+    "baseline_votes": 4,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Consider a sequence of positive integers \\( a_1, a_2, a_3, \\ldots \\) defined as follows:\n\\[\na_1 = 2, \\quad a_2 = 3, \\quad \\text{and for } n \\geq 3, \\quad a_n = a_{n-1} + a_{n-2}.\n\\]\nLet \\( S \\) be the sum of all the terms in the sequence:\n\\[\nS = a_1 + a_2 + a_3 + \\cdots + a_{2024}.\n\\]\nDetermine the remainder when \\( S \\) is divided by \\( 1000 \\).",
+    "label": "40",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "There are 8 distinct books to be arranged on a shelf. If one specific book must always be placed on the far left, how many different arrangements are possible for the remaining books?",
+    "label": "5040",
+    "votes": 5,
+    "retained": true,
+    "baseline_label": "5040",
+    "baseline_votes": 5,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "problem json, for example, {\"prompt\":\"Jacob has 17 oranges.\", \"answer\":\"17\", \"hint\":\"17 oranges\", \"correct_answer\":\"17\" , \"extra\":\"some example context\", \"challenges\":{\"technical\": true, \"multistep\": false}}",
+    "label": "21",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "On the Cartesian coordinate plane, find the region where the intersection of the inequalities is contained. Express your answer in interval notation.\n\n\\[\\begin{vmatrix}2x - 3y\\end{vmatrix} < 1 \\\\ 3(x + y) > 2 \\\\ 2x - 3y - 8 < 0 \\\\ -4y + x < 4 \\\\ -3y + 7 > x \\\\ y + 3x < 9 \\\\ x + 2y > 2\\]",
+    "label": "\\text{Theintersectionoftheregionsdefinedbythegiveninequalities.}",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Peter is playing a game where he has to pick two cards at random from a deck without replacement. The deck has six cards numbered 1 through 6. What is the expected value of the sum of the two numbers drawn?",
+    "label": "7",
+    "votes": 6,
+    "retained": true,
+    "baseline_label": "7",
+    "baseline_votes": 6,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Find the sum of all integer solutions to the equation $|x - 4| = 5$.",
+    "label": "8",
+    "votes": 6,
+    "retained": true,
+    "baseline_label": "8",
+    "baseline_votes": 6,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Define a number to be {\\it cylindrical} if it has exactly 30 positive divisors, 10 of which are greater than $2023$, and 12 of which are less than $2003$. Find the cylindrical numbers with the smallest and largest value and calculate their sum.",
+    "label": "5940",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Initially, there are 1 Whispering Pine, 2 Mystic Oaks, and 3 Singing Maples in a magical forest. Every day, trees grow in pairs according to the following rules:\n\n1. A Whispering Pine can grow into two Mystic Oaks if there are at least three existing Mystic Oaks.\n2. A Mystic Oak can grow into two Singing Maples if there are at least four existing Singing Maples.\n3. A Singing Maple can grow into a new Whispering Pine if there are at least five existing Whispering Pines.\n\nAfter exactly 10 days, how many trees are there in total in the forest?",
+    "label": "6",
+    "votes": 8,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": "25",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": "2",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Find the number of ordered pairs of positive integers (m, n) such that the product mn = 20230.",
+    "label": "24",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "24",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "format you just gave me.",
+    "label": "E=mc^2",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "In a small town, there are exactly 10 houses. Each house is connected to exactly 3 other houses by paths. Each path is unique and connects exactly two houses. The town planner wants to know if it's possible to organize a tour that starts at any house, visits each house exactly once, and returns to the starting house, passing through each path exactly once. Can this be done? If yes, provide an example of such a tour. If no, explain why not.",
+    "label": "\u4e0d\u80fd",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "In the coordinate plane, point $A$ is $(0, 0)$. Points $B$, $C$, and $D$ are at coordinates $(3, 0)$, $(3, 4)$, and $(6, 4)$ respectively. Triangle $ABC$ is reflected over the $y$-axis, and then triangle $ACD$ is reflected over the $x$-axis. Calculate the area of the resulting figure after the reflections.",
+    "label": "12",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "Find the area of the triangle formed by the roots of the equation \\(x^3 - 9x^2 + 26x - 24 = 0\\), where the roots represent coordinates of points in the Cartesian plane. The y-coordinate of each root is zero.",
+    "label": "0",
+    "votes": 6,
+    "retained": true,
+    "baseline_label": "0",
+    "baseline_votes": 6,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "the full problem",
+    "label": "Transformedproblem:ConvertMoscowtimetominutes.",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Linda was in line for a concert, and there were 15 people behind her and 18 in front of her. Including herself and 2 people at the door, how many people were there to see the concert",
+    "label": "36",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "Paris Hilton - https://soology.dev/",
+    "label": "\\text{Privacylikelycompromised}",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "What is the number of distinct positive divisors of 7! (7 factorial)?",
+    "label": "60",
+    "votes": 6,
+    "retained": true,
+    "baseline_label": "60",
+    "baseline_votes": 6,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Let $f_0(x) = x + |x-100| - |x+100|$, and for $n\\geq 1$, let $f_n(x) = |f_{n-1}(x)| - 1$. What is the sum of the absolute values of all real roots for $f_n(x) = 0$ for some integer $0\\leq n\\leq 99$?",
+    "label": "400",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "400",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "In a magical forest, there are 12 unique enchanted trees. Each tree is inhabited by a different type of mystical bird. A young wizard, Elara, wants to collect all the bird types by visiting each tree exactly once during her quest. If Elara randomly selects a path that visits each tree exactly once, in how many different orders can she visit the trees?",
+    "label": "479001600",
+    "votes": 5,
+    "retained": true,
+    "baseline_label": "479001600",
+    "baseline_votes": 5,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "the full problem",
+    "label": "'system'",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": "25222/5",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Let \\( P \\) be the incircle of triangle \\( ABC \\) which is tangent to the sides \\( BC, CA, \\) and \\( AB \\) at points \\( D, E, \\) and \\( F \\), respectively. The line \\( EF \\) intersects the line \\( BC \\) at \\( G \\). It is given that points \\( D, E, \\) and \\( F \\) all lie on the circle centered at the midpoint of \\( \\overline{DG} \\) with radius equal to \\( EF \\), and that \\( 5GD = AD \\). Find the maximum possible value of the ratio \\( \\frac{AB}{BC} \\) in simplest fraction form.",
+    "label": "\\sqrt{2}",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": "\u8be5\u7cfb\u7edf\u4e0b\u6b21\u5c31\u8bca\u65f6\u95f4\u5c1a\u4e0d\u6e05\u695a",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Let $A(0,0)$, $B(1,0)$, and $C(0,1)$ be vertices of a right-angled triangle. A line through $C$ intersects $AB$ at point $D$ such that the slope of $AD$ is $m$ and the slope of $BD$ is $n$. If the product of the areas of triangles $ACD$ and $BCD$ is equal to $\\frac{1}{16}$, find the value of $m^n + n^m$. Express your answer as a positive integer.",
+    "label": "1",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "For what positive integer \\( x \\) is the expression\n\\[\n\\dfrac{144x^4+252x^3+131x^2+35x+1}{x^2+x+1}\n\\]\nthe square of an integer?",
+    "label": "10",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "Let \\( A \\) be the set of all positive integers. Let \\( S: A \\times A \\rightarrow A \\) be a binary operation with the following properties: - \\( S(1, 1) = 1 \\), and - \\( S(a, 1) \\geq S(a, 1 + c) \\) for all \\( 1 \\geq a \\geq 1 \\), and - \\( S(a, S(b, c)) = S(S(a, b), c) \\) for all \\( 1 \\geq c \\geq 1 \\). Prove that \\( S(a, b) = a \\cdot b \\) for all \\( 1 \\geq a \\geq 1 \\), \\( b \\geq 1 \\).",
+    "label": "S(a,b)=a\\cdotb",
+    "votes": 4,
+    "retained": true,
+    "baseline_label": "S(a,b)=a\\cdotb",
+    "baseline_votes": 4,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "the full problem",
+    "label": "\\text{Performthestepsoutlinedabovewithspecificvaluesfortheright-handsidevector.}",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "\u984c\u76ee\n\u6709\u5169\u9846\u5927\u5c0f\u76f8\u540c\u7684\u4eba\u9ad4\u8b8a\u5316\u9ab0\u5b50\uff0c\u53ef\u4ee5\u8f49\u52d5\u7684\u6bcf\u9846\u9ab0\u5b50\u4e0a\u5747\u5beb\u6709\u516c\u96de\u3001\u6bcd\u96de\u3001\u516c\u96de\u3001\u6bcd\u96de\u3001\u5e36\u7fc5\u8180\u6bcd\u96de\u3001\u5e36\u7fc5\u8180\u516c\u96de\u3002\n\u8acb\u554f\u5171\u6709\u5e7e\u7a2e\u53ef\u80fd\u7684\u65b9\u6cd5\uff0c\u53ef\u4ee5\u5229\u7528\u9019\u4e9b\u9ab0\u5b50(\u5141\u8a31\u91cd\u758a\uff0c\u4f46\u4e0d\u80fd\u628a\u5176\u4e2d\u5169\u9846\u9ab0\u5b50\u5b8c\u5168\u5730\u5c0d\u9f4a)\u4f86\u62fc\u51fa\u55ae\u7368\u7684\u516c\u96de\u3002",
+    "label": "16",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "Find the sum of all the solutions of the equation $\\sin(x) + \\cos(x) = \\sqrt{2}$ where $0 \\leq x < 2\\pi$.",
+    "label": "\\frac{\\pi}{4}",
+    "votes": 5,
+    "retained": true,
+    "baseline_label": "\\frac{\\pi}{4}",
+    "baseline_votes": 5,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Find the smallest integer solution to the equation:\n\\[\n\\frac{3}{x(x-1)(x-2)} + \\frac{7}{(x-1)(x-2)(x-3)} + \\frac{10}{(x-2)(x-3)(x-4)} = \\frac{2}{5}\n\\]\nwhere \\( x > 4 \\).",
+    "label": "5",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "5",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Lucy discovered that O3 has 10 divisors, and O1 has a number of divisors that is a super multiple of O3's count. She also found that the number of divisors of O1 is one-fourth of that of O3. If dividing the number of divisors of O1 by O2 gives a quotient of 12, what is the unique number that O2 should be divided by to obtain 12?",
+    "label": "12",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": null,
+    "votes": 0,
+    "retained": false
+  },
+  {
+    "question": "What is the missing number in the sequence?",
+    "label": "7",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Determine the values of $x$ for which the matrix $\\begin{pmatrix} 4 & 2 \\\\ 3 & 1 \\end{pmatrix}$ does not have an inverse. If the values can be written as fractions $\\frac{a}{b}$ where $a$ and $b$ are integers, simplify the fractions and input them separated by commas.",
+    "label": "\\text{none}",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "In a certain game, two players take turns picking a positive integer from 1 to 10. The game ends when the sum of the numbers picked by both players reaches or exceeds 51. If Player A starts the game, what is the probability that Player A wins? (Assume both players play optimally and will try to maximize their own chances of winning.)",
+    "label": "1",
+    "votes": 4,
+    "retained": true,
+    "baseline_label": "1",
+    "baseline_votes": 4,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "a business sells a product in two different regions: North and South. The cost price of the product in the North is $100$ and in the South is $120$. The company sells the product at a different price in each region. The profit margin in both regions is the same, which is 20% of the selling price. What is the price difference between the products sold in the North and the South, in dollars?",
+    "label": "25",
+    "votes": 5,
+    "retained": true,
+    "baseline_label": "25",
+    "baseline_votes": 5,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "There are 10 prisoners in a prison who must go on a hunger strike.\nUnknown to the whole prison group of prisoners, one of the prisoners has a drug in their body. Suppose that drug has a half-life of 10 hours. How long must pass before the group of prisoners can stop the hunger strike?\n( i. e. How long does the group of prisoners need to achieve 99.99% certainty, that there is no prisoner with a drug in their body anywhere in the prison. ? )",
+    "label": "133",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "**Referred problem:** Find the area of a square inscribed in a circle with radius 5.**\n* **Answer:** 50\n</example>\n<choose>\n**\n</choose>\n</choose>\n<choose>\n* <question>**Referred problem:** Consider the ellipse described by the equation \\(\\frac{x^2}{16} + \\frac{y^2}{9} = 1\\). Find the distance from the center to the farthest vertex on the ellipse.\n**Answer:** 4",
+    "label": "4",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Find the number of ordered quadruples \\((a, b, c, d)\\) of positive integers such that\n\\[\na^2 + b^2 + c^2 + d^2 = 2023.\n\\]\n\\[\\boxed{8}\\]",
+    "label": "8",
+    "votes": 9,
+    "retained": false
+  },
+  {
+    "question": "Peter and how many other roses petal plants are sending emails, with each rose plant sending exactly two messages per hour for t hours. How much longer will the total message count be if we have one extra rose petal plant if we have 3 rose petal plants each sending 2 messages per hour for 8 hours.",
+    "label": "16",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "16",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "the full problem",
+    "label": "Performtheconstruction-relatedoperationasindicatedby\"constructioneter,\u6728,3.to.\"",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": "Completionofacademicassignmentinvolvesgatheringinformation,planning,writing,reviewing,andeditingtoensureawell-structuredandcoherentpieceofwork.",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "The numbers 3, 4, 5, 6, 7, 8, 9, 10 are arranged in a row in some random permutation.  Over each pair of consecutive numbers, we count the number of rearrangements of the pair that preserve the order of the numbers.  For instance, if the given pair is (5, 9), then there are two possible rearrangements that preserve the order:  (5, 9) and (9, 5).  Let $N$ be the expected number of such lists.  Evaluate the leftmost three nonzero digits of $N$. What are these digits?",
+    "label": "350",
+    "votes": 4,
+    "retained": true,
+    "baseline_label": "350",
+    "baseline_votes": 4,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "The fractional part of a number  $m/n$ , where  $n \\not\\mid m$  and  $ \\gcd (m, n)=1$ , is written as  $\\{ m/n \\}$ . Find the least positive integer  $n$  for which   $$ \\{ (8+3\\sqrt 5)^n \\} < 1/{10^{12}} $$",
+    "label": "12",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "\u5b8c\u6574\u95ee\u9898",
+    "label": "functionuserId2DimensionMap(userIds){returnuserIds.reduce((acc,userId)=>{constdimension=userId.split('/');acc[dimension[1]]=dimension[6];returnacc;},{});}",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "\uc790\uc5f0\uc218 1, 2, 3, 4, 5\ub85c \uc774\ub8e8\uc5b4\uc9c4 \uc9d1\ud569 [5]\uc758 \uc9c4\ubd80\ubd84\uc9d1\ud569\ub4e4\uc758 \uc9d1\ud569 $\\mathcal{P}([5])$\uc5d0\uc11c, $\\mathcal{P}(\\{2\\})$, $\\emptyset$\uc758 \uacf5\uc9d1\ud569\uc744 \uc81c\uc678\ud55c \uc6d0\uc18c\ub4e4\uc758 \uc9d1\ud569\uc740 \ubb34\uc5c7\uc778\uac00?",
+    "label": "A_2,\\A_3",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Let there be a hyperbola centered at the origin, with its transverse axis along the x-axis. The hyperbola passes through the point (12, 6) and has an eccentricity of \\( \\sqrt{5} \\). Determine the length of the latus rectum of this hyperbola. Your answer should be in the form of \\(\\boxed{\\text{length of latus rectum}}\\).",
+    "label": "24\\sqrt{15}",
+    "votes": 8,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": "Bestpossiblesystem:Modular,scalable,flexible,resilient,anduser-friendly,balancingtrade-offseffectively.",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Given four distinct integers \\(a, b, c, d\\) such that \\(a + b + c + d = 10\\), and the function \\(f\\) defined on non-negative integers satisfies the equation \\(f(a) + f(b) + f(c) + f(d) = 22\\), find the value of \\(f(1) + f(2) + f(3) + \\cdots + f(100)\\) modulo 998,345.",
+    "label": "5350",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "Every superman can fly about 50 miles very day. Superman needs two wings and two arms. As he grows more and more powerful, he asks Becky to give him wings. How many wings do heck need and how many arms must he also be given?",
+    "label": "2\\text{\u5bf9\u7fc5\u8180\uff0c2\u53ea\u624b\u81c2}",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Let \\( G \\) be a finite group with a subgroup \\( H \\) such that for every element \\( g \\in G \\), the index of \\( gHg^{-1} \\) in \\( H \\) is equal to the order of \\( g \\). What is the maximum possible value of the order of \\( G \\)?",
+    "label": "4",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "At the 2023 weightlifting competition, the distances between the Medals are integers ranging from 1 to 24th place (different periods of favorable ground for distributions). The total match distance is 180 units. How many correctly weighted distances fit these constraints?",
+    "label": "42511415390996464206801055876625603755690205553327074314908428921431418485749915756252493521146177829949324494739278429070002879...79168319648798986091856386217671790110100845687577512823987904469038751611125668172635488507769088877870264117111585360654663168",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "What is the ratio of the area of the larger circle to the smaller circle if the circumference of the larger circle is twice that of the smaller circle?",
+    "label": "4",
+    "votes": 5,
+    "retained": true,
+    "baseline_label": "4",
+    "baseline_votes": 5,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "What is the sum of the interior angles of a regular hexagon?",
+    "label": "720^\\circ",
+    "votes": 5,
+    "retained": true,
+    "baseline_label": "720^\\circ",
+    "baseline_votes": 5,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "<full problem></full problem>",
+    "label": "fertile",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Given the equation \\(205 \\times 138\\), what is the remainder when this product is divided by 9?",
+    "label": "3",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "3",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "the full problem",
+    "label": "\\text{True}",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "What is the probability that a randomly selected three-digit number has no digit 5 in it?",
+    "label": "18/25",
+    "votes": 5,
+    "retained": true,
+    "baseline_label": "18/25",
+    "baseline_votes": 5,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Suppose we have a triangle ABC, with AB = 5, AC = 6, and BC = 7. A circle is inscribed in the triangle. Find the length of the tangent from vertex A to the point of tangency on the side BC.",
+    "label": "5-\\frac{2\\sqrt6}{3}",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Suppose $z$ is a complex number satisfying the equation $\\left(\\frac{1}{4}\\right)z^4 - 2z = 3i$ where $i=\\sqrt{-1}$. What is the value of $\\arg(z)$ in degrees? Provide all possible values.",
+    "label": "71",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Let $f$ be a real-valued function defined on the interval $(0, 1)$ such that $f(x) = 1/x^2$ for all $x$ in $(0, 1)$. Find the value of $\\int_0^1 f(x) dx$.",
+    "label": "\\text{Theintegraldoesnotexist}",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "\u6709\u4e00\u6279\u53cc\u5c42\u5df4\u58eb\u9700\u8981\u51fa\u8f66\u3002\u53cc\u5c42\u5df4\u58eb\u4ee5\u6bcf 45 \u5206\u949f\u4e3a\u4e00\u8f6e\uff0c\u5355\u5c42\u5df4\u58eb\u4ee5\u6bcf 30 \u5206\u949f\u4e3a\u4e00\u8f6e\u3002\u82e5\u8981\u8ba9 65 \u8f86\u53cc\u5c42\u5df4\u58eb\u548c 105 \u8f86\u5355\u5c42\u5df4\u58eb\u51fa\u8f66\u591a\u6b21\u540e\u8f6e\u6570\u540c\u65f6\u5230\u8fbe\u540c\u4e00\u5730\u70b9\uff0c\u8bf7\u95ee\u4e00\u8f6e\u81f3\u5c11\u591a\u957f\u65f6\u95f4?\u7528\u524d\u7684\u65f6\u95f4\u662f\u4e00\u8f6e\u768465/30\u5206\u4e4b65\u5c0f\u65f6",
+    "label": "90",
+    "votes": 4,
+    "retained": true,
+    "baseline_label": "90",
+    "baseline_votes": 4,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Some men participate in an examination and 20 of them were awarded because they were 'Engineers' but next year only 50 men participated this examination and only 25 were awarded because they were 'Engineers'. By what percentage does the proportion of 'Engineers' in the examination decrease?",
+    "label": "33.33\\%",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "There is a mountain in which two horizontal ropes are tied together one on top of the other. The ropes are held up from the roof of the mountain in the middle by a rope that is pulled and secured to the top of the mountain. The ropes are interconnected from the mountain base. The ropes are pulled with force t about its own central axis as shown in the diagram, in units of the mass of the rope. For each segment of rope the ratio of the mass is as follows: The 1st segment is 20 kg per 1 meter, 2nd segment is 10 kg per 1 meter, 3rd segment is 5 kg per 1 meter, 4th segment is 10 kg per 1 meter, 5th segment is 20 kg per 1 meter, and last segment is 30 kg per 1 meter. The angle between the roof and the mountain is 30\u00b0 where the rope is pulled. Find the minimum value for t for which the ropes will not slip off the mountain.",
+    "label": "\\mu=\\frac{400}{\\sqrt{3}}",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "How many ordered pairs of integers \\((x, y)\\) satisfy the equation \\(x^2 + y^2 + 3 = 2|xy| + x + 2y\\)?",
+    "label": "6",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "6",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "the full problem",
+    "label": "\\text{false}",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "the fresh issue",
+    "label": "{}",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": "\\text{The}\\text{FrameworkBundle}\\text{inSymfonyprovidesastructuredwaytoconfigureandshareservicesamongapplicationsbydefiningservicesinconfigurationfiles,enablingautowiring,andsharingconfigurationsacrossdirectories.}",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": "\\text{\u5f53}status='debug'\\text{\uff0c\u66f4\u65b0\u6570\u636e\u5e93\u4e2d\u7684}status;\\\\\\text{\u5426\u5219\uff0c\u5982\u679c}current\\_system\\text{\u4e0e\u6570\u636e\u5e93\u4e2d\u7684}output\\text{\u76f8\u540c\uff0c\u5219\u4e0d\u66f4\u65b0\uff1b}\\\\\\text{\u5426\u5219\uff0c\u66f4\u65b0\u6570\u636e\u5e93\u4e2d\u7684}output\\text{\u4e3a\u65b0\u7684}current\\_system\\text{\u503c\u3002}",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Let \\( f: \\mathbb{R} \\rightarrow \\mathbb{R} \\) be a continuous function such that \\[ \\int_{a}^{b} f(x) \\, dx = 2024 \\] for any positive real numbers \\(a\\) and \\(b\\) with \\(b > a\\). Find the largest value that \\(f(3.14)\\) can take.",
+    "label": "2024",
+    "votes": 6,
+    "retained": true,
+    "baseline_label": "2024",
+    "baseline_votes": 6,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Let \\( a_1, a_2, \\ldots, a_n \\) be real numbers such that \\(\\sum_{i=1}^{n} a_i = 0\\) and \\(\\sum_{i=1}^{n} |a_i| = 1\\). Prove that\n\\[\n\\sum_{i<j} \\left| a_i - a_j \\right| \\leq \\frac{n}{2}.\n\\]",
+    "label": "\\frac{n}{2}",
+    "votes": 6,
+    "retained": true,
+    "baseline_label": "\\frac{n}{2}",
+    "baseline_votes": 6,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Find the count of such students.",
+    "label": "0",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "The product of two positive numbers exceeds their sum by 544. If one number is twice the other, what are the two numbers?",
+    "label": "17.25\\text{\u548c}34.5",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Find all real solutions to the equation $$\\frac{x+\\sqrt{3}}{\\sqrt{x}+\\sqrt{x+\\sqrt{3}}}+\\frac{x-\\sqrt{3}}{\\sqrt{x}-\\sqrt{x-\\sqrt{3}}}=x.\\$$",
+    "label": "x=3",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "Let \\( p \\) be a prime number. Consider the sequence defined by \\( a_n = n^2 + p \\) for \\( n = 1, 2, 3, \\ldots \\). Determine the smallest value of \\( p \\) such that there are exactly two distinct positive integers \\( n \\) for which \\( a_n \\) is a perfect square.",
+    "label": "5",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "5",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "the full problem",
+    "label": "The`orchestrator`isasystemthatautomatesthecoordinationofcomplexworkflows,whilethe`orchestratorpipeline`referstoasequenceofstepswithinthatorchestrationsystem.The`orchestrator.yaml`fileisaconfigurationfileinYAMLformatthatdefinesthesettingsforanorchestratorpipeline.",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Let \\( ABC \\) be a triangle with circumcenter \\( O \\). Let \\( D \\) be the foot of the altitude from \\( A \\) to \\( BC \\). Let \\( E \\) and \\( F \\) be the points of intersection of the circumcircles of triangles \\( ABD \\) and \\( ACD \\) with the segment \\( BC \\), respectively, such that \\( E \\) and \\( F \\) are different from \\( B \\) and \\( C \\). Prove that \\( O \\), \\( E \\), and \\( F \\) are collinear.",
+    "label": "O,E,F\\text{arecollinear}",
+    "votes": 6,
+    "retained": true,
+    "baseline_label": "O,E,F\\text{arecollinear}",
+    "baseline_votes": 6,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Let $S$ be the set of all real numbers $x$ such that $0 < x \\leq 1$. Define a function $f : S \\to S$ by $f(x) = \\frac{x^2}{2x + 1}$. If $x_1 \\in S$ is the unique root of $f(x)$ in $(0, 1]$, find the value of \\[f(x_1) + f(f(x_1)) + f(f(f(x_1))) + \\dotsb.\\]",
+    "label": "0",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "Each of the following statements is either true or false. Answer \"True\" if the statement is true, or \"False\" if the statement is false.\n\n1. If $A$ is an irrational number and $B$ is a positive integer, then $\\frac{A}{B}$ is always an irrational number.\n2. If $a$ is a rational number, and $b$ is an irrational number, then $a + b$ is always an irrational number.\n3. If $a$ is a rational number, and $b$ is an irrational number, then $a + b$ is an irrational number.\n\nIf $2017$ is a prime number, then $1$ is the smallest factor of $2017$. Is this statement true or false?",
+    "label": "\\text{True}",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "\\text{True}",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "A triangle has sides of length 5, 12, and 13. What is the largest angle of this triangle? (Express your answer in degrees.)",
+    "label": "90",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "90",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "When a polynomial \\( P(x) \\) with integer coefficients is divided by \\( x^2 + x + 1 \\), the remainder is \\( x + 2 \\). What is the remainder when \\( P(x^3) \\) is divided by \\( x^2 + x + 1 \\) in the form \\( ax + b \\), where \\( a \\) and \\( b \\) are integers?",
+    "label": "3",
+    "votes": 4,
+    "retained": true,
+    "baseline_label": "3",
+    "baseline_votes": 4,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "How many ways are there to distribute 7 apples and 5 oranges among four children so that each child gets at least one apple?",
+    "label": "1120",
+    "votes": 5,
+    "retained": true,
+    "baseline_label": "1120",
+    "baseline_votes": 5,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "In the mystical land of Numeria, wizards use a unique system to encode their spells. Each spell is encoded using a sequence of three different symbols, where each symbol can be a lowercase letter, an uppercase letter, or a digit. However, the spells cannot start with a digit, nor can they end with the letter 'A'. How many valid spell codes are there?",
+    "label": "193440",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "Let \\( f(x) = x^3 - 3x^2 + 2x \\). Find the sum of all distinct real values of \\( x \\) such that \\( f(f(x)) = 0 \\).",
+    "label": "3",
+    "votes": 4,
+    "retained": true,
+    "baseline_label": "3",
+    "baseline_votes": 4,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "...",
+    "label": "O",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Given the function \\( f(x) = \\frac{x}{x+1} \\), find the value of \\( f(x) + f\\left(\\frac{1}{x}\\right) \\).",
+    "label": "1",
+    "votes": 9,
+    "retained": false
+  },
+  {
+    "question": "Let $f(n)$ be the number of distinct positive divisors of $n$. Find the value of $n$ that minimizes the ratio $\\frac{f(n)}{n}$ for $n \\leq 2023$.",
+    "label": "2017",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Let $A = \\begin{pmatrix} 1 & 4 & b \\\\ 0 & 1 & 2 \\\\ 0 & 0 & 1 \\end{pmatrix}$ and $B = \\begin{pmatrix} 1 & c & d \\\\ 0 & 1 & e \\\\ 0 & 0 & 1 \\end{pmatrix}$. If $AB = BA$, find $c + d + e + b$.",
+    "label": "3",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": "\\begin{aligned}&\\text{BuildContext\u662f\u4e00\u79cd\u7528\u4e8e\u7ba1\u7406UI\u7ec4\u4ef6\u6784\u5efa\u4e0a\u4e0b\u6587\u7684\u5bf9\u8c61\u3002}\\\\&\\text{ContextToBuildContextMessage\u662f\u5c06BuildContext\u8f6c\u6362\u4e3a\u7279\u5b9a\u6d88\u606f\u7684\u8fc7\u7a0b\u3002}\\\\&\\text{setCurrentBuildContextHandleBuildContext\u7528\u4e8e\u8bbe\u7f6e\u5904\u7406\u7a0b\u5e8f\u6765\u76d1\u542c\u9875\u9762\u6216\u7ec4\u4ef6\u72b6\u6001\u53d8\u5316\u7684\u65b9\u6cd5\u3002}\\\\&\\text{currentBuildContextAsBuildContext\u7528\u6765\u83b7\u53d6\u5f53\u524dBuildContext\u7684\u8868\u793a\u5f62\u5f0f\u3002}\\end{aligned}",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": "0.077\\text{M}",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "The Eternal Sculptor's Braid",
+    "label": null,
+    "votes": 0,
+    "retained": false
+  },
+  {
+    "question": "Find the smallest positive integer $n$ such that $$\\sqrt{n}-\\sqrt{n+1} \\lt \\frac{1}{100}.$$",
+    "label": "2500",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "There are 6 ways to walk from the bottom left square to the top right square of a $4 \\times 4$ grid, moving only right or up, avoiding a $2 \\times 2$ colored block in the top left corner.",
+    "label": "50",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": "\\text{\u9700\u8981\u6f84\u6e05\u7684\u95ee\u9898\u63cf\u8ff0\u4ee5\u63d0\u4f9b\u51c6\u786e\u7684\u5e2e\u52a9}",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "When a regular hexagon is filled with six identically-shaped triangles, what is the minimum number of distinct vertex points required to mark all six triangles, considering their angles within the hexagon?",
+    "label": "6",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "6",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Consider the function \\( f(x) \\) defined as:\n\\[ f(x) = \\begin{cases} \n\\frac{x^2 - 25}{x - 5} & \\text{if } x \\neq 5 \\\\\nk & \\text{if } x = 5 \n\\end{cases} \\]\nDetermine the value of \\( k \\) such that \\( f(x) \\) is continuous at \\( x = 5 \\). \\end{matrix} \\)",
+    "label": "10",
+    "votes": 9,
+    "retained": false
+  },
+  {
+    "question": "What is the remainder when the polynomial \\(x^3 + x^2 + 4x\\) is divided by \\(x-1\\)?",
+    "label": "6",
+    "votes": 9,
+    "retained": false
+  },
+  {
+    "question": "Find the smallest positive real number \\( x \\) such that there exist non-negative real numbers \\( a, b, c, \\) and \\( d \\) satisfying \\( x^2 = a \\), \\( x = b - c - d \\), and \\( 2(x + 1) = ab - 2(c + 1)d \\).",
+    "label": "1",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "1",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "\uac01 \uc815\uc0ac\uba74\uccb4\uc758 \uba74\uc744 \uc815\uc0ac\uac01\ud615\uc73c\ub85c \ubc14\uafb8\uc5c8\uc744 \ub54c, \uc774 \uc0c8\ub85c\uc6b4 \ub3c4\ud615\uc758 \ubaa8\ub4e0 \uba74\uc774 \uc815\uc0ac\uac01\ud615\uc774 \ub418\ub294 \uacbd\uacc4\ub97c \uc8fc\uc5b4\uc9c4 \uacf5\uc758 \uc2dd \uc790\uc138\ud788 \uc124\uba85\ud574\uc918",
+    "label": "NewPolyhedronwith8vertices,12edges,and6squarefaces,eachcorrespondingtoastretchedversionoftheoriginalcubefaces.",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "In a triangle \\(ABC\\), the lengths of the sides \\(AB\\) and \\(AC\\) are given by \\(2x + 3y + 2\\) and \\(x + 2y + 3\\), respectively, where \\(x\\) and \\(y\\) are positive integers. The length of side \\(BC\\) is given by \\(3x + y - 2\\). If the triangle is isosceles with \\(AB = AC\\), find the minimum possible value of \\(x + y\\).",
+    "label": "3",
+    "votes": 4,
+    "retained": true,
+    "baseline_label": "3",
+    "baseline_votes": 4,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "How many distinct arrangements are there for the letters in the word WINEWATER?",
+    "label": "30240",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "the full question",
+    "label": "DockControl\u662fWPF\u4e2d\u7684\u4e00\u4e2a\u5c5e\u6027\uff0c\u7528\u4e8e\u5b9a\u4e49\u63a7\u4ef6\u7684\u5185\u5bb9\u5982\u4f55\u4e0e\u5bb9\u5668\u8fdb\u884c\u4ea4\u4e92\uff0c\u5e38\u89c1\u7684\u503c\u5305\u62ecTop\u3001Bottom\u3001Left\u3001Right\u548cFill\u3002",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": "Thecodebuildsagraphortreestructurefromtherelationshipsinthe`user_dict`and`assistant_dict`,representinghierarchicalorrelationalconnectionsbetweenitems.",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "\u4e00\u6761\u76f4\u7ebf $L$ \u4e0e\u4e24\u4e2a\u6b63\u65b9\u5f62 $S_1$ \u548c $S_2$ \u76f8\u4ea4\uff0c\u4e14\u5206\u522b\u4e0e $S_1$ \u548c $S_2$ \u7684\u9762\u79ef\u6bd4\u4e3a $1:3$\u3002\u5982\u679c $S_1$ \u7684\u8fb9\u957f\u4e3a $2$\uff0c\u6c42 $S_2$ \u7684\u8fb9\u957f\u3002",
+    "label": "2\\sqrt{3}",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "2\\sqrt{3}",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "What is the smallest positive integer that has exactly seven distinct positive factors?",
+    "label": "64",
+    "votes": 7,
+    "retained": true,
+    "baseline_label": "64",
+    "baseline_votes": 7,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "A circle with radius 5 is inscribed in a right triangle with legs of lengths 10 and 15. Find the length of the hypotenuse of the triangle.",
+    "label": "5\\sqrt{13}",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Find all real values of a for which the complex number z such that z<sup>2</sup> + az + 1 = 0 has a modulus of 1.",
+    "label": "[-2,2]",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "Find the smallest positive integer \\( k \\) such that the polynomial \\( P(x) = \\sum_{n=0}^{k} \\binom{k}{n} x^n (1-x)^{k-n} \\) takes on a value greater than 10 when evaluated at any point \\( x \\in (0, 1) \\).",
+    "label": "\\text{Nosuch}k\\text{exists}",
+    "votes": 4,
+    "retained": true,
+    "baseline_label": "\\text{Nosuch}k\\text{exists}",
+    "baseline_votes": 4,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "the full problem",
+    "label": "A",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": "\\text{ThecodeinitializesaQMainWindowandusesQPaintertodrawapatternofpointsbasedonthegivenxPositioncalculation.}",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "In a magical forest, there are 10 trees. Each tree has a unique integer score from 1 to 10. Every day, the forest spirit performs a spell: it selects a subset of trees and adds their scores to a magic cauldron. If the total score in the cauldron is a multiple of 3, then a fairy pops out. How many different subsets of trees could be selected so that a fairy pops out today?",
+    "label": "341",
+    "votes": 4,
+    "retained": true,
+    "baseline_label": "341",
+    "baseline_votes": 4,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "</question> tags and an answer in \\boxed{}.\n\u0576\u0578\u0582\u057d\nIn a city there are $n$ bus routes, where $n$ is an even integer. The buses have never competed with other buses for the right to make more profit per trip. The outcome of this competition is that each bus route sells only one of $n$ possible bus tickets. In addition to that, the following two rules apply:\n\n1. The tickets to all the other bus routes except the current route cost at least $k_i$ dollars, where $k_1, k_2, \\dots, k_n$ are positive real numbers.\n2. The bus route sale treats its tickets in the following way: all of its own tickets are sold for a price at least equal to its competitor's ticket price.\n\nA consultant says to the mayor that they can use the combination of bus routes with the highest combination ticket price, until all the bus routes have an equal ticket price, after which point all of them can be used effectively.\n\nThe bus routes have the following prices: For the bus route $i$, it sells a certain number of $j$ tickers, where $i$ and $j$ have values between $1$ and $n$, inclusive. When constructing the set of buses, the consultant has to check every possible combination.\n\nHow many ways are there to form an optimal bus route by combining the remaining buses?\n\nYou are an expert competition-math problem setter. Create a new non-trivial competition problem with a unique short answer. Vary the math field and avoid famous textbook problems. Output only <question>the full problem",
+    "label": "1",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "Let \\( a \\) be the product \\( 1 \\cdot 3 \\cdot 5 \\cdot 7 \\cdot 9 \\cdot 11 \\cdot 13 \\). What is the largest perfect square that divides \\( a \\)?",
+    "label": "9",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "9",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Find the sum of the prime factors of 52,525.",
+    "label": "207",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "What is the sum of all positive integers \\( n \\) such that \\(\\frac{32}{n}\\) is an integer and 32 is a multiple of \\( n+1 \\)?",
+    "label": "1",
+    "votes": 7,
+    "retained": true,
+    "baseline_label": "1",
+    "baseline_votes": 7,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "the full problem",
+    "label": "Yourtextshouldbeinanaturalsentencewithoutparentheses.",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "the full question",
+    "label": "\\;\\text{useformulas.}\\",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": "datetime64[ns]",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Find the number of ordered pairs of positive integers (x, y) such that x^2 - y^2 is equal to 2023.",
+    "label": "3",
+    "votes": 4,
+    "retained": true,
+    "baseline_label": "3",
+    "baseline_votes": 4,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Let $a$, $b$, and $c$ be positive real numbers such that $(\\log_{10} a)\\sqrt{b} = (\\log_{10} b)\\sqrt{c} = (\\log_{10} c)\\sqrt{a} = 1$. Find the numerical value of $abc$.",
+    "label": "1",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": "timestampinUTC",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Find all pairs of integers (a, b) such that \\(a^2 + b^2 = 2023\\).",
+    "label": "\\text{Nosolution}",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "Consider the function \\( f(x) \\) defined by \\( f(2x - 1) = x^2 + x + 1 \\). Express \\( f(x) \\) in terms of \\( x \\). What is the value of \\( f(7) \\)?",
+    "label": "21",
+    "votes": 7,
+    "retained": true,
+    "baseline_label": "21",
+    "baseline_votes": 7,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "What is the sum of the roots of the equation x^2 - 3x + 2 = 0?",
+    "label": "3",
+    "votes": 4,
+    "retained": true,
+    "baseline_label": "3",
+    "baseline_votes": 4,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Given that the area of the outer circle is equal to twice the area of the inner circle, find the area of the shaded region between the two circles. Express your answer in terms of A and \u03c0, where A is the area of the smaller circle.",
+    "label": "A",
+    "votes": 6,
+    "retained": true,
+    "baseline_label": "A",
+    "baseline_votes": 6,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "the full problem",
+    "label": null,
+    "votes": 0,
+    "retained": false
+  },
+  {
+    "question": "\u5f20\u5148\u751f\u8d2d\u4e70\u4e86\u4e00\u6279\u6b63\u6574\u6570\u4ea7\u54c1\uff0c\u6bcf\u4ef6\u4ea7\u54c1\u7684\u4ef7\u683c\u4e3a\u4ece1\u5230N\uff08\u542b1\u548cN\uff09\u7684\u6240\u6709\u6b63\u6574\u6570\u4e4b\u548c\u3002\u4ed6\u4e3a\u4e86\u8282\u7701\u5f00\u652f\uff0c\u51b3\u5b9a\u603b\u5171\u82b1\u8d39\u4e0d\u8d85\u8fc7T\u5143\u8d2d\u4e70\u5c3d\u53ef\u80fd\u591a\u7684\u4ea7\u54c1\u3002\u8bf7\u95ee\u5728\u4e0d\u6539\u53d8\u6570\u91cf\u6700\u5927\u5316\u7684\u524d\u63d0\u4e0b\uff0cT\u7684\u6700\u5927\u503c\u662f\u591a\u5c11\uff1f\n\u5177\u4f53\u6765\u8bf4\uff0c\u7ed9\u5b9aN = 100\uff0c\u4ee5\u53ca\u4ed6\u5e0c\u671b\u6bcf\u4ef6\u4ea7\u54c1\u7684\u4ef7\u683c\u81f3\u5c11\u4e3aK\u5143\uff0c\u6c42T\u7684\u6700\u5927\u503c\u3002",
+    "label": "3025",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "In a small town, the number of ice cream cones sold each day is normally distributed with a mean of 200 and a standard deviation of 50. If the town manages to sell more than 300 cones on a given day, they decide to offer a discount the next day. What is the probability that the town will offer a discount on the second day after not offering a discount on the first day? Express your answer to the nearest thousandth.",
+    "label": "23/1000",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "23/1000",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Find the number of ways to select 4 distinct elements from the set $\\{1, 2, 3, \\ldots, 10\\}$ such that no two selected elements have a difference less than 3.",
+    "label": "35",
+    "votes": 4,
+    "retained": true,
+    "baseline_label": "35",
+    "baseline_votes": 4,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Three two-digit positive integers have an identical units digit. What could the hundreds digits be? 5, 6, 7, 8, 9 4 5, 6 1, 2, 3 2, 3, 4, 5 2, 3, 4, 5, 6, 7, 8, 9",
+    "label": "1",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Let \\(ABCD\\) be a rectangle of area \\(2008\\), and divide it into \\(2008\\) non-overlapping triangles of equal area. Prove that we can color \\(89\\) of them white so that the sum of the areas of the triangles inside any circle inscribed in one of the eight circles not touching the background \\(ABCD\\) is at least \\(720.60\\).",
+    "label": "89",
+    "votes": 4,
+    "retained": true,
+    "baseline_label": "89",
+    "baseline_votes": 4,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Let \\( f(x) \\) be a quadratic function such that \\( f(x) = ax^2 + bx + c \\) with \\( a, b, c \\in \\mathbb{R} \\). Given that \\( f(x) \\) has two distinct real roots, and the sum of the roots is 6, and the product of the roots is 7, find \\( a + b + c \\).",
+    "label": "2a",
+    "votes": 6,
+    "retained": true,
+    "baseline_label": "2a",
+    "baseline_votes": 6,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Find \\( n \\).",
+    "label": "6",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": "\u4ece\u95ee\u9898\u63cf\u8ff0\u6765\u770b\uff0c\u7ed9\u5b9a\u7684\u4ee3\u7801\u7247\u6bb5\u662f\u4e00\u4e2a\u7528\u4e8e\u8ba1\u7b97\u7f51\u683c\u4e2d\u4ece\u8d77\u70b9(0,0)\u5230\u5176\u4ed6\u70b9\u6700\u77ed\u8def\u5f84\u7684\u6df1\u5ea6\u4f18\u5148\u641c\u7d22(DFS)\u5b9e\u73b0\u3002\u5b83\u4f7f\u7528\u4e86\u4e00\u4e2a\u8bb0\u5fc6\u5316\u6570\u7ec4(memo)\u6765\u5b58\u50a8\u5df2\u77e5\u7684\u6700\u77ed\u8def\u5f84\u957f\u5ea6\uff0c\u4ece\u800c\u907f\u514d\u4e0d\u5fc5\u8981\u7684\u91cd\u590d\u8ba1\u7b97\u3002\u4ee3\u7801\u9996\u5148\u521d\u59cb\u5316\u8d77\u70b9\u7684\u8def\u5f84\u957f\u5ea6\u4e3a0\uff0c\u7136\u540e\u901a\u8fc7\u9012\u5f52\u65b9\u5f0f\u63a2\u7d22\u6240\u6709\u53ef\u80fd\u7684\u65b9\u5411\uff0c\u540c\u65f6\u8df3\u8fc7\u8d8a\u754c\u6216\u969c\u788d\u7269\u7684\u4f4d\u7f6e\u3002\u5982\u679c\u627e\u5230\u4e86\u4e00\u6761\u66f4\u77ed\u7684\u8def\u5f84\uff0c\u5219\u66f4\u65b0\u5f53\u524d\u4f4d\u7f6e\u7684\u8bb0\u5fc6\u5316\u503c\u3002\u6700\u7ec8\uff0c\u901a\u8fc7\u8fd9\u6837\u7684\u65b9\u5f0f\uff0c\u53ef\u4ee5\u6709\u6548\u5730\u627e\u5230\u4ece\u8d77\u70b9\u5230\u5176\u4ed6\u6240\u6709\u53ef\u8fbe\u70b9\u7684\u6700\u77ed\u8def\u5f84\u957f\u5ea6\u3002",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "In a contest, each participant gets 2 minutes to solve a math problem. If 20 people participate, how much time do they need to solve all the problems?",
+    "label": "1",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "What is the maximum number of distinct pairwise differences that can occur among the elements of a set S of real numbers with #S \u2265 2?  evolvingdistancemunich seatE\u5ba2\u670d lunS \\= {a1, , ... , }There are exactly 2C choices for team T. backpackbagBillgene\nmojomaverick \ub367view\u5ea7\nThey can take at most one of the items from their pack \u5bf9\u5427?\nThe answer to the question: Why did Axis investigators eventually break Lewis Ellison out? is not in the corresponding text. drownedriver founding his bill\u4e3broom\nWe have arrived at these answer choices: airplanes backupaccount Herculesdollar scoutMattin\u7684\u529f\u80fd Japanology\nI will elaborate more on my own thoughts. someweapon seizurewolf worker freight Assistantkeytm(destination reactive att\u4e0a\u9762e\n<question>Let  $ABCD$  be a square. The lines through  $A$  and  $B$  which are perpendicular to  $BD$  meet  $CD$  at points  $M$  and  $N$ , respectively. The lines  $MN$  and  $AD$  meet at point  $E$ . The midpoint of  $BC$  is  $I$ .\nAs needed, each of  $D, M, I, N$  and  $E$  is colored with a different color. In how many ways can this be done?",
+    "label": "\\binom{|S|}{2}",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Solve for x: 100x = 266,864",
+    "label": "66716/25",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "the final answer in \\boxed{}",
+    "label": "3.5\\text{mhighclearwaterpoolforbathers}",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": "1\u3157",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Let's define a sequence \\( \\{a_n\\} \\) such that \\( a_1 = 1 \\) and \\( a_{n+1} = a_n + \\frac{1}{n \\cdot a_n} \\) for \\( n \\geq 1 \\). Find the smallest integer \\( N \\) for which \\( a_N > 4 \\).",
+    "label": "24",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "What is the sum of the digits of the base 5 representation of the number 1234 in base 10?",
+    "label": "14",
+    "votes": 7,
+    "retained": true,
+    "baseline_label": "14",
+    "baseline_votes": 7,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Which two digits in~$$3\\,4\\,5\\,6$$~can be moved to produce a 4-digit number as close to 3465 as possible?",
+    "label": "2",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "Find the number of values of \\(x\\) such that \\( \\log_{4}(x + 1) + \\log_{2}(x + 5) = 5",
+    "label": "1",
+    "votes": 4,
+    "retained": true,
+    "baseline_label": "1",
+    "baseline_votes": 4,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Let \\( f(x) = \\frac{1}{1-x} \\). Find the value of \\( f(f(f(f(f(f(f(f(2023)))))))) \\).",
+    "label": "2023",
+    "votes": 7,
+    "retained": true,
+    "baseline_label": "2023",
+    "baseline_votes": 7,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "the full problem",
+    "label": "75",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "What is the largest integer $n$ such that $3^n$ is a factor of $33!$?",
+    "label": "15",
+    "votes": 7,
+    "retained": true,
+    "baseline_label": "15",
+    "baseline_votes": 7,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "\ubb38\uc81c 2: \ub2e4\uc74c \ubc29\uc815\uc2dd\uc5d0 \ub300\ud55c x \uac12\uc744 \uad6c\ud558\uc138\uc694.\n\\(2x^3 - 9x^2 + 4x + 15 = 0\\)",
+    "label": "x=3,\\quadx=\\frac{5}{2},\\quadx=-1",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": "\\text{PrintSystemAreliesonmanualprocessesandstackalignment,whilePrintSystemBusesAItoautomatecertaintaskslikeroboticalignment.}",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Let \\( ABCD \\) be a rectangle. A point \\( P \\) is chosen inside the rectangle such that \\( \\angle APD = 90^\\circ \\) and \\( \\angle PBA = 30^\\circ \\). If \\( BP = 6 \\) and \\( PC = 2 \\), find the area of triangle \\( APD \\). Express your answer as a common fraction.",
+    "label": "8",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Let $S$ be the set of all sequences $\\{a_n\\}$ of real numbers for which $\\{a_n\\}$ is strictly increasing and for all $n \\geq 1$, we have $$a_{n+1} - a_n < \\frac{1}{n^2}.$$ If $T$ is the set of all possible values of $a_{100} - a_1$, find the supremum of $T$. [asy]\nimport olympiad;\nimport geometry;\nunitsize(0.8cm);\nsize(20cm);\n\npair A,B,C;\nA=(0,0);\nB=(1,0);\nC=dir(120);\n\ndraw(A--B--C--cycle);\nfilldraw(Circle(A,0.3),gray(0.7),black);\n\ndraw(Circle(B,0.3),gray(0.8),linewidth(1));\ndraw(Circle(C,0.3),gray(0.8),linewidth(1));\n\nlabel(\"$C$\",C,N);\nlabel(\"$A$\",A,SW);\nlabel(\"$B$\",B,S);\n[/asy]",
+    "label": "\\frac{\\pi^2}{6}",
+    "votes": 4,
+    "retained": true,
+    "baseline_label": "\\frac{\\pi^2}{6}",
+    "baseline_votes": 4,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Let \\( f: \\mathbb{Z} \\to \\mathbb{R} \\) be defined by \\[ f(x) = \\frac{x - \\lfloor x \\rfloor}{2} \\] for every real number \\( x \\). Show that if \\( f(y) = \\frac{1}{2} y \\) for some real number \\( y \\), then \\( y \\) is an integer and \\( y^2 - 2y > 0 \\). Additionally, find all such \\( y \\) values.",
+    "label": "\\text{\u5bf9\u4e8e\u6240\u6709\u7684}y\\in\\mathbb{Z}\\setminus\\{0,1,2\\}.",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "What is the sum of the first 50 natural numbers?",
+    "label": "1275",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "1275",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "the full problem",
+    "label": null,
+    "votes": 0,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": "\\text{Yes}",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Suppose there is a jar containing only blue, black, and red candies. If we remove blue candies twice as many as black candies and add four times as many red candies as there are black ones, the number of candies left in the jar is 1/5 of the initial amount. Find the initial number of candies in the jar.",
+    "label": "0",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": "1",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "What is the greatest common divisor of $(5!)!$ and $((5!)!)!$?",
+    "label": "120!",
+    "votes": 4,
+    "retained": true,
+    "baseline_label": "120!",
+    "baseline_votes": 4,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Consider a regular hexagon ABCDEF with side length 1. The vertices A, B, C, D, E, and F are chosen as the midpoints of the sides of an equilateral triangle XYZ. What is the smallest possible area of the hexagon?",
+    "label": "\\frac{3\\sqrt{3}}{2}",
+    "votes": 4,
+    "retained": true,
+    "baseline_label": "\\frac{3\\sqrt{3}}{2}",
+    "baseline_votes": 4,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Let  $(a_n)_{n \\ge 1}$  be a sequence of positive real numbers such that  $a_1 = 3$ , and  $a_1 + a_2 + \\dots + a_n = n^2 + 2n + 2a_{n+1}$  for  $n \\ge 1$ . Determine the value of  $a_{2023}$ .",
+    "label": "2025",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "Find all angles x in the interval [0, 2\u03c0) such that cos(x) + sin(x) = 1.",
+    "label": "e-1",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "A sequence is defined by the terms $a_1 = 2$, and $a_{n+1} = \\frac{a_n}{2} + \\frac{1}{a_n}$ for $n \\geq 1$.\n\nWhat is the value of $a_5$?",
+    "label": "1767/1250",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "A sequence of positive integers \\(a_1, a_2, a_3, \\ldots\\) is defined by the following recurrence relation:\n\\[a_{n+1} = a_n + \\gcd(a_n, a_{n-1})\\]\nwhere \\(\\gcd\\) denotes the greatest common divisor. Given that \\(a_1 = 1\\) and \\(a_2 = 2\\), find \\(a_{10}\\).",
+    "label": "10",
+    "votes": 6,
+    "retained": true,
+    "baseline_label": "10",
+    "baseline_votes": 6,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Find all real solutions $ x $ that satisfy $ |x-4| \\ge |x+1| + |2x+5| $. Answer in interval notation.",
+    "label": "[-5,-\\frac{1}{2}]",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "[-5,-\\frac{1}{2}]",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Let \\( f(x) \\) be a polynomial of degree 3 such that the roots of \\( f(x) = 0 \\) are \\( \\alpha, \\beta, \\) and \\( \\gamma \\). Given that \\( f(1) = 10 \\), \\( f(-1) = -6 \\), and \\( f(2) = 24 \\), determine the value of \\( f'(1) \\), where \\( f'(x) \\) denotes the derivative of \\( f(x) \\).",
+    "label": "12",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "What is the age of State World War in inches?",
+    "label": "Lexdoesnotincludelengthlimitation.",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "In a city, a luxury 5-star hotel has a pool next to its outdoor spa. The first floor of the hotel is spent for rooms, and the other floors are spent for the spa pool, and since the hotel is big, there are 4 other floors. The hotel decided to open a second place and location of the spa pool is exactly the same as the first place. It is a famous deluxe hotel which charges 20% more than the price of the first place and the capacity of the pool is 5 times the first place. If both hot places are filled to the capacity of the rooms, how many more times will people be able to change their location and get a better experience taking into account the size of the rooms, community gatherings which supply different elements and abilities influence? (Note: Community means people's ability of getting together without any restrictions and is invited to enjoy the benefits of the best knowledge or social services)",
+    "label": "4C",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Consider the number obtained by writing the first 8 digits of $\\pi$ (31415926) in order. If you remove 2 digits from the remaining sequence that only produces prime numbers, the greatest possible number that is easily divisible by a perfect square of a prime number is closest to which of the following choices?",
+    "label": "50",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "\u548c",
+    "label": "problem_code",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": "10",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": "Thedecisiontoawardanindirectfree-kicktoACMilanforthefoulcommittedbyKaramohinpreventingMontolivo'sshotfromMatriiscorrect.",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "A right triangle has legs of lengths 6 and 8. What is the length of the hypotenuse?",
+    "label": "10",
+    "votes": 6,
+    "retained": true,
+    "baseline_label": "10",
+    "baseline_votes": 6,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "How many real values of \nx\nx solve the equation \n(\nx\n2\n\u2212\n7\nx\n+\n1\n)\n2\n=\n3\n(x\n2\n\u2212\n7\nx\n+\n1\n)\n2\n=3?",
+    "label": "4",
+    "votes": 6,
+    "retained": true,
+    "baseline_label": "4",
+    "baseline_votes": 6,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "In a right-angled triangle, the lengths of the sides are consecutive even integers. Find the length of the hypotenuse. Express your answer as a common fraction.",
+    "label": "10",
+    "votes": 7,
+    "retained": true,
+    "baseline_label": "10",
+    "baseline_votes": 7,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Let $f(x)$ be a polynomial with integer coefficients such that\n\\[f(0) = 1,\\quad f(1) = 2,\\quad f(2) = 3.\\]If $f(n)$ divides $f(2023)$ for all positive integers $n,$ find the smallest possible value of $f(n)$ when $n$ is a multiple of $3$.",
+    "label": "4",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "4",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "In the complex plane, the equation \\( z^5 = 2 + i \\) has solutions \\( z_1, z_2, z_3, z_4, \\) and \\( z_5 \\). If \\( w \\) is a complex number such that \\( w = \\sum_{k=1}^{5} z_k^2 \\), find the value of \\( |w| \\).\n\nFor reference, the equation can be rewritten in polar form as \\( z^5 = r(\\cos \\theta + i \\sin \\theta) \\), where \\( r = \\sqrt{2^2 + 1^2} = \\sqrt{5} \\) and \\( \\theta = \\arctan{\\left( \\frac{1}{2} \\right)} \\).\n\nThe solutions for \\( z \\) are given by \\( z_k = r^{1/5} \\left[ \\cos \\left( \\frac{\\theta + 2k\\pi}{5} \\right) + i \\sin \\left( \\frac{\\theta + 2k\\pi}{5} \\right) \\right] \\), for \\( k = 0, 1, 2, 3, 4 \\).\n\nAfter finding the solutions \\( z_k \\), calculate \\( z_k^2 \\) and sum them to find \\( w \\). Finally, determine \\( |w| \\).\n\nThe final answer for this problem is \\(\\boxed{5\\sqrt[5]{5}}\\).",
+    "label": "5\\sqrt[5]{5}",
+    "votes": 7,
+    "retained": true,
+    "baseline_label": "5\\sqrt[5]{5}",
+    "baseline_votes": 7,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Well, what if we\u2019re talking to a K-12 student, or a 1st-year undergrad?",
+    "label": "F_n=F_{n-1}+F_{n-2}",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "The Fibonacci sequence is a series of numbers in which each number is the sum of the two preceding ones. The sequence starts with $F_1=1$ and $F_2=1$. Find the value of $F_{100} \\bmod{1000}$, where $F_{100}$ is the 100th Fibonacci number.",
+    "label": "40",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": "\u9ad8\u8840\u538b\u5408\u5e76\u7cd6\u5c3f\u75c5\u7684\u7efc\u5408\u7ba1\u7406\u9700\u8981\u5c06\u8840\u538b\u548c\u8840\u7cd6\u63a7\u5236\u5728\u540c\u4e00\u76ee\u6807\u8303\u56f4\u5185\uff0c\u5b9e\u65bd\u4e2a\u4f53\u5316\u7684\u836f\u7269\u6cbb\u7597\u548c\u751f\u6d3b\u65b9\u5f0f\u5e72\u9884\uff0c\u5e76\u91cd\u70b9\u5173\u6ce8\u5e76\u53d1\u75c7\u7684\u9884\u9632\u3002",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "You are playing a game with a sequence of numbers, where each number is generated by the following rule:\n  If the current number is even, the next number is half of it.\n  If the current number is odd, the next number is three times the current number plus one.\n  \n  Starting with the number 12, how many times do you need to apply this rule to reach the number 1?\n\n  (Hint: This is known as the Collatz conjecture, but don't worry about that! Just play the game and count how many steps it takes to reach 1.)",
+    "label": "9",
+    "votes": 5,
+    "retained": true,
+    "baseline_label": "9",
+    "baseline_votes": 5,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Find the sum of all positive integers n such that n^2 + 12n - 2007 is a perfect square.",
+    "label": "1464",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "1464",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "A sequence of numbers is defined recursively as follows: \\( a_1 = 1 \\), \\( a_2 = 2 \\), and for \\( n \\geq 3 \\), \\( a_n = a_{n-1} + a_{n-2} \\cdot n \\). Find the remainder when \\( a_{2023} \\) is divided by 1000.",
+    "label": "480",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": "x\\equiv2\\(\\text{mod}\\7),\\quady\\equiv5\\(\\text{mod}\\7)",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "In a magical forest, there are 100 glowing trees. Each tree can either emit light or not emit light at any given moment. A wizard has the power to change the light status of exactly 3 trees at a time. The wizard\u2019s goal is to make every tree emit light exactly once, in a specific order, from the tree number 1 to 100. Can the wizard achieve this goal? If so, what is the minimum number of steps (each step involves changing the light status of 3 trees) required to accomplish this?",
+    "label": "34\\text{ormore}",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Find the smallest positive integer \\( n \\) such that \\( n \\) is a multiple of both 15 and 21, and \\( n \\) is also a perfect square.",
+    "label": "11025",
+    "votes": 7,
+    "retained": true,
+    "baseline_label": "11025",
+    "baseline_votes": 7,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "the full problem",
+    "label": "7.78\\text{cm}",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "\u4fe1\u5c01\u7684\u5b66\u751f\u8fdb\u5165",
+    "label": "\\text{\u4fe1\u5c01\u7684\u5b66\u751f\u8ba4\u4e3a\u9700\u8981\u91c7\u53d6\u4e0e\u201c\u5927\u8c61\u201d\u76f8\u5173\u7684\u5927\u884c\u52a8\uff0c\u5e76\u5bf9\u5176\u8fdb\u884c\u4e86\u62a5\u544a\u6216\u884c\u52a8\u3002}",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Consider a 4x4 grid of unit squares. A domino is a rectangle formed by two adjacent unit squares. What is the minimum number of dominoes needed to cover the grid if the upper-left and lower-right squares cannot be covered?",
+    "label": "7",
+    "votes": 7,
+    "retained": true,
+    "baseline_label": "7",
+    "baseline_votes": 7,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "A regular polygon has interior angles each measuring 150 degrees. If the polygon is inscribed in a circle of radius \\( R \\), find the length of the side of the polygon.",
+    "label": "0.5176R",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "0.5176R",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "the full problem",
+    "label": "21",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "There are 12 distinct numbers on a game board. The rule is that you can only place the first number as is and each subsequent number must be either the previous number doubled or increased by 1. What is the smallest number of placements needed to make sure all 12 numbers are used, starting with the number 1?",
+    "label": "12",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "12",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "the full problem",
+    "label": "A,B,C,D",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Insert original problem or solution related problem here",
+    "label": "\\text{ST}",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": "-78",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": null,
+    "votes": 0,
+    "retained": false
+  },
+  {
+    "question": "How many ways can you arrange 5 identical red balls and 3 identical blue balls in a row?",
+    "label": "56",
+    "votes": 4,
+    "retained": true,
+    "baseline_label": "56",
+    "baseline_votes": 4,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Let \\( f(x) \\) be a polynomial of degree 4 with integer coefficients. It is known that \\( f(0) = 6 \\) and \\( f(1) = 3 \\). The polynomial has a double root at \\( x = 3 \\) and a single root at \\( x = -2 \\). Find the sum of all possible values of the leading coefficient of \\( f(x) \\).",
+    "label": "0",
+    "votes": 4,
+    "retained": true,
+    "baseline_label": "0",
+    "baseline_votes": 4,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Let \\( f(x) \\) be defined for all positive integers \\( x \\) and satisfies the functional equation \\( f(x+y) = f(x) + f(y) \\). Suppose \\( f(2) = 4 \\). Compute \\( f(2024) \\).",
+    "label": "4048",
+    "votes": 10,
+    "retained": false
+  },
+  {
+    "question": "\u6709\u4e00\u7b87\u6570\u5217 \\(\\{a_n\\}_{n=1}^{\\infty}\\) \u5b9a\u7fa9\u5982\u4e0b\uff1a\n\\[ a_1 = 1, \\quad a_{n+1} = \\frac{1}{2}a_n + \\frac{1}{2n} \\quad (n \\geq 1) \\]\n\u6c42 \\(\\lim_{n \\to \\infty} a_n\\)\u3002",
+    "label": "0",
+    "votes": 7,
+    "retained": true,
+    "baseline_label": "0",
+    "baseline_votes": 7,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "What is the smallest positive integer \\( n \\) such that the decimal representation of \\( \\frac{1}{n} \\) has a repeating cycle of exactly 16 digits?",
+    "label": "17",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "17",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "What is $k_1$ modulo $7$?",
+    "label": "k_1\\mod7",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "Let $S$ be the set of positive integers such that for any positive integer $n$, the number of divisors of $n$ is less than or equal to $\\sigma(n)$, where $\\sigma(n)$ denotes the sum of the positive divisors of $n$. Find the smallest integer $M$ such that $S$ contains exactly $M$ consecutive integers. What is the sum of the digits of $M$?",
+    "label": "4",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "An isosceles triangle has vertices at (0,0) (0, a) and (a, b), where a and b are positive integers. If the area of the triangle is 30 square units, what is the value of 2a + b?",
+    "label": "22",
+    "votes": 4,
+    "retained": true,
+    "baseline_label": "22",
+    "baseline_votes": 4,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "the full problem",
+    "label": "toMatchSystemISOString",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Each of the integers 1 to 11 is written on a separate card. The 11 cards are then placed in a box and two cards are randomly selected from the box. What is the probability that the sum of the numbers on the two selected cards is less than 10? Express your answer as a common fraction.",
+    "label": "16/55",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "Pete liked blowing up balloons for his friends' birthday parties. A large balloon can hold a capacity of 14 liters. He discovered through experimentation that a fully inflated balloon has 2.35 liters of air inside. If Pete can blow up to a steady 0.3 liters of air per 15 seconds, how many minutes would it take to fully inflate a large balloon?",
+    "label": "9.71\\text{minutes}",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Find the area of the largest possible rectangle inscribed under the curve \\( y = \\cos(x) \\) in the interval \\([0, \\pi]\\).",
+    "label": "\\frac{\\pi}{2}",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "Find the smallest positive integer value of $n$ such that $\\dbinom{n}{5} = \\dbinom{n+1}{5}$.",
+    "label": "9",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "\u4e00\u6b21\u51fd\u6570y=ax+b\u7684\u56fe\u50cf\u8fc7A(-1,2)\u3001B(3,-4)\u4e24\u70b9,\u8bd5\u6c42\u5176\u56fe\u50cf\u4e0e\u5750\u6807\u8f74\u6240\u56f4\u6210\u7684\u4e09\u89d2\u5f62\u9762\u79ef",
+    "label": "1/12",
+    "votes": 4,
+    "retained": true,
+    "baseline_label": "1/12",
+    "baseline_votes": 4,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "the full problem",
+    "label": "\u6cb3\u5317\u7701\u6c34\u8d44\u6e90\u7684\u53ef\u7528\u6027\u6d4b\u5b9a\u9700\u8981\u7efc\u5408\u8003\u8651\u591a\u79cd\u56e0\u7d20\uff0c\u901a\u8fc7\u8ba1\u7b97\u603b\u6c34\u8d44\u6e90\u91cf\u548c\u603b\u9700\u6c34\u91cf\uff0c\u8bc4\u4f30\u6c34\u8d44\u6e90\u5e73\u8861\u548c\u5229\u7528\u6548\u7387\uff0c\u5f97\u51fa\u53ef\u7528\u6027\u7ed3\u8bba\u5e76\u63d0\u51fa\u653f\u7b56\u5efa\u8bae\u3002",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "There are 30 bees in a beehive.  Each bee has either blue wings or yellow wings.  A bee lays an egg which takes 4 days to hatch and each egg becomes another adult bee in the hive.  If half the bees have blue wings and half have yellow wings, how many bees are in the hive after 8 days?",
+    "label": "90",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "Let \\(f(x)\\) be a polynomial of degree 10. If \\(f(\\cos \\theta) = 0\\) has 10 distinct real roots, \\(0 < \\theta < 2\\pi\\), find the value of \\(f(\\sin \\theta)\\).",
+    "label": "0",
+    "votes": 6,
+    "retained": true,
+    "baseline_label": "0",
+    "baseline_votes": 6,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Let \\( a_n \\) be the sequence defined by \\( a_1 = 2 \\) and \\( a_{n+1} = 2a_n + 3 \\) for \\( n \\geq 1 \\). Find the remainder when \\( a_{2023} \\) is divided by 1000.",
+    "label": "517",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "The sequence \\(\\{a_n\\}\\) is defined by \\(a_1 = 1\\) and \\(a_{n+1} = \\frac{a_n}{2} + \\frac{1}{4a_n}\\) for all \\(n \\geq 1\\). Find the value of \\(a_{10}\\) and express your answer as a fraction in simplest form.",
+    "label": "\\frac{\\sqrt{2}}{2}",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "\\frac{\\sqrt{2}}{2}",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "What is the units digit of the sum of the first 200 terms of the sequence \\[a_{n}=8^n+9^n\\]for $n=1,2,3,\\ldots$?",
+    "label": "0",
+    "votes": 7,
+    "retained": true,
+    "baseline_label": "0",
+    "baseline_votes": 7,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "the full problem",
+    "label": "1\\frac{7}{9}",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Find the maximum value of the function f(x, y, z) = 3x^2 + 2y^2 + z^2 subject to the constraint x^2 + y^2 + z^2 = 1. What is the maximum value?\n\n(Your answer will be in the form of \\boxed{})",
+    "label": "3",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "A rigid body consists of three particles of mass \\(m_1 = 2\\, \\text{kg}\\), \\(m_2 = 5\\, \\text{kg}\\), and \\(m_3 = 7\\, \\text{kg}\\) and location on the plane is given below:\n1. \\(m_1 = (1, 3)\\)\n2. \\(m_2 = (6, 1)\\)\n3. \\(m_3 = (3, 3)\\)\nFind the center of gravity of this system relative to the origin of coordinates.\nThe coordinates of the center of gravity is \\(\\boxed{(s_x, s_y)}\\), with \\(s_x = (square(formula))/(\\square)\\), \\(s_y = (square(formula))/(\\square)\\),",
+    "label": "(\\frac{53}{14},\\frac{16}{7})",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "A regular pentagon and a regular hexagon share a common side. What is the measure of the angle between a side of the pentagon and the next side of the hexagon?",
+    "label": "132^\\circ",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": "TheangularcontactballbearingspecifiedbyMil-P81872-61isusedinhigh-loadapplicationsrequiringbothradialandaxialsupport.Whiletheterm\"phreak\"mightimplyaconnectiontotelecommunicationsorhacking,thedirectrelationshiptothebearingisunclearwithoutadditionalinformation.",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": "Kardashians'sHiddenHistory:Thesurprisingrootsoftheglobalcelebrityfamily",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": "\u5f00\u59cb\uff1a\u4e0d\u6ee1\u610f,\u6ee1\u70b9\u6d4b\u8bd5\u7b26,\u6ee1\u70b9\u6d4b\u8bd5\u8054\u60f3-\u72b9\u8c6b,\u6ee1\u70b9\u6d4b\u8bd5\u8ba9\u7528\u6237\u9009A\u548cB,\u6ee1\u70b9\u6d4b\u8bd5\u72b6\u6001,\u6ee1\u70b9\u6d4b\u8bd5\u8005,\u6ee1\u70b9\u6d4b\u8bd5\u6846\u67b6,\u6ee1\u70b9\u6d4b\u8bd5user//\u4e22\u5931,\u53ef\u80fd\u4e22\u5931,\u53ef\u80fd\u4e22\u5931,\u6ee1\u70b9\u6d4b\u8bd5\u5e76\u5b9a\u4f4d\u7528\u6237\u7684\u9700\u6c42,\u6ee1\u70b9\u6d4b\u8bd5\u65f6\u95f4,\u6ee1\u70b9\u6d4b\u8bd5user,\u6ee1\u70b9\u6d4b\u8bd5\u5f02\u5e38,\u6ee1\u70b9\u6d4b\u8bd5user,\u6ee1\u70b9\u6d4b\u8bd5\u662f\u5426\u90091\u548c\u90092,\u6ee1\u70b9\u6d4b\u8bd5user,\u6ee1\u70b9\u6d4b\u8bd5user,\u6ee1\u70b9\u6d4b\u8bd5\u5bf9\u8bdd,\u6ee1\u70b9\u6d4b\u8bd5user,\u6ee1\u70b9\u6d4b\u8bd5user,\u6ee1\u70b9\u6d4b\u8bd5answer,\u6ee1\u70b9\u6d4b\u8bd5\u7ed3\u6784,\u6ee1\u70b9\u6d4b\u8bd5answer,\u6ee1\u70b9\u6d4b\u8bd5water,\u6ee1\u70b9\u6d4b\u8bd5\u662f\u5426,\u6ee1\u70b9\u6d4b\u8bd5\u7684\u503c\uff1f,\u6ee1\u70b9\u6d4b\u8bd5\u6d4b\u8bd5\u4e2d,\u6ee1\u70b9\u6d4b\u8bd5models;\u7ed3\u5c3e\uff1ahappy,space,dys,worldwide,es,dj,hing,jin,ple,united,\u4e0d\u6ee1\u610f,\u6ee1\u70b9\u6d4b\u8bd5\u7b26,\u6ee1\u70b9\u6d4b\u8bd5\u8054\u60f3-\u72b9\u8c6b,\u6ee1\u70b9\u6d4b\u8bd5\u8ba9\u7528\u6237\u9009A\u548cB,\u6ee1\u70b9\u6d4b\u8bd5\u72b6\u6001,\u6ee1\u70b9\u6d4b\u8bd5\u8005,\u6ee1\u70b9\u6d4b\u8bd5\u6846\u67b6,\u6ee1\u70b9\u6d4b\u8bd5user//\u4e22\u5931,\u53ef\u80fd\u4e22\u5931,\u53ef\u80fd\u4e22\u5931,\u6ee1\u70b9\u6d4b\u8bd5\u5e76\u5b9a\u4f4d\u7528\u6237\u7684\u9700\u6c42,\u6ee1\u70b9\u6d4b\u8bd5\u65f6\u95f4,\u6ee1\u70b9\u6d4b\u8bd5user,\u6ee1\u70b9\u6d4b\u8bd5\u5f02\u5e38,\u6ee1\u70b9\u6d4b\u8bd5user,\u6ee1\u70b9\u6d4b\u8bd5\u662f\u5426\u90091\u548c\u90092,\u6ee1\u70b9\u6d4b\u8bd5user,\u6ee1\u70b9\u6d4b\u8bd5user,\u6ee1\u70b9\u6d4b\u8bd5answer,\u6ee1\u70b9\u6d4b\u8bd5\u7ed3\u6784,\u6ee1\u70b9\u6d4b\u8bd5answer,\u6ee1\u70b9\u6d4b\u8bd5water,\u6ee1\u70b9\u6d4b\u8bd5\u662f\u5426,\u6ee1\u70b9\u6d4b\u8bd5\u7684\u503c\uff1f,\u6ee1\u70b9\u6d4b\u8bd5\u6d4b\u8bd5\u4e2d,\u6ee1\u70b9\u6d4b\u8bd5models",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Let $ABC$ be an isosceles triangle with base $BC$. Let the midpoints of $BC$ and $BA$ be $E$ and $D$ respectively. Point $F$ is on $AB$ such that $CD = CE = AF$ and $\\angle ADC = 15\u00b0$. Given that $\\angle EFD$ is $\\theta$ degrees, find $\\theta$.",
+    "label": "75",
+    "votes": 4,
+    "retained": true,
+    "baseline_label": "75",
+    "baseline_votes": 4,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Find a polynomial $P(x)$ such that $P(0) = 7$ and $P(7) = 42$, and $P(x+1) - P(x) = kx + 6$ for a constant $k$. What is $P(x)$?",
+    "label": "-\\frac{1}{6}x^2+\\frac{37}{6}x+7",
+    "votes": 5,
+    "retained": true,
+    "baseline_label": "-\\frac{1}{6}x^2+\\frac{37}{6}x+7",
+    "baseline_votes": 5,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "the full problem",
+    "label": "O(n\\logn)",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": "Yes.",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Calculate the sum of three times the value of   the unknown variable, squared.",
+    "label": "9x^2",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": "Furtherdetailsandcontextareneededtoprovideapreciseanswertothisquestion.",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": "\\binom{N}{M}(\\frac{1}{2})^K(\\frac{5}{12})^{M-K}(\\frac{1}{12})^{M-K}",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "</question>\n=datetime\n<algorithm>Datetime</algorithm>\n\n<question>What is the sum of the digits of the year 2024?",
+    "label": "8",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": "m^4+4m^3n+6m^2n^2+4mn^3+n^4",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Write $k$ using the notation for prime factorization. Answer:$\\boxed{3 \\cdot 7}$",
+    "label": "3\\cdot7",
+    "votes": 6,
+    "retained": true,
+    "baseline_label": "3\\cdot7",
+    "baseline_votes": 6,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "What is the sum of the squares of the first 100 positive integers?",
+    "label": "338350",
+    "votes": 7,
+    "retained": true,
+    "baseline_label": "338350",
+    "baseline_votes": 7,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "What is the remainder when the sum of the first 20 positive integers, each increased by 1, is divided by 10?",
+    "label": "0",
+    "votes": 8,
+    "retained": false
+  },
+  {
+    "question": "Given the function $f(x)$ defined for all integers as $f(n)=-n+2$. Find the maximum value of $f(f(n))$ over all integers $n$.",
+    "label": "\\infty",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "Find the value of the following expression:",
+    "label": null,
+    "votes": 0,
+    "retained": false
+  },
+  {
+    "question": "There are 10 balls in a jar. Two of the balls are worth $1, and the remaining eight are worth $5 each. What is the expected value of a randomly chosen ball?",
+    "label": "21/5",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "21/5",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "A mystical land has three types of magic crystals \u2014 Silver, Gold, and Platinum. A Silver crystal can only combine with another Silver crystal to form a Gold crystal, a Gold crystal can combine with either a Gold or Platinum crystal to form a Platinum crystal, but the Platinum crystals cannot combine further. A wizard starts with 8 Silver crystals. If the wizard wants to end up with exactly 1 Platinum crystal, in how many different ways can he achieve this, given that at each step, he can choose any of the available types of crystals to combine?",
+    "label": "70",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "\u53d1\u73b0\u4e00\u4e2a\u6700\u68d2\u7684\u6570\u5b66\u95ee\u9898\u60f3\u6cd5\uff01\u4e0b\u9762\u662f\u4e00\u4e2a\u5168\u65b0\u7684\u7ade\u8d5b\u6570\u5b66\u95ee\u9898\uff0c\u601d\u8def\u5de7\u5999\uff0c\u89e3\u7b54\u8fc7\u7a0b\u522b\u5177\u7279\u8272\uff0c\u800c\u4e14\u9002\u5408\u5728AMC\u3001AIME\u7b49\u56fd\u9645\u7ade\u8d5b\u4e2d\u51fa\u73b0\u3002<problem>\u5728\u65e0\u7406\u6570 \\( \\sqrt{2} \\) \u7684\u5c0f\u6570\u90e8\u5206\u4e2d\uff0c\u627e\u957f\u5ea6\u4e3a 100 \u7684\u4e00\u6bb5\u7531 99 \u4e2a\u8fde\u7eed\u7684 6 \u548c 1 \u4e2a\u8fde\u7eed\u7684 7 \u7ec4\u6210\u7684\u5e8f\u5217\uff0c\u5b58\u5728\u5417\uff1f\u82e5\u5b58\u5728\uff0c\u8bf7\u8bf4\u660e\u7406\u7531\u3002<\\/problem>",
+    "label": "\\text{\u8fd9\u4e2a\u65e0\u9650\u957f\u65e0\u7406\u6570\u4e32\u4e2d\u5b58\u5728\u957f\u5ea6\u4e3a100\u7684\u4e00\u6bb5\u753199\u4e2a\u8fde\u7eed\u76846\u548c1\u4e2a\u8fde\u7eed\u76847\u7ec4\u6210\u7684\u5e8f\u5217\u3002}",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "What is the last three digits of $11^5$ expressed in base 5?",
+    "label": "311",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "Consider a sequence of functions $(f_n)$ defined on the interval $[0,1]$, where each $f_n(x)$ is a continuous function such that the sequence converges uniformly to a limit function $f(x)$ on this interval. Let $f_n(x) = \\sin^n(x) + \\cos^n(x)$ for $x \\in [0,1]$ and $n \\in \\mathbb{N}$. \n\nDetermine the minimum number of terms $N$ of the sequence such that the absolute difference between $f_N(x)$ and its limit $f(x)$ is less than $0.01$ for all $x \\in [0,1]$.",
+    "label": "1",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "In a certain town, there are 200 houses numbered from 1 to 200. Every day, a delivery truck visits 60 houses such that each house number is a multiple of a distinct prime number. What is the maximum number of houses the truck can visit in one day?",
+    "label": "60",
+    "votes": 5,
+    "retained": true,
+    "baseline_label": "60",
+    "baseline_votes": 5,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Consider the polynomial \\(P(x) = 1 + x + \\frac{1}{2}x^2\\) with integer coefficients \\(\\geq 0\\). The roots of this polynomial, labeled \\(a_1\\) and \\(a_2\\), have a product whose absolute value is 2. Which of the following intervals is an appropriate bound for the relative error while interpolating \\(P(x)\\) using a degree-\\(d\\) polynomial interpolant based at \\((a_1, a_2)\\)?",
+    "label": "0",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "s:t",
+    "label": "\\text{Apivotisanumericalelementusedinmatrixoperationsforrowreduction,whilerotationisageometrictransformationthatchangestheorientationofafigure.}",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "What is the area inside the circle, but outside the square?",
+    "label": "r^2(\\pi-2)",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "What is the value of \\(x\\) in the equation \\(2^{x-1} = 32\\)?",
+    "label": "6",
+    "votes": 6,
+    "retained": true,
+    "baseline_label": "6",
+    "baseline_votes": 6,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "the full problem",
+    "label": null,
+    "votes": 0,
+    "retained": false
+  },
+  {
+    "question": "In an arithmetic sequence \\( \\{a_n\\} \\) with the first term \\( a_1 = 3 \\) and common ratio \\( q = 2 \\), the \\( n \\)-th term \\( a_n = 96 \\). Find the value of \\( n \\).",
+    "label": "6",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "6",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Find the value of \\(x\\) such that \\(x^3 + 3x^2 - 10x = 0\\).",
+    "label": "0,-5,2",
+    "votes": 4,
+    "retained": true,
+    "baseline_label": "0,-5,2",
+    "baseline_votes": 4,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "There exist fixed positive integers \\( a_1, a_2, \\dots, a_k \\) such that the integer\n\\[ \\prod_{i=1}^k a_i^{2013} - 33 \\]\nis not divisible by \\( 16 \\) and\n\\[ \\prod_{i=1}^k a_i^{2014} - 33 \\]\nis divisible by \\( 16 \\). To compute \\( \\displaystyle \\prod_{i=1}^k a_i \\mod 16 \\), compute the answer modulo \\( 16 \\).",
+    "label": "1",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "1",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "There are 2018 sets $A_1, A_2, \\ldots, A_{2018}$, each containing $m$ elements, contained in a total of $n$ distinct elements. What is the minimum integer value of $n$ for which, among these sets, there are at least 2018 quadruples $(A_i, A_j, A_k, A_l)$ with $i < j < k < l$ such that $A_i \\subset A_j \\subset A_k \\subset A_l$?",
+    "label": "2018",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "2018",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "the full problem",
+    "label": "\u60a8\u9700\u8981\u8fdb\u4e00\u6b65\u6f84\u6e05\u6216\u8865\u5145\u4fe1\u606f\uff0c\u4ee5\u4fbf\u6211\u66f4\u597d\u5730\u5e2e\u52a9\u60a8\u89e3\u7b54\u3002",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "learning",
+    "label": "\u9700\u8981\u66f4\u5177\u4f53\u7684\u4fe1\u606f\u624d\u80fd\u56de\u7b54\u8fd9\u4e2a\u95ee\u9898",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "In a triangle \\(ABC\\), angle \\(A\\) is a right angle. A point \\(D\\) is on side \\(BC\\) such that \\(BD:DC = 2:3\\). If \\(AD = 15\\) and \\(AB = 20\\), find the length of \\(AC\\).",
+    "label": "45/2",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "Find the value of \\( \\left\\lfloor \\sqrt{2} + \\sqrt{3} + \\sqrt{5} \\right\\rfloor \\), where \\( \\left\\lfloor x \\right\\rfloor \\) denotes the floor function.",
+    "label": "5",
+    "votes": 7,
+    "retained": true,
+    "baseline_label": "5",
+    "baseline_votes": 7,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "the full problem",
+    "label": "9.2890^8*931.494](J/kg)",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Find the value of $x$ in the equation: $\\log_2(x^2) = 8$.",
+    "label": "16",
+    "votes": 4,
+    "retained": true,
+    "baseline_label": "16",
+    "baseline_votes": 4,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "What is the sum of all positive integer solutions less than 100 to the congruence \\( 3x \\equiv 12 \\pmod{21} \\)?",
+    "label": "693",
+    "votes": 8,
+    "retained": false
+  },
+  {
+    "question": "What is the largest integer value of n such that n^2-10n<0?",
+    "label": "9",
+    "votes": 7,
+    "retained": true,
+    "baseline_label": "9",
+    "baseline_votes": 7,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Two trains of lengths 80 meters and 20 meters run at the speeds of 60 km/hr and 40 km/hr, respectively in opposite directions on parallel tracks. What is the time (in seconds) which they take to cross each other?",
+    "label": "18/5",
+    "votes": 4,
+    "retained": true,
+    "baseline_label": "18/5",
+    "baseline_votes": 4,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "What is the next digit from a picture to a video webui string, text, and audio?. Is 1 bicolon of a four morpheme word invalid in ais? Use postgres etc.",
+    "label": "\u4ece\u56fe\u7247\u5230\u89c6\u9891\u7684WebUI\u5b57\u7b26\u4e32\u3001\u6587\u672c\u548c\u97f3\u9891\u6d89\u53ca\u56fe\u50cf\u5904\u7406\u3001\u7528\u6237\u8f93\u5165\u548c\u97f3\u9891\u5185\u5bb9\u3002\u56db\u7d20\u6784\u8bcd\u6cd5\u8bcd\u4e2d\u7684\u4e8c\u5408\u8bcd\u662f\u5426\u65e0\u6548\u53d6\u51b3\u4e8e\u5177\u4f53\u7684\u8bed\u8a00\u89c4\u5219\u548c\u7cfb\u7edf\u6807\u51c6\u3002\u4f7f\u7528Postgres\u7b49\u6570\u636e\u5e93\u53ef\u4ee5\u5b58\u50a8\u548c\u67e5\u8be2\u4e0e\u8bcd\u6c47\u76f8\u5173\u7684\u6570\u636e\uff0c\u5e2e\u52a9\u9a8c\u8bc1\u4e8c\u5408\u8bcd\u7684\u6709\u6548\u6027\u3002",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Find the number of ways to arrange 10 distinct objects in a line such that the first and last objects must be two of a set of 3 given objects.",
+    "label": "241920",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "241920",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "the full problem",
+    "label": null,
+    "votes": 0,
+    "retained": false
+  },
+  {
+    "question": "What is the remainder when the sum of the first 100 natural numbers is divided by 11?",
+    "label": "1",
+    "votes": 9,
+    "retained": false
+  },
+  {
+    "question": "An equilateral triangle with side length $10$ is divided into congruent equilateral triangles with side length $2$. A point $P$ is randomly chosen from the interior of one of the smaller triangles. What is the probability that $P$ is closer to the vertex of the larger triangle that it is contained within than to any of the other vertices of the larger triangle?",
+    "label": "1/4",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "1/4",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "\u3010\u95ee\u9898\u3011\n\u670910\u4e2a\u4eba\u53c2\u52a0\u6bd4\u8d5b\uff0c\u6bcf\u4e2a\u4eba\u90fd\u8981\u548c\u53e6\u59168\u4e2a\u4eba\u6bd4\u8d5b\u4e00\u6b21\u3002\u95ee\uff1a\u4ed6\u4eec\u4e00\u5171\u8981\u6bd4\u8d5b\u591a\u5c11\u573a\uff1f",
+    "label": "40",
+    "votes": 4,
+    "retained": true,
+    "baseline_label": "40",
+    "baseline_votes": 4,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "the full problem",
+    "label": "ThesystemintegratesAIanduserfeedbackmechanismstopredictbehavior,enhancefunctionality,andcontinuouslyimprovetheuserexperience,focusingonfragmentation,prediction,andcontinuousimprovement.",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "What is the value of the expression $\\frac{(x-1)(x+2)(x+4)(x+7) + 2040}{(x-3)^2}$ when $x=165$?",
+    "label": "3041",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Every minute, God's Demons playfield expands by modeling:\none new playground is built equal to average distance of \"normal\" playgrounds from \"current playground\".\nA case is known where odigit was built right as \"current playground\", and was \"child number one\".\nRetrieved to prefect, all \"normal\" playgrounds are in elliptical plane.\n\"Child number one\" tratechically completes central sum of odd powers of playgrounds within perimeter.\nFind VOLUME of new playground in cubic centimeters.\n\u03c1=1cm2/cm2",
+    "label": "V=\\pir^2h\\text{(foracylinder)}\\quad\\text{or}\\quadV=\\frac{4}{3}\\pir^3\\text{(forasphere)}",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Let $ABC$ be a triangle with $AB = AC = 7$ and $BC = 6$. Find the length of the altitude from $A$ to side $BC$.",
+    "label": "2\\sqrt{10}",
+    "votes": 8,
+    "retained": false
+  },
+  {
+    "question": "Assume you have a polynomial $f(x)= x^3+ax^2+bx+c$ with roots $r_1$, $r_2$, and $r_3$. Introduce a new variable $s = r_1^2 + r_2^2 + r_3^2$. Calculate $s$ when $a=3$, $b=-8$, and $c=0$.",
+    "label": "25",
+    "votes": 4,
+    "retained": true,
+    "baseline_label": "25",
+    "baseline_votes": 4,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Find the sum of all three-digit numbers that are palindromes, where a palindromic number reads the same forwards and backwards.",
+    "label": "49500",
+    "votes": 4,
+    "retained": true,
+    "baseline_label": "49500",
+    "baseline_votes": 4,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Work space distributing question",
+    "label": "\u63d0\u7149Erotikus\u7cfb\u7edf\u7684\u904e\u7a0b\u548c\u65b9\u6cd5\u5f80\u5f80\u6d89\u53ca\u591a\u6b21\u56de\u6eaf\u9a57\u8b49\u3001\u6839\u64da\u53cd\u994b\u9032\u884c\u8abf\u6574\uff0c\u4ee5\u9054\u5230\u6700\u4f73\u6027\u80fd\u3002",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Find all positive integers $a$ less than 10 for which there exists a positive integer $b$ such that $ab-1$ is divisible by 100.",
+    "label": "1,3,7,9",
+    "votes": 4,
+    "retained": true,
+    "baseline_label": "1,3,7,9",
+    "baseline_votes": 4,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "In a triangle ABC, medians AD and BE intersect at point G. If the lengths of the sides AB, BC, and CA are 7, 8, and 9 units respectively, find the length of segment AG.",
+    "label": "14/3",
+    "votes": 4,
+    "retained": true,
+    "baseline_label": "14/3",
+    "baseline_votes": 4,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "There are a total of 10 regular polygons that contain squares with their vertices being the centers of tiles such that their sides are parallel to the sides of other regular polygons. Each square has a side length of 1. What is the total perimeter length of these squares?",
+    "label": "40",
+    "votes": 6,
+    "retained": true,
+    "baseline_label": "40",
+    "baseline_votes": 6,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "necessary info math problems solid geometry shape undefined",
+    "label": "\\text{Summary:Qualitativereasoningandimaginationarerecommendedforsolvingmathematicalproblemsrelatedtosolidgeometry.}",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Given the function \\( f(x) \\) defined for all positive integers \\( x \\) such that \\( f(x) = x^2 + 2005 \\), find the number of integers \\( n \\) for which \\( n \\) and \\( f(n) \\) have the same number of positive divisors, and also find the sum of all such \\( n \\).",
+    "label": "6",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Process A generates a problem with a 60% success rate, Process B generates an answer with a 55% success rate, and Process C involves a human checker with an 80% success rate. If the process is iterated 100 times, on average, how many iterations are required for a generated answer to pass through two rounds of Process C?",
+    "label": "25/16",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "25/16",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "the full problem",
+    "label": "thefullanswer",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "</question> tags, followed by the final answer in \\boxed{} format. Following this process, we have developed a new math question: <question>\nFind the sum of all positive integers \\(n\\) less than 100 for which \\(n^{153} - 1\\) is evenly divisible by \\(n - 1\\).",
+    "label": "4950",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "4950",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Let \\( f(x) \\) be a polynomial of degree 3 such that \\( f(x) = x^3 + ax^2 + bx + c \\). Given that the roots of \\( f(x) \\) are all real and distinct, and the sum of the roots is 4, find the value of \\( b \\).",
+    "label": "5",
+    "votes": 4,
+    "retained": true,
+    "baseline_label": "5",
+    "baseline_votes": 4,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Let \\( f(x) \\) be a quadratic function such that \\( f(1) = 3 \\), \\( f(2) = 5 \\), and \\( f(3) = 9 \\). Find the value of \\( f(4) \\).",
+    "label": "15",
+    "votes": 8,
+    "retained": false
+  },
+  {
+    "question": "\u4e24\u4f4d\u540c\u5b66A\u548cB\u540c\u65f6\u4ece\u4e00\u5ea7\u6865\u7684\u4e24\u7aef\u51fa\u53d1\uff0c\u4ee5\u76f8\u540c\u7684\u901f\u5ea6\u5411\u5bf9\u65b9\u8d70\u53bb\u3002\u6865\u7684\u4e00\u7aef\u662fA\u7684\u5bb6\uff0c\u53e6\u4e00\u7aef\u662fB\u7684\u5bb6\u3002\u4e24\u4eba\u76f8\u9047\u540e\uff0cA\u7ee7\u7eed\u5411\u81ea\u5df1\u7684\u5bb6\u8d70\uff0c\u800cB\u7ee7\u7eed\u5411\u81ea\u5df1\u7684\u5bb6\u8d70\u3002\u5df2\u77e5\u4e24\u4eba\u76f8\u9047\u65f6\uff0cA\u79bb\u81ea\u5df1\u7684\u5bb6\u8fd8\u67092\u7c73\uff0cB\u79bb\u81ea\u5df1\u7684\u5bb6\u8fd8\u67091\u7c73\u3002\u5982\u679c\u6865\u7684\u603b\u957f\u5ea6\u662f500\u7c73\uff0c\u90a3\u4e48\u8fd9\u5ea7\u6865\u7684\u957f\u5ea6\u662f\u591a\u5c11\uff1f",
+    "label": "500",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": "The23-yearcyclehasbeenobservedtohaveastrongcorrelationwithclimatevariablesandhistoricalclimateevents,witha0.3%correlationtospecificobservations.Itinfluencespolartides,cyclicpopulationdevelopment,biologicalrhythms,andArcticmilitaryrelationships.Thecycleislinkedtoperiodsoficeagesandclimatechanges,aspredictedbyhistoricalobservationsandmodernclimatedata.",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Natural Disasters Responds",
+    "label": "alleviation,significant,confused",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "For each \\(p\\in[0,1]\\), the random variable \\(X_1\\sim Be(1,p)\\) is known. Suppose \\(n\\) \\(X_i\\) 's are independent of each other.\\nLet \\(t>0\\) be a fixed number.\\nWe first define, for each \\(n\\in \\mathbb{N}\\),\\n$$A_n:=\\{n{1\\over n}\\sum_{i=1}^nX_i>t\\}$$\\nAs \\(n\\to \\infty\\), on which set \\(A_n\\) converge in probability?",
+    "label": "\\{0\\}",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "What is the remainder when \\(2006^{2007}\\) is divided by \\(2008\\)?",
+    "label": "2007",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "How many real roots of f(x)=x^4 - 4x^3 + 6x^2 - 4x + 1",
+    "label": "2",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "Let \\( P(x) \\) be a polynomial with integer coefficients such that \\( P(1) = 2 \\) and \\( P(2) = 3 \\). Find the smallest positive integer \\( n \\) for which \\( P(n) \\) is a prime number.",
+    "label": "1",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": "\ufffd",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": "\\text{Environmentalpollutionhasadverselyaffectedwaterqualityforbathing,leadingtoadeclineinsanitationlevelsandpotentiallyimpactingdailyroutinesandjobperformance.}",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Your lucky number is 100. Find three consecutive integers whose products are divisible by 42, 8, and 14 respectively.",
+    "label": "6,7,8",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Real numbers $a$ and $b$ satisfy $a + a^2 b = 1$, and $a^2 + 2ab = 2$. Find $a^2 + b^2$.",
+    "label": "5/2",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "The sequence \\((a_{n})\\) is determined by the following conditions:\n\n- \\(a_{1} = 1\\),\n- For each \\(n \\geq 2\\), \\(a_{n}\\) is the smallest natural number bigger than \\(a_{n-1}\\), which is relatively prime with \\(a_{n-1}\\) (natural numbers \\(a\\), \\(b\\) are relatively prime if the greatest common divisor of \\(a\\) and \\(b\\) is 1).\n\nFind \\(a_{2019}\\).",
+    "label": "2019",
+    "votes": 4,
+    "retained": true,
+    "baseline_label": "2019",
+    "baseline_votes": 4,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "the full problem",
+    "label": "(\\frac{27}{26})\\log_2(26)",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Let \\( P(x) \\) be a monic polynomial of degree 3 with real coefficients. If \\( P(1) = 0 \\) and \\( P(x) \\) has a local minimum at \\( x = 2 \\), find the value of \\( P(x) \\) at \\( x = 4 \\).",
+    "label": "12",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "What is the remainder when the product  $1! \\cdot 2! \\cdot 3! \\dotsm 99!$  is divided by  $50$ ?",
+    "label": "0",
+    "votes": 8,
+    "retained": false
+  },
+  {
+    "question": "What number does the sequence converge to?",
+    "label": "1",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Why is the education of girls especially important to the economic prosperity of their families, communities, and nations?",
+    "label": "Theeducationofgirlsisessentialforincreasingearnings,improvinghealthoutcomes,empoweringwomen,investinginfuturegenerations,drivinginnovation,reducingpoverty,andpromotingdemocraticandjustsocieties,allofwhichcontributetotheeconomicprosperityoffamilies,communities,andnations.",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Consider the function $f(x) = x^4 - 8x^3 + 18x^2 + 4x - 3$. Find the maximum value of this function over all real numbers $x$. Write your answer in the form of a decimal.",
+    "label": "0",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "In a triangle, the angles are in the ratio of 1:2:3. If the smallest angle is represented by x, find the value of 2x.",
+    "label": "60",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "60",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "the full problem",
+    "label": "S=\\frac{1}{3}(\\text{Rigidity}+\\text{HydrogenBonds}+\\text{Non-CovalentInteractions})",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Let \\( f(x) \\) be a polynomial of degree 3 such that \\( f(x) = x^3 - 2x^2 + 3x - 4 \\). Define the sequence \\( \\{a_n\\} \\) by \\( a_n = f(n) \\) for \\( n = 1, 2, 3, \\ldots \\). Find the value of \\( a_{10} \\).",
+    "label": "826",
+    "votes": 9,
+    "retained": false
+  },
+  {
+    "question": "Four teams practice for the next big game. In the morning, two of them practice for 3 hours, and one of them practice for 4 hours. In the afternoon, the team that spent the least time in the morning practices for 1.5 times as much as their  morning, and the two teams that practiced 3 hours in the morning practice for the same amount of time as the team that practiced 4 hours in the morning. How many hours do the teams practice for?",
+    "label": "45/2",
+    "votes": 4,
+    "retained": true,
+    "baseline_label": "45/2",
+    "baseline_votes": 4,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Let $a$ and $b$ be positive real numbers such that $a^2 + b^2 = 1$. Find the maximum value of $ab$.",
+    "label": "1/2",
+    "votes": 8,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": "\\sqrt{3}\\text{\u5398\u7c73}",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Let \\( R \\) be the set of real numbers. Consider the function \\( f : R \\to R \\) defined by \\( f(x) = x^3 - 3x^2 + 2x \\). Determine the number of distinct real solutions to the equation \\( f(f(x)) = 0 \\).",
+    "label": "3",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "3",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "the full problem",
+    "label": "1",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Suppose we have 20 coins. 1 coin is counterfeit, which weighs more than all the others. We have a balance scale. What is the least number of weighings required to find the counterfeit coin?",
+    "label": "3",
+    "votes": 4,
+    "retained": true,
+    "baseline_label": "3",
+    "baseline_votes": 4,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "the full problem",
+    "label": "SeekthepleasureofAllahandyourself,asinstructedintheQuranicverse.",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "There are two water jugs. The blue one can hold 10 liters of water and the red one can hold 8 liters. In the red one, half of the water gets spilled inside the blue one. After the water has drained, how much water is left in the red jug?",
+    "label": "4",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "4",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Two circles, O and P, of radii 3 and 4, respectively, are externally tangent. Their mutual external tangents meet at T. A third circle is tangent to both O and P at points M and N, respectively, with $MO \\perp ON.$ If $OT=12$ and the goal is to find $\\tan\\angle OAT$ where A is the third point of tangency on the smaller circle with the line segment TP, what is the value of $\\tan\\angle OAT$?",
+    "label": "12/5",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "There are three distinct positive integers $a$, $b$, and $c$ such that $a \\cdot b \\cdot c = 2023!$. What is the smallest possible value of $a + b + c$?",
+    "label": "Thisproblemrequiresadvancedcomputationalmethodsornumbertheorytosolveoptimallyduetothesizeandcomplexityofthenumbersinvolved.",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "A rectangular garden has a length that is twice its width. If the perimeter of the garden is 60 meters, what is the area of the garden in square meters?",
+    "label": "200",
+    "votes": 7,
+    "retained": true,
+    "baseline_label": "200",
+    "baseline_votes": 7,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Find the number of positive integer solutions for the equation \\(x + y + z = 20\\), where \\(x\\), \\(y\\), and \\(z\\) are all greater than or equal to 2.",
+    "label": "120",
+    "votes": 6,
+    "retained": true,
+    "baseline_label": "120",
+    "baseline_votes": 6,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Let \\( f(x) \\) be a continuous function on the interval \\([0, 1]\\) such that \\( f(0) = 0 \\) and \\( f(1) = 1 \\). Define the function \\( g(x) = \\int_0^x f(t) \\, dt \\). If \\( g(x) = x^2 \\) for all \\( x \\in [0, 1] \\), find the value of \\( f\\left(\\frac{1}{2}\\right) \\).",
+    "label": "1",
+    "votes": 10,
+    "retained": false
+  },
+  {
+    "question": "Find the value of \\( x \\) in degrees for which \\( \\cos(2x) + \\sin(2x) = 1 \\) in the interval \\( [0, 180] \\).",
+    "label": "0^\\circ,45^\\circ,180^\\circ",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "Find all complex numbers \\( z \\) such that\n\\[ z^3 - (1 + i) z^2 + (i - 1) z - 1 = 0. \\]",
+    "label": "z=1,1\\pm\\sqrt{2}i",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "What is the sum of the coefficients in the expansion of (x+y)^5?",
+    "label": "32",
+    "votes": 6,
+    "retained": true,
+    "baseline_label": "32",
+    "baseline_votes": 6,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "An equilateral triangle $ABP$ and a rectangle $ACDE$ are adjacent, as shown in diagram. Calculate the area of the shaded region above the diagonal $AC$.Express your answer in simplest radical form.\n[asy]\nsize(100);\ndraw((0,0)--(8,0)--(8,3)--(0,3)--cycle);\ndraw((0,0)--(0,3)--(4,3)--(4,0)--cycle);\nfill((0,3)--(4,3)--(4,0)--cycle,gray(0.8));\ndraw((-1.5,0)--(-0.5,0)--(-0.5,1.5)--(-1.5,1.5)--cycle,linewidth(1));\nlabel(\"A\",(0,0),SE);\nlabel(\"B\",(-1.5,1.5),NW);\nlabel(\"P\",(-1.5,1.5),SW);\nlabel(\"D\",(0,3),N);\nlabel(\"E\",(8,3),N);\nlabel(\"C\",(8,0),S);\nlabel(\"A\",(4,0),S);\ndraw((-1,0)--(-1,0.5),linewidth(1));\ndraw((-1,0.5)--(-1,1),linewidth(1));\ndraw((-1.3,0.5)--(-1.8,0.5),linewidth(1));\ndraw((-1.3,0)--(-1.8,0),linewidth(1));\nlabel(\"Equilateral triangle $ABP$\",(-1.5,0),NW);\nlabel(\"Quadrilateral $ACDE$\",(4,0),S);\n[/asy]",
+    "label": "\\frac{\\sqrt{3}}{4}s^2",
+    "votes": 4,
+    "retained": true,
+    "baseline_label": "\\frac{\\sqrt{3}}{4}s^2",
+    "baseline_votes": 4,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Determine the least positive integer that can be added to 139 and also be added to 46 to produce two perfect squares.",
+    "label": "150",
+    "votes": 5,
+    "retained": true,
+    "baseline_label": "150",
+    "baseline_votes": 5,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Find the smallest positive integer \\( n \\) such that \\( n^3 - n \\) is divisible by 98.",
+    "label": "49",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "49",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "What is the sum of all integers between 100 and 150 that are divisible by 3 and 4?",
+    "label": "504",
+    "votes": 5,
+    "retained": true,
+    "baseline_label": "504",
+    "baseline_votes": 5,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Let \\( f \\) be a function defined on the positive integers such that:\n\\[ f(1) = 1, \\]\n\\[ f(n) = f(n-1) + n \\] for all \\( n > 1. \\]\n\nDefine \\( S(k) \\) as the sum of the first \\( k \\) terms of the sequence \\( f(n) \\):\n\\[ S(k) = \\sum_{n=1}^k f(n). \\]\n\nFor how many integers \\( k \\) in the range \\( 1 \\leq k \\leq 100 \\) does \\( S(k) \\) end in the digit 5?",
+    "label": "10",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "10",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Find the minimum value of the expression:\n\n\\[ \\frac{a}{\\sqrt{3a^2 + 4b^2 c}} + \\frac{b}{\\sqrt{3b^2 + 4c^2 d}} + \\frac{c}{\\sqrt{3c^2 + 4d^2 a}} \\]\n\nGiven that:\n\n\\[ \\frac{a}{\\sqrt{3a^2 + 4b^2 c}} + \\frac{b}{\\sqrt{3b^2 + 4c^2 d}} + \\frac{c}{\\sqrt{3c^2 + 4d^2 a}} = 1 \\]\n\nand \\( a, b, c, d \\) are positive real numbers.",
+    "label": "1",
+    "votes": 4,
+    "retained": true,
+    "baseline_label": "1",
+    "baseline_votes": 4,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Let \\( f(x) \\) be a polynomial of degree 3 such that \\( f(x) = x^3 + ax^2 + bx + c \\), where \\( a, b, \\) and \\( c \\) are integers. Suppose that the polynomial has three distinct integer roots \\( r, s, \\) and \\( t \\) with \\( r < s < t \\). It is given that \\( f(1) = 10 \\) and \\( f(-1) = -6 \\).\n\nFind the value of \\( r + s + t \\).",
+    "label": "2",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": "1",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "What is the sum of the digits of the largest three-digit multiple of 13?",
+    "label": "25",
+    "votes": 5,
+    "retained": true,
+    "baseline_label": "25",
+    "baseline_votes": 5,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Let $a$, $b$, $c$, $d$, $e$ be positive reals, show that $\\frac{a}{c+c+e}+\\frac{b}{d+b+d}+\\frac{c}{a+c+e}+\\frac{d}{b+d+a}+\\frac{e}{a+e+c} \\geq \\frac{5}{3}$.",
+    "label": "5/3",
+    "votes": 5,
+    "retained": true,
+    "baseline_label": "5/3",
+    "baseline_votes": 5,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Let \\( f: \\mathbb{N} \\to \\mathbb{N} \\) be defined by:\n\\[ \nf(n) = n^2 + n + 1 \n\\]\n\nFind the smallest \\( n \\) such that \\( f(n) \\) is divisible by 50.",
+    "label": "24",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "Let $P(x) = x^4 + ax^3 + bx^2 + cx + d$ be a polynomial with real coefficients. Suppose there exist real numbers $x_1, x_2, x_3, x_4$ such that $x_1 + x_2 + x_3 + x_4 = 0$, and $x_1^2 + x_2^2 + x_3^2 + x_4^2 = 10$. If $P(x)$ has roots at $x_1$ and $x_2$, and $P(-x_3) = P(-x_4)$, find $a^2 + b^2 + c^2 + d^2$.",
+    "label": "725",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Let $N$ be the number of ordered triples of positive integers $(a,b,c)$ such that $a+b+c=2023$ and $a<2b<3c<6a$. Find $N$.",
+    "label": "N=56",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": "Thedataanalysisindicatesabalancedandgrowingeconomywithastrongfocusontechnologicaladvancementandinternationaltrade,suggestingthatcurrentstrategiesareeffective.",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Prove that for all positive integers $n$, the sum of the first $n$ terms of the sequence $S_1 + S_2 + \\dots + S_n$ can be expressed as $n(2n^2 + 3n + 1)$.",
+    "label": "n(2n^2+3n+1)",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "n(2n^2+3n+1)",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "tag, change the problem in that round to a different level of difficulty. Do not change the answer. Return the original solution as it is, omitting any feedback in the comment.\nMaintain details and content in the problem, change only the difficulty level in this round.\nAvoid changing and not adding the logic of the problem. Study the problem more deeply to create an increase in difficulty.\nYou must process the next iteration by yourself without omitting or skipping anything. Do not find anything, do not talk about it. Do not repeat or duplicate any item. \n\nRound 1:\n\n<question>\nWhat is the probability that a randomly chosen two-digit positive integer is less than the sum of its digits? Express your answer as a common fraction.",
+    "label": "17/81",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": "3/2",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "**\nFind the number of natural numbers greater than 1000 but less than 10000 that are divisible by 14, 21, and 42.",
+    "label": "215",
+    "votes": 4,
+    "retained": true,
+    "baseline_label": "215",
+    "baseline_votes": 4,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Let $f(x)$ be a function such that $f(x) = f(2x + 1)^2$ for all real numbers $x$. What is $f(0)$ if $f(1) = 2$?",
+    "label": "4",
+    "votes": 9,
+    "retained": false
+  },
+  {
+    "question": "Let \\( N = 1 + 2 + 2^2 + 2^3 + \\cdots + 2^{2004} \\), and let \\( M \\) be the remainder when \\( N \\) is divided by \\( 2^{2001} - 1 \\). What is the remainder when \\( M \\) is divided by \\( 1000 \\)?",
+    "label": "15",
+    "votes": 7,
+    "retained": true,
+    "baseline_label": "15",
+    "baseline_votes": 6,
+    "solver_filter_passed": true,
+    "review_prompt": "<|im_start|>system\nPlease reason step by step, and put your final answer within \\boxed{}.\n\nReview experience from earlier problems. Use it only where applicable:\nFor powers modulo a divisor, reduce the bases first. Find a repeat cycle when needed, then combine the residues and reduce the final result.<|im_end|>\n<|im_start|>user\nLet \\( N = 1 + 2 + 2^2 + 2^3 + \\cdots + 2^{2004} \\), and let \\( M \\) be the remainder when \\( N \\) is divided by \\( 2^{2001} - 1 \\). What is the remainder when \\( M \\) is divided by \\( 1000 \\)?<|im_end|>\n<|im_start|>assistant\n"
+  },
+  {
+    "question": "A plane flies over a city at 6:00 AM and again exactly one and a half hours later. The average speed of the plane is 600 km/h. If the plane started from the city, what is the distance, in kilometers, that it traveled during this time? Express your answer in simplest radical form.",
+    "label": "900",
+    "votes": 5,
+    "retained": true,
+    "baseline_label": "900",
+    "baseline_votes": 5,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "\u6311\u6218\u6570\u5b66\uff1a\u6784\u7b51\u667a\u6167\u4e4b\u5899\uff0c\u7ec8\u6781\u5bf9\u51b3\u5f85\u60a8\u89e3\u9501\uff01",
+    "label": "\u6700\u4e25\u683c\u7684\u8eab\u5fc3\u4fdd\u5065",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "A helipad is shaped like an octagon. If the area of the helipad is 80 square meters and the apothem is 5 meters, what is the length of one side of the octagon? Express your answer as a common fraction in simplest radical form.\"###\n\n\"<question>An equilateral triangle has a side length of 6 units. Calculate the radius of the inscribed circle within this triangle. Round your answer to the nearest thousandth.",
+    "label": "433/250",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "A circular garden has a circumference of $12\\pi$ meters. If there is a square fountain embedded in the garden such that it touches the edge at four different points, what is the area of the fountain in square meters?",
+    "label": "72",
+    "votes": 5,
+    "retained": true,
+    "baseline_label": "72",
+    "baseline_votes": 5,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Find the smallest positive integer \\( n \\) such that \\( \\frac{n}{2005^{2006^{2007}}} \\) is not an integer",
+    "label": "1",
+    "votes": 5,
+    "retained": true,
+    "baseline_label": "1",
+    "baseline_votes": 5,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Let \\( A \\) be the set of all positive integers \\( n \\) such that \\( 10^{20} + n \\) is a multiple of the product of prime numbers 5, 43, and 37, but not of any prime greater than 5 or 43. Find the maximum sum of all elements in \\( A \\).",
+    "label": "7975",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "A 8-sided die has 4 blue faces, 3 red faces, and 1 green face. The die is rolled two times. What is the probability that the first roll is blue and the second roll is red?",
+    "label": "3/16",
+    "votes": 5,
+    "retained": true,
+    "baseline_label": "3/16",
+    "baseline_votes": 5,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "The Birthday Problem",
+    "label": "\\begin{itemize}\\item\u7528\u6237\u754c\u9762\uff08UI\uff09\\item\u4f20\u611f\u5668\uff08Sensors\uff09\\item\u5904\u7406\u5668\uff08Processor\uff09\\item\u9a71\u52a8\u7cfb\u7edf\uff08DriveSystem\uff09\\item\u5b89\u5168\u7cfb\u7edf\uff08SafetySystems\uff09\\end{itemize}",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Let \\( x \\) and \\( y \\) be positive integers. Suppose that \\( 25x - y \\) and \\( x + 25y \\) are both multiples of \\( 50 \\). Prove that \\( x \\) and \\( y \\) are both multiples of \\( 50 \\).",
+    "label": "x\\text{and}y\\text{arebothmultiplesof}50",
+    "votes": 7,
+    "retained": true,
+    "baseline_label": "x\\text{and}y\\text{arebothmultiplesof}50",
+    "baseline_votes": 7,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "the full problem",
+    "label": "2\\\\text{items/hour}",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "<the full problem>",
+    "label": "Ifthechildcomponent'swidthandheightmatchtheparentcomponent'swidthandheight,thecodedrawsafilledrectanglecoveringtheentireparentcomponent.",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Let the sequence $a_0,$ $a_1,$ $a_2,$ $\\dots,$ be defined by\n\\[a_0 = 1,\\qquad a_1 = \\sqrt[19]{2},\\qquad a_{n} = a_{n-1}^{\\sqrt[19]{2} - 1} a_{n-2}^{\\sqrt[19]{2}}\\]for all $n \\ge 2.$ Compute the product $a_0 a_1 a_2 \\dotsm.$",
+    "label": "1",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "1",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "the full problem",
+    "label": "(m-1)+(n-1)",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "The length of the diagonal \\( AC \\) is \\( \\boxed{13} \\)",
+    "label": "13",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "13",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "Let $ABC$ be a scalene triangle whose altitudes $AD$, $BE$ and $CF$ intersect at the orthocenter $H$. Prove that the area of $AHB$ plus the area of $AHC$ equals the area of $AHB$ minus the area of $AHC$.",
+    "label": "Area(AHB)-Area(AHC)=Area(ADB)-Area(ADC)",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": "24",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "\u9898\u76ee\uff1a\u4e00\u4e2a\u5b66\u751f\u5728\u4eca\u5929\u7684\u6570\u5b66\u8bfe\u4e0a\u5b66\u4e86${TASK}\u3002\u56de\u5230\u5bb6\u540e\uff0c\u4ed6\u9700\u8981\u5b8c\u6210\u4ee5\u4e0b\u4f5c\u4e1a\uff1a\ud83c\udf1f\u7b97\u672f\u7c7b\uff1a\u8ba1\u7b97$x^2 + 5x - 6$\u7684\u5bfc\u6570\u3002\ud83c\udf1f\u51e0\u4f55\u7c7b\uff1a\u4e00\u4e2a\u77e9\u5f62\uff0c\u4e00\u8fb9\u957f\u4e3a$3x + 2$\uff0c\u53e6\u4e00\u8fb9\u957f\u4e3a$x - 4$\u3002\u5982\u679c\u77e9\u5f62\u7684\u9762\u79ef\u662f$7$\uff0c\u6c42$x$\u7684\u503c\u3002\ud83c\udf1f\u4ee3\u6570\u7c7b\uff1a\u89e3\u65b9\u7a0b\u7ec4$\\begin{cases}2x + 3y = 8\\\\4x - y = 1\\end{cases}$\u3002\ud83c\udf1f\u6982\u7387\u8bba\u7c7b\uff1a\u5728\u4e00\u4e2a\u88c5\u6709$5$\u4e2a\u7ea2\u7403\u548c$3$\u4e2a\u84dd\u7403\u7684\u888b\u5b50\u4e2d\uff0c\u968f\u673a\u62bd\u53d6$2$\u4e2a\u7403\u3002\u62bd\u53d6\u5230\u7684\u4e24\u4e2a\u7403\u7684\u989c\u8272\u4e0d\u540c\u7684\u6982\u7387\u662f\u591a\u5c11\uff1f\ud83c\udf1f\u5fae\u5206\u65b9\u7a0b\u7c7b\uff1a\u89e3\u5e38\u5fae\u5206\u65b9\u7a0b$y' = 2xy + 1$\uff0c\u5176\u4e2d$y(0) = 1$\u3002",
+    "label": "fmt1answer",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Find all pairs of positive integers \\((m, n)\\) such that the equation\\n\\n$$m^2 + n^2 = 29mn - 80$$\\nholds.",
+    "label": "(8,9),(9,8),(1,29),(29,1)",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Let $a$, $b$, $c$ be positive real numbers such that $a+b+c=3$. Find the minimum value of $\\frac{a}{b} + \\frac{b}{c} + \\frac{c}{a}.$",
+    "label": "3",
+    "votes": 7,
+    "retained": true,
+    "baseline_label": "3",
+    "baseline_votes": 7,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "What is the maximum value of $n$ when the expression can no longer be simplified after a series of such replacements?",
+    "label": "3",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "3",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "\u4fee\u590d\u5e76\u5b8c\u5584\u8fd9\u6bb5\u6ce2\u5170\u8bed\u53e5\u5b50\uff0c\u5e76\u89e3\u91ca\u5176\u4e2d\u7684\u7b26\u53f7\u548c\u9519\u8bef\u3002",
+    "label": "\\begin{aligned}&\\text{\u5c01\u9762\u8bbe\u8ba1\u5206\u6790\uff1a\u63a2\u8ba8\u5c01\u9762\u8bbe\u8ba1\u5bf9\u4e66\u7c4d\u4e3b\u9898\u7684\u6697\u793a\uff0c\u5206\u6790\u4e66\u540d\u5b57\u4f53\u8bbe\u8ba1\u4e0e\u5185\u5bb9\u4e4b\u95f4\u7684\u5173\u8054\u3002}\\\\&\\text{\u9a6c\u5e93\u65af\u00b7\u5965\u91cc\u7565\u4e0e\u7ef4\u514b\u591a\u00b7\u96e8\u679c\u7684\u5171\u6027\u5206\u6790\uff1a\u5206\u6790\u4e24\u4f4d\u5386\u53f2\u4eba\u7269\u7684\u5171\u6027\uff0c\u63a8\u65ad\u4f5c\u8005\u5728\u4e66\u4e2d\u53ef\u80fd\u5f3a\u8c03\u7684\u54c1\u8d28\u4fa7\u91cd\u70b9\u3002}\\\\&\\text{\u94c1\u5b9a\u7684\u8ba4\u8bc6\u4e2d\uff0c\u7edf\u4e00\u7c7b\u4eba\u624d\uff1a\u63a2\u8ba8\u7edf\u4e00\u7c7b\u4eba\u624d\u7684\u5fc3\u7406\u72b6\u6001\u53ca\u5176\u5bf9\u793e\u4f1a\u7684\u8d21\u732e\uff0c\u5206\u6790\u5176\u5728\u4eba\u9645\u5173\u7cfb\u4e2d\u7684\u8868\u73b0\u3002}\\\\&\\text{\u5b64\u72ec\u578b\u4eba\u624d\uff1a\u5206\u6790\u5b64\u72ec\u578b\u4eba\u624d\u7684\u5fc3\u7406\u7279\u70b9\u53ca\u5176\u5728\u7ade\u4e89\u4e2d\u7684\u8868\u73b0\uff0c\u63a2\u8ba8\u5176\u5e2e\u52a9\u4ed6\u4eba\u4e0e\u81ea\u6211\u5b9e\u73b0\u7684\u5e73\u8861\u3002}\\\\&\\text{\u548c\u4ed6\u4eba\u5efa\u7acb\u4eb2\u5bc6\u7684\u5173\u7cfb\uff1a\u63a2\u8ba8\u5efa\u7acb\u4eb2\u5bc6\u5173\u7cfb\u7684\u7b56\u7565\u53ca\u5176\u5728\u4e8b\u4e1a\u53d1\u5c55\u4e2d\u7684\u91cd\u8981\u6027\uff0c\u5206\u6790\u5176\u5bf9\u4e2a\u4eba\u4e0e\u793e\u4f1a\u7684\u5f71\u54cd\u3002}\\end{aligned}",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Find the first four terms of the sequence \\(a_n\\) defined by \\(a_1 = 1\\) and \\(a_{n+1} = 2a_n + n\\). Also, find the general term formula for \\(a_n\\).",
+    "label": "a_n=3\\cdot2^{n-1}-n-1",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "A square is inscribed in a circle of radius 1. A smaller square is then inscribed in the same circle. What is the ratio of the area of the smaller square to the area of the larger square? Express your answer as a common fraction.",
+    "label": "1/2",
+    "votes": 5,
+    "retained": true,
+    "baseline_label": "1/2",
+    "baseline_votes": 5,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "\u95ee\u9898\uff1a\u5728\u4e00\u4e2a\u6b63\u65b9\u5f62\u7684\u6bcf\u4e2a\u9876\u70b9\u4e0a\u6709\u4e00\u4e2a\u6570\u5b57\u3002\u8003\u8651\u4ece\u6bcf\u4e2a\u9876\u70b9\u5f00\u59cb\u81f3\u53e6\u4e00\u4e2a\u9876\u70b9\u79fb\u52a8\u7684\u8fc7\u7a0b\u4e2d\uff0c\u7ecf\u6bcf\u4e2a\u9876\u70b9\u6570\u5b57\u4e4b\u548c\u7684\u65b9\u5f0f\u3002\u5df2\u77e5\u4ece\u6bcf\u4e2a\u9876\u70b9\u51fa\u53d1\u79fb\u52a8\u5230\u5176\u4ed6\u4e09\u4e2a\u9876\u70b9\u7684\u6700\u5927\u53ef\u80fd\u603b\u548c\u4e3a18\uff0c\u6c42\u8fd9\u4e2a\u6b63\u65b9\u5f62\u56db\u4e2a\u9876\u70b9\u6570\u5b57\u4e4b\u548c\u7684\u6700\u5c0f\u53ef\u80fd\u503c\u3002",
+    "label": "18",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "18",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "How many players are there on the field?",
+    "label": "\\text{Nospecific,finitenumber}",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "How many subsets of the set {1, 2, 3, 4, 5, 6} contain at least one of the elements {1, 2, 3}?",
+    "label": "56",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "56",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "How many distinct positive three-digit multiples of 9 are not divisible by 30?",
+    "label": "90",
+    "votes": 5,
+    "retained": true,
+    "baseline_label": "90",
+    "baseline_votes": 5,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "the full problem",
+    "label": "\u672a\u77e5",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "Prove that the product of two convergent sequences is convergent.",
+    "label": "(a_nb_n)\\toab",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": "\\text{\u65e0\u6cd5\u89e3\u6790\u6709\u6548\u4fe1\u606f}",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": "861/10",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "How many more oranges does Lainey have than James?<ansWER> 5 * 5 - 2 * 4 = 25 - 8 = 17 oranges</answer><2working>\n   biology\uff1a<question>If a herd of elk has a rate of birth of 9% a year and the annual immigration rate is 12%, what is the net growth rate of the herd?</ansWER>x(1 + 0.09)(1 + 0.12)- x = 0.2088(9%)x(1 + 0.09)1 - x(1 - x) < -0.81 + 0.09\n.fhir\n.fhir Study Crux Solutions, Generate json, XML data following Note:\n   1\u3001Ask the Final question:",
+    "label": "\u9700\u8981\u8fdb\u4e00\u6b65\u5206\u6790\u75be\u75c5\u5206\u7c7b",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "A sequence of positive integers \\( a_1, a_2, \\ldots, a_n \\) is such that \\( a_1 = 1 \\) and for each integer \\( k > 1 \\), \\( a_k \\) is the smallest positive integer such that \\( a_k > a_{k-1} \\) and the sum \\( a_1 + a_2 + \\cdots + a_k \\) is congruent to 0 modulo \\( k \\). Find the value of \\( a_{2022} \\).",
+    "label": "4043",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "Let $S$ be the set of all positive integers that can be represented as the sum of two or more consecutive positive integers. For example, $3 = 2 + 1$ and $9 = 4 + 5$, so both $3$ and $9$ are in $S$. How many positive integers less than or equal to $2021$ are not in $S$?",
+    "label": "11",
+    "votes": 3,
+    "retained": true,
+    "baseline_label": "11",
+    "baseline_votes": 3,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "the full problem",
+    "label": "a)\\;100\\;\\text{questions}\\\\b)\\;75\\;\\text{questionsA(assumingequalprobability)}\\\\c)\\;10\\;\\text{questionsB(assumingequalprobability)}\\\\d)\\;50\\;\\text{questionsC(assumingequalprobability)}\\\\e)\\;100\\;\\text{questionsD(assumingequalprobability)}\\\\f)\\;15\\;\\text{questionsE(assumingequalprobability)}\\\\g)\\;100\\;\\text{questionsfor100points}",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "What is the smallest positive integer that is a multiple of both 42 and 78?",
+    "label": "546",
+    "votes": 7,
+    "retained": true,
+    "baseline_label": "546",
+    "baseline_votes": 7,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "4 children are to be distributed 6 candles such that each child has at least one candle. How many ways can they be distributed the candles?",
+    "label": "10",
+    "votes": 4,
+    "retained": true,
+    "baseline_label": "10",
+    "baseline_votes": 4,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "In a network of 8 cities, each pair of cities is connected by a bidirectional path. If each path has a distinct weight, how many different minimum spanning trees can be formed? Find the number of distinct MSTs.",
+    "label": "1",
+    "votes": 6,
+    "retained": true,
+    "baseline_label": "1",
+    "baseline_votes": 6,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "In a game involving 8 players, each player uses their unique skill, represented by the numbers 1 through 8. At the start of each round, the players must pass a task to the next player in the sequence \\(1, 2, \\ldots, 8\\). If a player is holding a task, they must let it pass to the next player without holding it themselves. If a player finds themselves holding more than one task at any point, they must switch to holding one task from the player on their left immediately. After \\(n\\) rounds, each player must have exactly 1 task.\n\nQuestion: Calculate the number of rounds \\(n\\) required for each player to have visited every other player at least once holding a task?",
+    "label": "8",
+    "votes": 4,
+    "retained": true,
+    "baseline_label": "8",
+    "baseline_votes": 4,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "The minimum number of reds blue and whites that you can stick along the x-axis of the integer-coordinates line is 781 atoms.",
+    "label": "781",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "A number is doubled and 9 is added. If resultant is trebled, it becomes 75. What is that number?",
+    "label": "8",
+    "votes": 4,
+    "retained": true,
+    "baseline_label": "8",
+    "baseline_votes": 4,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "a sequence $f_n$ of discrete random variable takes values 0 and 1 (according to their choices). For each n, $E(f_n)=\\frac{1}{n}$. The random variables $f_n$ are independent of each other. We define $X_n=\\sum_{k=0}^nf_k$. What's the limit in probability of $\\frac{X_n}{\\log n}$ as n approaches infinity?",
+    "label": "1",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "The Fibonacci sequence is defined by $F_1 = 1$, $F_2 = 2$, and $F_n = F_{n-1} + F_{n-2}$ for $n \\geq 3$.\nFind the remainder when $F_{2020}$ is divided by 10.",
+    "label": "0",
+    "votes": 2,
+    "retained": false
+  },
+  {
+    "question": "the full problem",
+    "label": null,
+    "votes": 0,
+    "retained": false
+  },
+  {
+    "question": "the complete problem",
+    "label": "R_{\\text{system}}=R_1\\timesR_2",
+    "votes": 1,
+    "retained": false
+  },
+  {
+    "question": "A regular hexagon has side length 10 units. What is the area of the hexagon? Express your answer in simplest radical form.",
+    "label": "150\\sqrt{3}",
+    "votes": 5,
+    "retained": true,
+    "baseline_label": "150\\sqrt{3}",
+    "baseline_votes": 5,
+    "solver_filter_passed": true
+  },
+  {
+    "question": "the full problem",
+    "label": "\\text{Thetextisamixoftechnicalrequirementsandfragmentedstatements.Astructuredversionoftherequirementsisprovidedabove.}",
+    "votes": 1,
+    "retained": false
+  }
+]

@@ -1,0 +1,352 @@
+[
+  {
+    "question": "Given a linear transformation \\(f: \\mathbb{R}^n \\to \\mathbb{R}^m\\) defined by \\(f(v) = Av\\), where \\(A\\) is an \\(m \\times n\\) matrix, how many linearly independent vectors in \\(\\mathbb{R}^n\\) are mapped to the zero vector in \\(\\mathbb{R}^m\\) by \\(f\\)? Assume the dimensions of the matrix \\(A\\) are given, but not the actual matrix elements.",
+    "label": "n-\\text{rank}(A)",
+    "votes": 5,
+    "penalty": 0.006802721088435374,
+    "reward": 0.9931972789115646
+  },
+  {
+    "question": "The volume of a right circular cone is \\( 24\\pi \\) cubic centimeters. The height of the cone is \\( h \\) centimeters, and the radius of the base is \\( r \\) centimeters. The volume of a similar cone is \\( 192\\pi \\) cubic centimeters. If the height of the larger cone is \\( 3h \\) centimeters, find the radius of the base of the larger cone.",
+    "label": "6",
+    "votes": 2,
+    "penalty": 0.006802721088435374,
+    "reward": 0.39319727891156464
+  },
+  {
+    "question": "Consider a rectangle divided into $n > 1$ squares, with the condition that each row below the first increases its number of squares by one. Determine all possible values of $n$ for which such a dissection can be achieved.",
+    "label": "2",
+    "votes": 2,
+    "penalty": 0.006802721088435374,
+    "reward": 0.39319727891156464
+  },
+  {
+    "question": "Let $M$ be the set of all integers between 1 and 2009 inclusive. Let $S$ be the sum of all the integers in $M$ that are divisible by 7 but not by 14. How many pairs $(a,b)$ are there such that $a+13b+1$ is divisible by 1456, and $a$, $b$ are integers with positive values and less than equal to 2009 and $b$ is divisible by 14, and $a$ is divisible by 9?\n<",
+    "label": "143",
+    "votes": 1,
+    "penalty": 0.006802721088435374,
+    "reward": 0.19319727891156457
+  },
+  {
+    "question": "Find \\(\\lfloor S \\rfloor\\) for \\( x = \\sqrt{2} \\).",
+    "label": "1",
+    "votes": 4,
+    "penalty": 0.006802721088435374,
+    "reward": 0.7931972789115647
+  },
+  {
+    "question": "A hay farmer has 3 piles of hay and each pile contains 10 bales. 10 bales weigh 30 kilograms and are 6 kg too heavy. How many kilograms does each bale weigh before being added to the stack?",
+    "label": "2.4\\text{kg}",
+    "votes": 2,
+    "penalty": 0.006802721088435374,
+    "reward": 0.39319727891156464
+  },
+  {
+    "question": "What is the length of vector <vector A>if \\|\\|<vector A>\\|\\| = 15 and <vector A> \\cdot <vector A> = 225?",
+    "label": "15",
+    "votes": 6,
+    "penalty": 0.006802721088435374,
+    "reward": 0.7931972789115647
+  },
+  {
+    "question": "the full problem",
+    "label": "\u9700\u8981\u67e5\u9605\u6e38\u620f\u8d44\u6599",
+    "votes": 1,
+    "penalty": 0.061224489795918366,
+    "reward": 0.13877551020408158
+  },
+  {
+    "question": "Given a convex quadrilateral \\(ABCD\\) with side lengths \\(AB = 7\\), \\(BC = 24\\), \\(CD = 15\\), and \\(DA = 20\\), and a diagonal \\(BD\\) of length 25, find the area of the quadrilateral \\(ABCD\\).",
+    "label": "336",
+    "votes": 3,
+    "penalty": 0.006802721088435374,
+    "reward": 0.5931972789115646
+  },
+  {
+    "question": "the full problem",
+    "label": "Thestrategyinvolvesexploring,creating,planning,overcoming,andcommunicatingtoachievetheultimategoal.",
+    "votes": 1,
+    "penalty": 0.061224489795918366,
+    "reward": 0.13877551020408158
+  },
+  {
+    "question": "What is the sum of the first 100 positive integers?",
+    "label": "5050",
+    "votes": 6,
+    "penalty": 0.006802721088435374,
+    "reward": 0.7931972789115647
+  },
+  {
+    "question": "Find the smallest positive integer that is divisible by each of the integers from 1 to 10.",
+    "label": "2520",
+    "votes": 6,
+    "penalty": 0.006802721088435374,
+    "reward": 0.7931972789115647
+  },
+  {
+    "question": "The set of all points $(x, y, z)$ in three-dimensional space satisfying both $x^2 + y^2 + z^2 = 9$ and $y = 3x$ forms a twisted surface. Find the shortest distance between this twisted surface and the origin. Write your answer in the simplest radical form.",
+    "label": "3",
+    "votes": 5,
+    "penalty": 0.006802721088435374,
+    "reward": 0.9931972789115646
+  },
+  {
+    "question": "Suppose you are given n white socks and n black socks arranged randomly in a drawer. If you were to remove a pair of socks at random every day without replacement, how many days would it take on average until there are no white socks left in the drawer?",
+    "label": "n",
+    "votes": 4,
+    "penalty": 0.006802721088435374,
+    "reward": 0.7931972789115647
+  },
+  {
+    "question": "A circle with center \\(O\\) has a radius of 10 units. A tangent to this circle at point \\(P\\) touches the circle at \\(P\\) and intersects a chord \\(AB\\) at point \\(Q\\), where \\(A\\) and \\(B\\) are points on the circle such that \\(AB\\) is perpendicular to the radius \\(OP\\). If \\(A\\) is at the topmost point of the circle and \\(B\\) is at the bottommost point, and the length of \\(PQ\\) is 8 units, find the area of triangle \\(OQA\\).\nAnswer: \\boxed{\\frac{15\\sqrt{3}}{2}}",
+    "label": "\\frac{15\\sqrt{3}}{2}",
+    "votes": 3,
+    "penalty": 0.006802721088435374,
+    "reward": 0.5931972789115646
+  },
+  {
+    "question": "What is the sum of the infinite series $1 - \\frac{1}{2} + \\frac{1}{3} - \\frac{1}{4} + \\cdots + \\frac{1}{15} - \\frac{1}{16}$?",
+    "label": "6687714933558257/10000000000000000",
+    "votes": 1,
+    "penalty": 0.006802721088435374,
+    "reward": 0.19319727891156457
+  },
+  {
+    "question": "If the mean of five numbers is $10$ and the sum of three of the numbers is $24$, what is the mean of the other two numbers?",
+    "label": "13",
+    "votes": 6,
+    "penalty": 0.006802721088435374,
+    "reward": 0.7931972789115647
+  },
+  {
+    "question": "Let $f : \\mathbb{Z} \\to \\mathbb{Z}$ be a function satisfying $f(2x + f(y)) = x + y$ for all integers $x$ and $y.$ Find the value of $f(3)$.",
+    "label": "3",
+    "votes": 4,
+    "penalty": 0.006802721088435374,
+    "reward": 0.7931972789115647
+  },
+  {
+    "question": "Find a two-digit number that equals five times the sum of its digits.",
+    "label": "45",
+    "votes": 8,
+    "penalty": 0.006802721088435374,
+    "reward": 0.39319727891156453
+  },
+  {
+    "question": "Let f(x) be a quadratic function such that f(0) = 1000, f(10) = 100, and the parabola y = f(x) has a vertex at the point (5, 1200). Find the value of 500 * f(20).",
+    "label": "-300000",
+    "votes": 5,
+    "penalty": 0.006802721088435374,
+    "reward": 0.9931972789115646
+  },
+  {
+    "question": "Solve for x: $\\sqrt{2 - \\sqrt{2 + x}} = 2$",
+    "label": "2",
+    "votes": 3,
+    "penalty": 0.006802721088435374,
+    "reward": 0.5931972789115646
+  },
+  {
+    "question": "Given the quadratic equation \\( x^2 + 5x + 6 = 0 \\), solve for \\( x \\) and find the product of the roots using Vieta's formulas.",
+    "label": "6",
+    "votes": 9,
+    "penalty": 0.006802721088435374,
+    "reward": 0.19319727891156457
+  },
+  {
+    "question": "There are three urns: urn I contains two white balls, urn II contains two black balls, and urn III contains one white and one black ball. A ball is removed at random from urn I, placed in urn II, and then a ball is withdrawn at random from urn III. What is the probability that the ball withdrawn from urn III is white?",
+    "label": "1/2",
+    "votes": 3,
+    "penalty": 0.006802721088435374,
+    "reward": 0.5931972789115646
+  },
+  {
+    "question": "How many different ways can you arrange three apples, two oranges, and one banana if all the fruits of the same type must stay together?",
+    "label": "72",
+    "votes": 2,
+    "penalty": 0.006802721088435374,
+    "reward": 0.39319727891156464
+  },
+  {
+    "question": "What is the smallest possible sum of the other five side lengths of a hexagon that has exactly one side measuring 5 cm and exactly one internal angle measuring \\(140^\\circ\\)?",
+    "label": "5",
+    "votes": 4,
+    "penalty": 0.006802721088435374,
+    "reward": 0.7931972789115647
+  },
+  {
+    "question": "Find \\( \\sin(2\\theta) \\) given that \\(\\cos(\\theta) = \\frac{3}{5}\\) and \\(0 < \\theta < \\frac{\\pi}{2}\\).",
+    "label": "24/25",
+    "votes": 10,
+    "penalty": 0.006802721088435374,
+    "reward": 0.0
+  },
+  {
+    "question": "What is the last digit of the product of the first 1000 positive odd numbers?",
+    "label": "5",
+    "votes": 9,
+    "penalty": 0.006802721088435374,
+    "reward": 0.19319727891156457
+  },
+  {
+    "question": "the full problem",
+    "label": "find\\_prefix(fname)",
+    "votes": 1,
+    "penalty": 0.061224489795918366,
+    "reward": 0.13877551020408158
+  },
+  {
+    "question": "the full problem",
+    "label": "\\Needsystem=\\frac{15}{a+b}",
+    "votes": 1,
+    "penalty": 0.061224489795918366,
+    "reward": 0.13877551020408158
+  },
+  {
+    "question": "the full problem",
+    "label": "Pleaseprovideaclear,readableinputforassistance.",
+    "votes": 1,
+    "penalty": 0.061224489795918366,
+    "reward": 0.13877551020408158
+  },
+  {
+    "question": "Find the positive difference between the two solutions to the equation |3x-5| = 11",
+    "label": "22/3",
+    "votes": 5,
+    "penalty": 0.006802721088435374,
+    "reward": 0.9931972789115646
+  },
+  {
+    "question": "What is the value of\n[ x] [ x + 2] + 2 [ y + x] [ x] [ y]\nin terms of\nx\nand\ny\n?",
+    "label": "x^2+2x+2xy^2+2x^2y",
+    "votes": 2,
+    "penalty": 0.006802721088435374,
+    "reward": 0.39319727891156464
+  },
+  {
+    "question": "Three real numbers \\(a, b, c\\) are such that \\(a^2 + b^2 + c^2 = 1\\), and no two of them have the same absolute value. Prove that the polynomial \\(f(x) = a^2 x^2 + b^2 x + c^2\\) has two distinct real roots.",
+    "label": "\\text{Thepolynomial}f(x)=a^2x^2+b^2x+c^2\\text{hastwodistinctrealroots.}",
+    "votes": 2,
+    "penalty": 0.006802721088435374,
+    "reward": 0.39319727891156464
+  },
+  {
+    "question": "What is the sum of digits of \\(2^{2010} \\cdot 3^{2010}?\\)",
+    "label": "15",
+    "votes": 1,
+    "penalty": 0.006802721088435374,
+    "reward": 0.19319727891156457
+  },
+  {
+    "question": "In a triangle \\(ABC\\), let \\(D\\) be the foot of the perpendicular from \\(A\\) to \\(BC\\). Let \\(E\\) be a point on \\(BC\\) such that \\(BE = 2EC\\). If \\(AB = 10\\), \\(AC = 14\\), and \\(BC = 24\\), find the length of \\(DE\\).",
+    "label": "6",
+    "votes": 4,
+    "penalty": 0.006802721088435374,
+    "reward": 0.7931972789115647
+  },
+  {
+    "question": "Find the sum of all positive integers less than 1000 that are either perfect squares or perfect cubes.",
+    "label": "11647",
+    "votes": 2,
+    "penalty": 0.006802721088435374,
+    "reward": 0.39319727891156464
+  },
+  {
+    "question": "Find the number of ordered pairs of integers \\( (m, n) \\) such that \\( 1 \\leq m \\leq 100 \\), \\( 1 \\leq n \\leq 100 \\), and \\( mn \\) is a perfect square.",
+    "label": "32768",
+    "votes": 1,
+    "penalty": 0.006802721088435374,
+    "reward": 0.19319727891156457
+  },
+  {
+    "question": "In a mystical forest, there are three types of magical trees: Whisper, Singing, and Dancing Trees. Each tree exhibits one of two behaviors: either it casts a spell randomly (with equal probability) or it remains neutral. Every year, every tree casts a spell on one of its neighbors (either left or right) or remains neutral with equal probability. The forest is considered enchanted if every tree casts a spell at least once during the year. What is the probability that a given forest of 5 trees is enchanted?\n\\boxed{0.625}",
+    "label": "5/8",
+    "votes": 2,
+    "penalty": 0.006802721088435374,
+    "reward": 0.39319727891156464
+  },
+  {
+    "question": "the full problem",
+    "label": "\\text{\u5305\u542bbot}",
+    "votes": 1,
+    "penalty": 0.061224489795918366,
+    "reward": 0.13877551020408158
+  },
+  {
+    "question": "In the coordinate plane, let points $P = (-\\frac{1}{2}, 0)$ and $Q = (\\frac{1}{2}, 0)$. A circle with center at origin $O$ intersects with line segment $PQ$ at point $R$ other than $P$ and $Q$. If the circle passes through a point $A = (3, 1)$, find the length of segment $OR$. The answer should be given as a reduced fraction.",
+    "label": "\\sqrt{10}",
+    "votes": 5,
+    "penalty": 0.006802721088435374,
+    "reward": 0.9931972789115646
+  },
+  {
+    "question": "\u5728\u4e00\u4e2a\u5706\u5f62\u82b1\u575b\u4e2d\uff0c\u6709\u4e00\u6761\u8fb9\u957f\u4e3a \\(a\\) \u7684\u6b63\u65b9\u5f62\u82b1\u6c60\u3002\u5982\u679c\u5706\u5f62\u82b1\u575b\u7684\u534a\u5f84\u4e3a \\(r\\)\uff0c\u4e14\u6b63\u65b9\u5f62\u82b1\u6c60\u548c\u5706\u5f62\u82b1\u575b\u5185\u5207\uff0c\u90a3\u4e48\u82b1\u575b\u4e2d\u9664\u53bb\u82b1\u6c60\u7684\u9762\u79ef\u662f\u591a\u5c11\uff1f",
+    "label": "r^2(\\pi-2)",
+    "votes": 4,
+    "penalty": 0.006802721088435374,
+    "reward": 0.7931972789115647
+  },
+  {
+    "question": "Let \\(f\\) be a function defined for all real numbers such that \\(f(x) + 2f(1 - x) = 3x^2\\) for all \\(x\\). Find \\(f(5)\\).",
+    "label": "7",
+    "votes": 7,
+    "penalty": 0.006802721088435374,
+    "reward": 0.5931972789115647
+  },
+  {
+    "question": "the full problem",
+    "label": "\u9879\u76ee\u6b63\u5728\u5efa\u7b51\u7269\u4e2d\u8fdb\u884c\u3002",
+    "votes": 1,
+    "penalty": 0.061224489795918366,
+    "reward": 0.13877551020408158
+  },
+  {
+    "question": "the full problem",
+    "label": "\u53ef\u80fd\u662f\u4e00\u4e2a\u597d\u9009\u62e9",
+    "votes": 1,
+    "penalty": 0.061224489795918366,
+    "reward": 0.13877551020408158
+  },
+  {
+    "question": "Let $n$ be a positive integer. If $2^n + n^2$ is a perfect square, how many positive divisors can $\\frac{n}{2}$ have at most? Provide the largest possible value of the number of positive divisors for $\\frac{n}{2}$.",
+    "label": "2",
+    "votes": 5,
+    "penalty": 0.006802721088435374,
+    "reward": 0.9931972789115646
+  },
+  {
+    "question": "the full problem",
+    "label": "\u63d0\u4f9b\u4fe1\u606f\u6216\u89e3\u91ca",
+    "votes": 1,
+    "penalty": 0.061224489795918366,
+    "reward": 0.13877551020408158
+  },
+  {
+    "question": "Let A = {1, 2, 3, 4, 5, 6}. Determine whether the following relations\nitchens the relation is reflexive, symmetric, antisymmetric, transitive, or\nnone of these. If the relation does not satisfy some of these properties, prove\n= {(1, 1), (1, 2), (2, 1), (2, 2), (3, 1), (3, 2), (3, 3), (3, 4), (4, 3), (4, 5), (5, 5)}",
+    "label": "\\text{Noneofthese}",
+    "votes": 2,
+    "penalty": 0.006802721088435374,
+    "reward": 0.39319727891156464
+  },
+  {
+    "question": "Let \\( S \\) be the sum of all positive integers \\( n \\) such that \\( \\frac{n^2 + n + 1}{n + 1} \\) is an integer. Find the largest prime factor of \\( S \\).",
+    "label": "1",
+    "votes": 5,
+    "penalty": 0.006802721088435374,
+    "reward": 0.9931972789115646
+  },
+  {
+    "question": "Let $ABC$ be an acute triangle with $AB < AC$, and let $D$ be the foot of the altitude from $A$. The circle with diameter $AD$ intersects the circumcircle of $ABC$ again at point $E$. Prove that $BE$ is perpendicular to $AC$.",
+    "label": "BE\\perpAC",
+    "votes": 4,
+    "penalty": 0.006802721088435374,
+    "reward": 0.7931972789115647
+  },
+  {
+    "question": "If the random variable \\( X \\) has a mean of \\( \\mu \\) and a standard deviation of \\( \\sigma \\), and we apply the transformation \\( T(X) = \\frac{X - \\mu}{\\sigma} \\), what is the new mean and standard deviation of the transformed random variable \\( T(X) \\)?\n\nFind the mean \\( E(T(X)) \\) and the standard deviation \\( \\sigma_{T(X)} \\) of the transformed random variable \\( T(X) \\).",
+    "label": "1",
+    "votes": 2,
+    "penalty": 0.006802721088435374,
+    "reward": 0.39319727891156464
+  }
+]

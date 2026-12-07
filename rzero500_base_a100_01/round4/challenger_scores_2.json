@@ -1,0 +1,352 @@
+[
+  {
+    "question": "the full problem",
+    "label": "9",
+    "votes": 1,
+    "penalty": 0.04861111111111111,
+    "reward": 0.15138888888888885
+  },
+  {
+    "question": "What is the smallest positive integer $n$ such that the base $n$ representation of the integer 12345 in base 10 is divisible by 12345?",
+    "label": "12346",
+    "votes": 2,
+    "penalty": 0.006944444444444444,
+    "reward": 0.3930555555555556
+  },
+  {
+    "question": "\u5168\u95ee\u9898",
+    "label": "Pleaseprovideaclearquestionorcontextformetoassist!",
+    "votes": 1,
+    "penalty": 0.006944444444444444,
+    "reward": 0.1930555555555555
+  },
+  {
+    "question": "Alice is planning her garden, which is shaped as a rectangle and surrounded by a pathway. The length of the garden is twice its width. She decides to plant flowers in the entire garden and along the pathway. If the total area including the pathway is 100 square meters and she spends $15 per square meter on planting, calculate the cost of planting the flowers.\n\nGiven that the pathway has a uniform width of 2 meters all around the garden, find the cost of planting the flowers.\n\nNote: Assume the dimensions are whole numbers.",
+    "label": "1500",
+    "votes": 3,
+    "penalty": 0.006944444444444444,
+    "reward": 0.5930555555555556
+  },
+  {
+    "question": "Suppose that the distribution of CO2 across the Earth is currently 0.04 percent. What is that in parts per million?",
+    "label": "400",
+    "votes": 3,
+    "penalty": 0.006944444444444444,
+    "reward": 0.5930555555555556
+  },
+  {
+    "question": "Suppose $a$ and $b$ are positive real numbers with $a^2 + b^2 = 25$. What is the maximum value of $\\frac{1}{a} + \\frac{1}{b}$?",
+    "label": "\\frac{2\\sqrt{2}}{5}",
+    "votes": 6,
+    "penalty": 0.006944444444444444,
+    "reward": 0.7930555555555556
+  },
+  {
+    "question": "Find the smallest positive integer \\( n \\) such that \\( 12^n - 1 \\) is a multiple of \\( 10! \\).",
+    "label": "24",
+    "votes": 2,
+    "penalty": 0.006944444444444444,
+    "reward": 0.3930555555555556
+  },
+  {
+    "question": "a square is inscribed in triangle ABC, with one side on segment BC. The area of the square is twice the area of smaller triangle AFD, where point F is on segment AD and segment DF is shorter than segment AF. If BC = 12 cm, and AF:DF = 3:1, what is the area of triangle ABC in square centimeters?",
+    "label": "72",
+    "votes": 2,
+    "penalty": 0.006944444444444444,
+    "reward": 0.3930555555555556
+  },
+  {
+    "question": "Let $f(x) = \\sin^4(x) + \\cos^6(x)$. Find the minimum value of $f(x)$ as $x$ ranges over all real numbers.",
+    "label": "494591935681157/1000000000000000",
+    "votes": 1,
+    "penalty": 0.006944444444444444,
+    "reward": 0.1930555555555555
+  },
+  {
+    "question": "the full problem",
+    "label": "``Couldyouprovidethecompleteproblemdescription?Youwillbegivenamathquestion\uff0cthentheprovidedanswer\u3002PleaseAnswerTheQuestion\u7c7b\u4f3c\u8fd9\u6837\u7684\u518d\u7ed9\u4e00\u904d\u7b54\u6848,\u7531\u4e8e\u6d89\u53ca\u516c\u5f0f\u5bf95\u56de\u7b54\u8981\u5408\u7406\u5206\u5e03ans_wd+bot_path_a{gloucose(G)/kg}outcome.Hint.Youmayneedtomatchstring.Youmayneedtomatchstringsomeregenerationstepswillreflectyouranswer,butit'salli|\u4e00yourresponsiblaly.Thewordyouneedtorescueis```yourwayinweek9\u300d==\u0433_start=0.8+0.8(end+2)b+6=2\\)Thewordyouneedtorescueis```yourwayinweek9\u300d==\u0433_start=0.8+0.8(end+2)b+6=2\\)Thewordyouneedtorescueis```yourwayinweek9\u300d==\u0433_start=0.8+0.8(end+2)b+6=2\\)",
+    "votes": 1,
+    "penalty": 0.04861111111111111,
+    "reward": 0.15138888888888885
+  },
+  {
+    "question": "What is the smallest positive integer $n$ such that $n!$ (the factorial of $n$) is divisible by $1807$? TimeUnit",
+    "label": "13",
+    "votes": 2,
+    "penalty": 0.006944444444444444,
+    "reward": 0.3930555555555556
+  },
+  {
+    "question": "How many three-element subsets of {1, 2, 3, 4, 5, 6} contain exactly one prime number and one multiple of 3?",
+    "label": "12",
+    "votes": 3,
+    "penalty": 0.006944444444444444,
+    "reward": 0.5930555555555556
+  },
+  {
+    "question": "Let $A$ be a $2 \\times 2$ matrix with integer entries such that its trace is zero. What is the determinant of $A$?",
+    "label": "-7",
+    "votes": 1,
+    "penalty": 0.006944444444444444,
+    "reward": 0.1930555555555555
+  },
+  {
+    "question": "the full problem",
+    "label": "{'Device_Type_1':'Value_1'}",
+    "votes": 1,
+    "penalty": 0.04861111111111111,
+    "reward": 0.15138888888888885
+  },
+  {
+    "question": "Let \\( f(n) \\) be the number of ways to express a positive integer \\( n \\) as a sum of distinct powers of 2. For example, \\( f(10) = 4 \\) because 10 can be written as \\( 2^3 + 2^1 \\), \\( 2^3 + 2^0 + 2^0 \\), \\( 2^2 + 2^1 + 2^1 \\), and \\( 2^2 + 2^1 + 2^0 + 2^0 \\). If \\( f(n) = 5 \\), what is the smallest possible value of \\( n \\)?",
+    "label": "31",
+    "votes": 2,
+    "penalty": 0.006944444444444444,
+    "reward": 0.3930555555555556
+  },
+  {
+    "question": "What is the sum of all positive integers less than 100 that are divisible by 3 or 5, but not both?",
+    "label": "2318",
+    "votes": 3,
+    "penalty": 0.006944444444444444,
+    "reward": 0.5930555555555556
+  },
+  {
+    "question": "Let \\(ABC\\) be a triangle with \\(AB = 13\\), \\(BC = 14\\), and \\(CA = 15\\). Let \\(P\\) be a point inside \\(\\triangle ABC\\). From \\(P\\), perpendiculars are drawn to \\(BC\\), \\(CA\\), and \\(AB\\), and these perpendiculars intersect \\(BC\\), \\(CA\\), and \\(AB\\) at points \\(D\\), \\(E\\), and \\(F\\), respectively. If \\(PD = 2\\), \\(PE = 3\\), and \\(PF = 4\\), find the area of quadrilateral \\(PDEF\\).",
+    "label": "43/2",
+    "votes": 6,
+    "penalty": 0.006944444444444444,
+    "reward": 0.7930555555555556
+  },
+  {
+    "question": "Find the sum of all positive integers not exceeding 200 that are multiples of 3 but not of 5.",
+    "label": "5268",
+    "votes": 5,
+    "penalty": 0.006944444444444444,
+    "reward": 0.9930555555555556
+  },
+  {
+    "question": "What is the smallest positive integer that is divisible by all of the even numbers between 10 and 20, inclusive?",
+    "label": "5040",
+    "votes": 5,
+    "penalty": 0.006944444444444444,
+    "reward": 0.9930555555555556
+  },
+  {
+    "question": "Find the volume of the solid obtained by revolving the region bounded by the curves y = x^2, y = 2x, and x = 0 about the x-axis.",
+    "label": "\\frac{64\\pi}{15}",
+    "votes": 5,
+    "penalty": 0.006944444444444444,
+    "reward": 0.9930555555555556
+  },
+  {
+    "question": "Let $f:\\mathbb{R}\\rightarrow\\mathbb{R}$ be a differentiable function with the property that $f(x) + f'(x) = 2x$ for all real numbers $x$. Find the value of $f(1)$.",
+    "label": "\\frac{2}{e}",
+    "votes": 4,
+    "penalty": 0.006944444444444444,
+    "reward": 0.7930555555555556
+  },
+  {
+    "question": "the full problem",
+    "label": "\\text{Nospecificsolutionoranswercanbederivedfromthegivenequation.}",
+    "votes": 1,
+    "penalty": 0.04861111111111111,
+    "reward": 0.15138888888888885
+  },
+  {
+    "question": "Hieronymus makes a tree with 7 Vertices.",
+    "label": "6",
+    "votes": 2,
+    "penalty": 0.006944444444444444,
+    "reward": 0.3930555555555556
+  },
+  {
+    "question": "A fair coin is flipped three times. What is the probability that the first flip is heads, given that there are an odd number of heads in total?",
+    "label": "3/4",
+    "votes": 6,
+    "penalty": 0.006944444444444444,
+    "reward": 0.7930555555555556
+  },
+  {
+    "question": "the sequence \\((a_n)\\) is defined by \\(a_1 = 1\\) and \\(a_{n+1} = 2a_n + 1\\) for all \\(n \\geq 1\\). Find the value of \\(a_{10} + a_9 + \\cdots + a_1\\).",
+    "label": "2036",
+    "votes": 9,
+    "penalty": 0.006944444444444444,
+    "reward": 0.1930555555555555
+  },
+  {
+    "question": "Find the least positive integer \\( n \\) such that\n\\[\n\\frac{1^4}{31} + \\frac{2^4}{31} + \\frac{3^4}{31} + \\cdots + \\frac{n^4}{31}\n\\]\nis an integer.",
+    "label": "31",
+    "votes": 2,
+    "penalty": 0.006944444444444444,
+    "reward": 0.3930555555555556
+  },
+  {
+    "question": "Let \\( S_n \\) denote the sum of the first \\( n \\) terms of an arithmetic sequence. If \\( S_2 = 10 \\) and \\( S_5 = 35 \\), find \\( S_7 \\).",
+    "label": "175/3",
+    "votes": 8,
+    "penalty": 0.006944444444444444,
+    "reward": 0.3930555555555555
+  },
+  {
+    "question": "What is the next number in the sequence: 1, 1, 2, 3, 5, 8, 13, 21, 34, 55?",
+    "label": "89",
+    "votes": 3,
+    "penalty": 0.006944444444444444,
+    "reward": 0.5930555555555556
+  },
+  {
+    "question": "If a horizontal top line in a diagram represents 4 units, how many units does a line that is 3/2 the top line's length represent?",
+    "label": "6",
+    "votes": 4,
+    "penalty": 0.006944444444444444,
+    "reward": 0.7930555555555556
+  },
+  {
+    "question": "the full problem",
+    "label": "f(x)=(-1)^{\\text{numberoftransformations}}",
+    "votes": 1,
+    "penalty": 0.04861111111111111,
+    "reward": 0.15138888888888885
+  },
+  {
+    "question": "A smoothie consists of 3 different fruits, 4 different berries, 5 different seeds, and 7 different yogurts.",
+    "label": "420",
+    "votes": 1,
+    "penalty": 0.006944444444444444,
+    "reward": 0.1930555555555555
+  },
+  {
+    "question": "The sequence \\\\(S\\\\) consists of \\\\(2023\\\\) terms and each term is \\\\(1\\\\), \\\\(-1\\\\), or \\\\(0\\\\). Determine the number of sequences for which the sum of every \\\\(2\\\\) consecutive terms and the sum of every \\\\(3\\\\) consecutive terms are divisible by \\\\(3\\\\).\"",
+    "label": "2",
+    "votes": 3,
+    "penalty": 0.006944444444444444,
+    "reward": 0.5930555555555556
+  },
+  {
+    "question": "the full problem",
+    "label": "4.3\\times10^6",
+    "votes": 1,
+    "penalty": 0.04861111111111111,
+    "reward": 0.15138888888888885
+  },
+  {
+    "question": "<full question>",
+    "label": "Thenullpathwaysshowsignificantassociationswithdemographicfactorsbutnotclinicalvariables,suggestingthatnullresultsmaynotbeentirelydevoidofbiologicalactivity.Thiscouldleadtoamorenuancedinterpretationofnullresults,accountingfordemographicfactorsratherthandiscardingthemasnon-biological.",
+    "votes": 1,
+    "penalty": 0.006944444444444444,
+    "reward": 0.1930555555555555
+  },
+  {
+    "question": "Lisa visited three hawaian gardens. On her first visit, she collected 6 beautiful flowers. On her second visit, she found half the number of flowers that her first visit yielded, while on her third visit, she collected 5 more flowers than the total she collected on her first two visits combined. How many flowers has Lisa collected in total?",
+    "label": "23",
+    "votes": 4,
+    "penalty": 0.006944444444444444,
+    "reward": 0.7930555555555556
+  },
+  {
+    "question": "Suppose you have an album of animals that consists of four pages. Each page contains a picture of a different animal and the animals are arranged in a row. The cats are on page one and page two, with odd numbered cats on page one and even numbered cats on page two. The hill is on page three and the dog is on page four. 1, 2, 3, 4, in that order.",
+    "label": "\\text{No}",
+    "votes": 1,
+    "penalty": 0.006944444444444444,
+    "reward": 0.1930555555555555
+  },
+  {
+    "question": "In a mystical forest, there are three types of magical trees\u2014Dew Trees, Moon Trees, and Sun Trees. Each Dew Tree produces 10 flowers, each Moon Tree produces 20 leaves, and each Sun Tree produces 30 seeds. On a particular day, a wizard collects a total of 600 magical items (flowers, leaves, or seeds) from the trees. If he collects twice as many leaves as seeds and three times as many flowers as leaves, how many flowers did he collect?",
+    "label": "400",
+    "votes": 6,
+    "penalty": 0.006944444444444444,
+    "reward": 0.7930555555555556
+  },
+  {
+    "question": "Your problem statement",
+    "label": "0",
+    "votes": 1,
+    "penalty": 0.006944444444444444,
+    "reward": 0.1930555555555555
+  },
+  {
+    "question": "35 25 17 19 x The above number has the property that if you remove the 10\"s digit and add it to the unit digit, you get the 10\"s digit of the square of the number, if we consider the 10\"s digit to be zero when it is zero. How many such two-digit numbers with different digits are there?",
+    "label": "0",
+    "votes": 2,
+    "penalty": 0.006944444444444444,
+    "reward": 0.3930555555555556
+  },
+  {
+    "question": "Calculate the inverse modular $\\bmod 221$ of 13 such that $13x \\bmod 221 = 1$, where $x$ is a positive integer.",
+    "label": "204",
+    "votes": 2,
+    "penalty": 0.006944444444444444,
+    "reward": 0.3930555555555556
+  },
+  {
+    "question": "Find the countably additive measure $\\mu$ on the Borel subsets $\\mathcal{F}$ of the interval $I = [0,1] \\subset \\mathbb{R}$ such that $\\mu(I) = 1$ and $\\mu(I_n) < 2^{-n}$ for any subinterval $I_n \\subsetneq I$ with $1/2^n < \\operatorname{length}(I_n) \\le 1/2^{n-1}$. What are the least upper and greatest lower bounds of $\\mu$?",
+    "label": "20",
+    "votes": 1,
+    "penalty": 0.006944444444444444,
+    "reward": 0.1930555555555555
+  },
+  {
+    "question": "Define \\( c_{n} \\) as the product of the digits of the positive integer \\( n \\). Prove that \\( c(c_{c(a)}) + c_{(c(c(a)))} = 2 c_{(c(a))} \\) for \\( 2 \\leq a \\leq 10^{2007} - 1 \\).",
+    "label": "2c_{(c(a))}",
+    "votes": 3,
+    "penalty": 0.006944444444444444,
+    "reward": 0.5930555555555556
+  },
+  {
+    "question": "the question",
+    "label": "\u05d0\u05d5\u05e8\u05d7",
+    "votes": 1,
+    "penalty": 0.006944444444444444,
+    "reward": 0.1930555555555555
+  },
+  {
+    "question": "In how many ways can I choose three sticks from sticks of length 1, 2, and 3, to form any triangle?",
+    "label": "3",
+    "votes": 2,
+    "penalty": 0.006944444444444444,
+    "reward": 0.3930555555555556
+  },
+  {
+    "question": "the full problem",
+    "label": "42",
+    "votes": 1,
+    "penalty": 0.04861111111111111,
+    "reward": 0.15138888888888885
+  },
+  {
+    "question": "Problem: Find the smallest positive integer \\( n \\) such that \\( 3n \\equiv 1 \\pmod{7} \\).",
+    "label": "5",
+    "votes": 4,
+    "penalty": 0.006944444444444444,
+    "reward": 0.7930555555555556
+  },
+  {
+    "question": "output",
+    "label": "\\text{\u4e92\u8054\u7f51}",
+    "votes": 1,
+    "penalty": 0.006944444444444444,
+    "reward": 0.1930555555555555
+  },
+  {
+    "question": "What is the volume of a sphere with a radius of 6 cm, expressed as a fraction of the volume of a cube with side length 12 cm?",
+    "label": "\\frac{\\pi}{6}",
+    "votes": 5,
+    "penalty": 0.006944444444444444,
+    "reward": 0.9930555555555556
+  },
+  {
+    "question": "What is the area of the circle in which a square with side length 3 is inscribed, expressed in terms of $\\pi$?",
+    "label": "\\frac{9\\pi}{2}",
+    "votes": 4,
+    "penalty": 0.006944444444444444,
+    "reward": 0.7930555555555556
+  },
+  {
+    "question": "What is the value of the integral \\(\\int_{0}^{\\infty} \\frac{\\sin(x)}{x}\\, dx\\)? Express your answer in terms of \\(\\pi\\).",
+    "label": "\\frac{\\pi}{2}",
+    "votes": 8,
+    "penalty": 0.006944444444444444,
+    "reward": 0.3930555555555555
+  }
+]

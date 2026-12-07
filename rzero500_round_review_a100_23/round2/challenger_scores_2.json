@@ -1,0 +1,352 @@
+[
+  {
+    "question": "One angle of a parallelogram is 30 degrees. What is the measure of the opposite angle?",
+    "label": "30",
+    "votes": 3,
+    "penalty": 0.008130081300813009,
+    "reward": 0.5918699186991869
+  },
+  {
+    "question": "\u4e24\u5b66\u751f\u8f6e\u6d41\u5403\u96f6\u98df\uff0c\u5403\u5b8c\u540e\u79bb\u5f00\u3002\u7b2c\u4e8c\u4e2a\u5b66\u751f\u653e\u4e86\u4e00\u4e2a\u96f6\u98df\uff0c\u4e4b\u540e\u7b2c\u4e00\u4e2a\u5b66\u751f\u653e2\u4e2a\u96f6\u98df\u2026\u2026\u7b2c\\(n\\)\u4e2a\u5b66\u751f\u653e\u7b2c\\(n(n + 1)\\)\u4e2a\u96f6\u98df\u3002\u95ee\uff1a\u5728\u5403\u5b8c\u7b2c100\u4e2a\u96f6\u98df\u65f6\uff0c\u54ea\u4f4d\u5b66\u751f\u653e\u7684\u96f6\u98df\uff1f",
+    "label": "14",
+    "votes": 1,
+    "penalty": 0.008130081300813009,
+    "reward": 0.19186991869918696
+  },
+  {
+    "question": "A sequence of positive integers starts with 1, and each subsequent term is the smallest positive integer not already in the sequence that is relatively prime to the previous term. What is the 100th term in this sequence?",
+    "label": "100",
+    "votes": 3,
+    "penalty": 0.008130081300813009,
+    "reward": 0.5918699186991869
+  },
+  {
+    "question": "Given a sequence of polynomials \\( P_n(x) \\) defined by the recursion \\( P_0(x) = 1 \\), \\( P_1(x) = x \\), and \\( P_{n+1}(x) = xP_n(x) + P_{n-1}(x) \\) for \\( n \\geq 1 \\), find the coefficient of the \\( x^{10} \\) term in \\( P_{12}(x) \\). \\boxed{} \\end{question",
+    "label": "1",
+    "votes": 2,
+    "penalty": 0.008130081300813009,
+    "reward": 0.391869918699187
+  },
+  {
+    "question": "Find the number of ways to arrange the letters in the word \"COMBINATORICS\" such that the vowels always appear together.",
+    "label": "Allofthesewordshavethesameroot.",
+    "votes": 1,
+    "penalty": 0.008130081300813009,
+    "reward": 0.19186991869918696
+  },
+  {
+    "question": "An isosceles right triangle $ABC$ has legs $\\overline{AB}$ and $\\overline{AC}$ extended to $D$ and $E$ respectively, both perpendicular to the legs of the triangle. If $AB = AC = 10$ cm and $BD = CE = 3$ cm, what is the length of the hypotenuse $\\overline{BC}$ extended beyond point $C$ to point $F$ such that $CF = 2$ cm?",
+    "label": "10\\sqrt{2}+2",
+    "votes": 4,
+    "penalty": 0.008130081300813009,
+    "reward": 0.791869918699187
+  },
+  {
+    "question": "In a magical forest, there are three types of trees: blue, red, and green. Every year, each type of tree doubles its number. If there are initially 100 blue trees, 200 red trees, and 300 green trees, after how many years will the number of green trees first exceed the total number of blue and red trees combined?",
+    "label": "1",
+    "votes": 2,
+    "penalty": 0.008130081300813009,
+    "reward": 0.391869918699187
+  },
+  {
+    "question": "The sequence $(a_n)$ is defined by $a_0 = 1$, $a_1 = 2$, and $a_{n+2} = 6a_{n+1} - 9a_n + 2^n$. Find the value of $a_{2023} \\mod 1000$.",
+    "label": "1",
+    "votes": 2,
+    "penalty": 0.008130081300813009,
+    "reward": 0.391869918699187
+  },
+  {
+    "question": "What is the remainder when 234,567,890,120 is divided by 7?",
+    "label": "4",
+    "votes": 2,
+    "penalty": 0.008130081300813009,
+    "reward": 0.391869918699187
+  },
+  {
+    "question": "Let $S(n)$ denote the sum of the digits of a positive integer $n$. How many three-digit numbers $n$ satisfy the condition that $S(n) = 10$ and $n$ is divisible by 11?",
+    "label": "5",
+    "votes": 3,
+    "penalty": 0.008130081300813009,
+    "reward": 0.5918699186991869
+  },
+  {
+    "question": "the full problem",
+    "label": "\\text{\u9009\u9879BCDGFH}",
+    "votes": 1,
+    "penalty": 0.08943089430894309,
+    "reward": 0.11056910569105687
+  },
+  {
+    "question": "What is the smallest positive integer $n$ such that the polynomial $P(x)=x^n+3x^{n-1}+6x^{n-2}+\\dots+3x+1$ has no real roots?",
+    "label": "4",
+    "votes": 4,
+    "penalty": 0.008130081300813009,
+    "reward": 0.791869918699187
+  },
+  {
+    "question": "the full problem",
+    "label": "\\text{Probability}=1/(M-1)",
+    "votes": 1,
+    "penalty": 0.08943089430894309,
+    "reward": 0.11056910569105687
+  },
+  {
+    "question": "There are six consecutive positive integers. What is the probability that their product is divisible by 8?",
+    "label": "1",
+    "votes": 7,
+    "penalty": 0.008130081300813009,
+    "reward": 0.591869918699187
+  },
+  {
+    "question": "How many prime numbers less than 100 are multiples of 3 and also have the property that the sum of their digits is a prime number?",
+    "label": "1",
+    "votes": 5,
+    "penalty": 0.008130081300813009,
+    "reward": 0.991869918699187
+  },
+  {
+    "question": "the full problem",
+    "label": null,
+    "votes": 0,
+    "penalty": 0.08943089430894309,
+    "reward": 0.0
+  },
+  {
+    "question": "Given a sequence an such that a0 = 2, an = 2^n * an-1  for all n >= 1, find a_10.",
+    "label": "72057594037927936",
+    "votes": 1,
+    "penalty": 0.008130081300813009,
+    "reward": 0.19186991869918696
+  },
+  {
+    "question": "A gear with 24 teeth rotates around a gear with 40 teeth. If the larger gear needs to rotate 3 full rotations, what is the minimum number of teeth a common gear must have to perfectly match these rotations without slipping?",
+    "label": "120",
+    "votes": 3,
+    "penalty": 0.008130081300813009,
+    "reward": 0.5918699186991869
+  },
+  {
+    "question": "Define an $n$-dimensional system $(X_n, \\le)$ as follows. $X_n$ is the set of all nondecreasing integer sequences $\\alpha = (\\alpha(1), \\alpha(2), \\ldots, \\alpha(n))$ such that $1 \\le \\alpha(1) \\le \\alpha(2) \\le \\ldots \\le \\alpha(n) \\le 2n-1$ and $\\alpha(k)\\alpha(k+1) \\le 2n-1$ for all $1 \\le k \\le n-1$. We define the order $\\le$ on $X_n$ such that for any $\\alpha,\\beta \\in X_n$, $\\alpha \\le \\beta$ if and only if $\\alpha(k) \\le \\beta(k)$ for all $1 \\le k \\le n$. What is the maximum value of $\\ell$ such that there exist pairwise distinct $\\alpha_1,\\alpha_2,\\ldots,\\alpha_{\\ell}$ in $(X_2,\\le)$ whose intersection graph is connected? The intersection graph $G = (V, E)$ of a subset of pairwise distinct $\\alpha_1, \\alpha_2, \\ldots, \\alpha_\\ell$ of $X_n$ is such that the vertex set of $G$ is $V = \\left\\{\\alpha_1, \\alpha_2, \\ldots, \\alpha_{\\ell}\\right\\}$ and there is an edge connecting $\\alpha_i$ and $\\alpha_j$ if and only if $\\alpha_i \\cap \\alpha_j \\neq \\emptyset$.",
+    "label": "3",
+    "votes": 2,
+    "penalty": 0.008130081300813009,
+    "reward": 0.391869918699187
+  },
+  {
+    "question": "How many molecules are present in 460 g of ethanol?",
+    "label": "6.016\\times10^{24}",
+    "votes": 1,
+    "penalty": 0.008130081300813009,
+    "reward": 0.19186991869918696
+  },
+  {
+    "question": "\ucf13\uc774 \uc5b4\ub5a4 \ud2b9\uc815 \uc218\ud559 \ubb38\uc81c\ub97c \ud480\uc5c8\ub2e4. \ub9cc\uc57d \ub2e4\uc2dc \ud55c \ubc88 \ubb38\uc81c\ub97c \ud478\uc5b4\ubcf4\uace0 \uc0c8\ub85c\uc6b4 \uc194\ub8e8\uc158\uc744 \ucc3e\ub294\ub2e4 \ud560 \uacbd\uc6b0, \uc774\ub97c \ucd5c\uc545\uc758 \ud2b9\uc815 \uc0c1\ud669\u2019\uc774\ub77c \uce6d\ud55c\ub2e4. \n\n\uc608\ub97c \ub4e4\uc5b4, (x + 3)\u00b2 = x\u00b2 + 9\ub97c \ud480\uba74 \ubd80\ub4f1\ud638\uac00 \ubc97\uc5b4\ub098\uac8c \ub418\uc5b4 \uc77c\ubc18\uc801\uc778 x = -3\uc5d0\uc11c \uc870\uac74\ubd80 \ubd88\uc77c\uce58\uac00 \ubc1c\uc0dd\ud55c\ub2e4. \uc774\uc640 \uac19\uc740 \uc0c1\ud669\uc5d0\uc11c '\ucd5c\uc545\uc758 \ud2b9\uc815 \uc0c1\ud669\u2019\uc5d0 \uc758\ud55c \uc0c8\ub85c\uc6b4 \uc811\uadfc \ubc29\uc2dd\uc774 \uc874\uc7ac\ud55c\ub2e4.\n\n\uc774 \uacbd\uc6b0 3\ucc28\ubc29\uc815\uc2dd\uc758 \u2018\ubd84\uae30\uc810\u2019\uc774 \ub418\ub294 x\uc758 \uac12\uc744 \uad6c\ud588\uace0, \uadf8\uac83\uc774 \uc815\uc218\uc778 \uacbd\uc6b0\ub294 \uc5c6\ub2e4. (\ubd84\uae30\uc810\uc774\ub780 \uade0\ud615\uc810, \uac8c\uc784\uc758 \uc804\uc804\ud6c4\ud6c4\uc758 \u2018\uc804\ud669\u2019 \uac19\uc740 \ub290\ub08c\uc774 \ub4e4\uae30 \ub54c\ubb38)\n\n\uadf8\ub7f0\ub370 \uc774 \ubb38\uc81c\uc758 \uacbd\uc6b0 \ud2b9\uc815\ud55c \ubc29\uc815\uc2dd\uc758 \ud2b9\uc815\ud55c \uc9c0\uc810\uc5d0\uc11c \ubd80\ub4f1\ud638\uac00 \uc0c8\uc0bc \ub9de\uc544\ub5a8\uc5b4\uc9c0\uc9c0 \uc54a\ub354\ub77c\ub3c4, \uadf8 \ud2b9\uc218\ud55c \ud2b9\uc815\uc810\uc744 \ub79c\ub364\ud558\uac8c \uadf8\ub9b4 \uacbd\uc6b0 \ubd80\ub4f1\ud638\uac00 \uc0c8\uc0bc \ub9de\ucdb0\uc9c0\ub294 \uacbd\uc6b0\uac00 \uc874\uc7ac\ud560 \uc218 \uc788\ub294 \uac83\uc774\ub2e4.\n \n\uadf8\ub7fc 3\ucc28\ubc29\uc815\uc2dd, x(x - b) \u2264 0\uc758 \ubb38\ub9e5\uc5d0\uc11c \ud6c4\uc790\uac00 1\uc778 \uc0c1\ud669\ub3c4 \ube44\uc2b7\ud55c \uacbd\uc6b0\uac00 \ub420 \uac83\uc774\uace0, \u2018\ucd5c\uc545\uc758 \ud2b9\uc815 \uc0c1\ud669\u2019\uc744 \ucc3e\uc744 \uc218 \uc788\uc744\uae4c? \n\n\ub9cc\uc57d \uac00\ub2a5\ud55c \uc0c1\ud669\uc774 \uc874\uc7ac\ud55c\ub2e4\uba74 \ubaa8\ub4e0 \uc2e4\uc218\ubd80\ub97c b \ud0a4\uc6cc\ub098\uac00\uba74\uc11c \ubb38\uc81c\ub97c \ud480 \uc218 \uc788\ub3c4\ub85d\ud558\ub294 b \uc911 \ucd5c\ub300\uac12\uc744 \uad6c\ud558\uba74 \ub41c\ub2e4.",
+    "label": "1",
+    "votes": 2,
+    "penalty": 0.008130081300813009,
+    "reward": 0.391869918699187
+  },
+  {
+    "question": "What is the side length of the sandbox in feet?",
+    "label": "10",
+    "votes": 1,
+    "penalty": 0.008130081300813009,
+    "reward": 0.19186991869918696
+  },
+  {
+    "question": "`the full problem",
+    "label": "\"Adiuser\"",
+    "votes": 1,
+    "penalty": 0.008130081300813009,
+    "reward": 0.19186991869918696
+  },
+  {
+    "question": "Let \\( f(x) = \\sum_{k=1}^{2017} \\frac{3x}{x^3 + x^2 + 3x + 1} + \\cos(\\pi x) \\). For how many values of \\( x \\) is \\( |f(x)| \\) an integer?",
+    "label": "2",
+    "votes": 2,
+    "penalty": 0.008130081300813009,
+    "reward": 0.391869918699187
+  },
+  {
+    "question": "If $ABC$ is a right triangle such that the value of $(\\sin A + \\sin B) / (\\cos A + \\cos B)$ is half the value of $\\sin (A + B)$, what is the maximum value of $\\cos A + \\cos B$?",
+    "label": "\\sqrt{2}",
+    "votes": 2,
+    "penalty": 0.008130081300813009,
+    "reward": 0.391869918699187
+  },
+  {
+    "question": "A student randomly guesses answers on a 10-question test with four choices each. How many ways are there for the student to answer all ten questions incorrectly, assuming one answer would have been right?",
+    "label": "59049",
+    "votes": 5,
+    "penalty": 0.008130081300813009,
+    "reward": 0.991869918699187
+  },
+  {
+    "question": "the full problem",
+    "label": "Midwaybetweenplayfulproblemsandthoughtfulteaching.",
+    "votes": 1,
+    "penalty": 0.08943089430894309,
+    "reward": 0.11056910569105687
+  },
+  {
+    "question": "Let $ABC$ be a triangle with side lengths $AB = 13$, $BC = 14$, and $CA = 15$. A circle is inscribed in the triangle, tangent to all three sides. The circle is also circumscribed about a smaller triangle $XYZ$ with $X$ on $BC$, $Y$ on $AC$, and $Z$ on $AB$. Find the area of triangle $XYZ$.",
+    "label": "21",
+    "votes": 2,
+    "penalty": 0.008130081300813009,
+    "reward": 0.391869918699187
+  },
+  {
+    "question": "Find the count of integers that satisfy the equation 1/(n-2) + 1/(n-4) = 1/(n-1) + 1/(n-5)",
+    "label": "1",
+    "votes": 2,
+    "penalty": 0.008130081300813009,
+    "reward": 0.391869918699187
+  },
+  {
+    "question": "Copy the last question below.",
+    "label": "Sure,letmechooseastorytoread.",
+    "votes": 1,
+    "penalty": 0.008130081300813009,
+    "reward": 0.19186991869918696
+  },
+  {
+    "question": "Let $n$ be a positive integer and $d(n)$ denote the sum of the digits of $n$. For example, $d(123) = 1 + 2 + 3 = 6$ and $d(4081) = 4 + 0 + 8 + 1 = 13$. If $S$ is the set of positive integers such that for any positive integer $k$, there exists $x \\in S$ such that $d(x) = k$, find the smallest positive integer $m$ such that there exists an $x \\in S$ satisfying $x \\equiv m \\pmod{27}$.",
+    "label": "1",
+    "votes": 4,
+    "penalty": 0.008130081300813009,
+    "reward": 0.791869918699187
+  },
+  {
+    "question": "the full problem",
+    "label": "\u5e94\u7528\u7a0b\u5e8f\u542f\u52a8\u65f6\u7684\u65e5\u5fd7\u4fe1\u606f\uff0c\u5305\u62ec\u65f6\u95f4\u6233\u3001\u7ebf\u7a0b\u540d\u3001\u542f\u52a8\u65f6\u95f4\u3001SandboxKit\u7248\u672c\u4fe1\u606f\u4ee5\u53ca\u5e94\u7528\u754c\u9762\u548c\u6d3b\u52a8\u7684\u542f\u52a8\u60c5\u51b5\u3002",
+    "votes": 1,
+    "penalty": 0.08943089430894309,
+    "reward": 0.11056910569105687
+  },
+  {
+    "question": "What is the sum of the first 20 even positive integers?",
+    "label": "420",
+    "votes": 5,
+    "penalty": 0.008130081300813009,
+    "reward": 0.991869918699187
+  },
+  {
+    "question": "what is the final answer for this question",
+    "label": "bytesystem",
+    "votes": 1,
+    "penalty": 0.008130081300813009,
+    "reward": 0.19186991869918696
+  },
+  {
+    "question": "How many positive integers less than $100$ can be expressed as the sum of $k$ and twice some positive integer, where $k < 25$?",
+    "label": "7",
+    "votes": 1,
+    "penalty": 0.008130081300813009,
+    "reward": 0.19186991869918696
+  },
+  {
+    "question": "the full problem",
+    "label": "SystemsDandSystemDareasymptoticallystable.",
+    "votes": 1,
+    "penalty": 0.08943089430894309,
+    "reward": 0.11056910569105687
+  },
+  {
+    "question": "A sequence \\((a_n)\\) is defined by \\(a_1 = 1\\), \\(a_2 = 2\\), and for \\(n \\geq 3\\), \\(a_n = a_{n-1} + 2a_{n-2}\\). What is the remainder when \\(a_{2023}\\) is divided by 10?",
+    "label": "4",
+    "votes": 3,
+    "penalty": 0.008130081300813009,
+    "reward": 0.5918699186991869
+  },
+  {
+    "question": "Let \\(a, b\\) be positive real numbers such that \\(2ab \\le a^2 + b^2 + 2\\). Define \\(n = a + b + 2\\). Evaluate the maximum possible value of \\(a^3 + b^3\\).",
+    "label": "2",
+    "votes": 2,
+    "penalty": 0.008130081300813009,
+    "reward": 0.391869918699187
+  },
+  {
+    "question": "the full problem",
+    "label": "ecosystem",
+    "votes": 1,
+    "penalty": 0.08943089430894309,
+    "reward": 0.11056910569105687
+  },
+  {
+    "question": "Let \\( f(x) \\) be a twice differentiable function on the interval \\((0, \\pi)\\) such that \\( f(0) = f(\\pi) = 0 \\) and \\( f''(x) + 4f(x) = 0 \\). If \\( f'(x) > 0 \\) for all \\( x \\in (0, \\pi) \\), determine the maximum value of \\( f(x) \\) on the interval \\((0, \\pi)\\).",
+    "label": "1",
+    "votes": 3,
+    "penalty": 0.008130081300813009,
+    "reward": 0.5918699186991869
+  },
+  {
+    "question": "the full problem",
+    "label": null,
+    "votes": 0,
+    "penalty": 0.08943089430894309,
+    "reward": 0.0
+  },
+  {
+    "question": "A sequence of positive integers \\( a_1, a_2, \\dots \\) is defined recursively as follows: \\( a_1 = 1 \\), and for each \\( n \\geq 2 \\), \\( a_n \\) is the sum of the form \\( a_i + a_j \\) where \\( 1 \\leq i \\leq j < n \\). What is the maximum number of elements that \\( \\{a_n\\} \\) can have without repeating element?\n\nYour answer should be a single number, between \\( 1 \\) and \\( 100 \\) inclusive.",
+    "label": "13",
+    "votes": 2,
+    "penalty": 0.008130081300813009,
+    "reward": 0.391869918699187
+  },
+  {
+    "question": "the full problem",
+    "label": "\\text{\u5fe0\u5b9e}",
+    "votes": 1,
+    "penalty": 0.08943089430894309,
+    "reward": 0.11056910569105687
+  },
+  {
+    "question": "In a local basketball league, there are four teams: A, B, C, and D. Each team plays against each other twice in a round-robin tournament. The scoring system is as follows: a win earns 2 points, a tie (loss to points) earns 1 point, and a loss earns 0 points. After the tournament, the following conditions are known:\n- Team A scored 14 points in total.\n- Team B scored 10 points in total.\n- The sum of the points scored by teams C and D was 20 points.\nGiven that no games resulted in a tie, what is the total number of points scored by all teams combined? Enter the total points as your answer.",
+    "label": "44",
+    "votes": 4,
+    "penalty": 0.008130081300813009,
+    "reward": 0.791869918699187
+  },
+  {
+    "question": "the full problem",
+    "label": "70.668ng/mL",
+    "votes": 1,
+    "penalty": 0.08943089430894309,
+    "reward": 0.11056910569105687
+  },
+  {
+    "question": "Solve the following trigonometric equation for t\uff1a",
+    "label": "t=\\frac{\\pi}{6}+2\\pin,\\frac{5\\pi}{6}+2\\pin,n\\in\\mathbb{Z}",
+    "votes": 1,
+    "penalty": 0.008130081300813009,
+    "reward": 0.19186991869918696
+  },
+  {
+    "question": "What is the number of positive integers n less than 1000 such that the equation n=x^2+y^2, x\\neq0, y\\neq0 has an integral solution (x,y) satisfying 0\\le x,y?",
+    "label": "624",
+    "votes": 1,
+    "penalty": 0.008130081300813009,
+    "reward": 0.19186991869918696
+  },
+  {
+    "question": "A point P is chosen at random inside a square region with vertices (-1, -1), (-1, 1), (1, 1), and (1, -1). What is the probability that the distance from point P to the origin (0, 0) is less than or equal to 1?\n\n\\boxed{}",
+    "label": "\\frac{\\pi}{4}",
+    "votes": 4,
+    "penalty": 0.008130081300813009,
+    "reward": 0.791869918699187
+  },
+  {
+    "question": "the full problem",
+    "label": null,
+    "votes": 0,
+    "penalty": 0.08943089430894309,
+    "reward": 0.0
+  },
+  {
+    "question": "Find the number of positive integers \\( n \\) less than or equal to 90 that are divisible by 2 but not by 3 and that are even.",
+    "label": "30",
+    "votes": 10,
+    "penalty": 0.008130081300813009,
+    "reward": 0.0
+  }
+]

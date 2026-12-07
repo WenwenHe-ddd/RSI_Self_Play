@@ -1,0 +1,61 @@
+[
+  {
+    "inquiries": [
+      "candidate-437",
+      "candidate-352",
+      "candidate-479",
+      "candidate-366"
+    ],
+    "method": "modular_powers",
+    "experience": "For powers modulo a divisor, reduce the bases first. Find a repeat cycle when needed, then combine the residues and reduce the final result.",
+    "usable": true,
+    "representative_question": "What is the remainder when \\(7^{100}\\) is divided by 10?"
+  },
+  {
+    "inquiries": [
+      "candidate-121",
+      "candidate-468"
+    ],
+    "method": "least_common_multiple",
+    "experience": "For the smallest positive integer divisible by several integers, take their least common multiple. In prime factorizations, include the largest required exponent of each prime.",
+    "usable": true,
+    "representative_question": "Find the smallest positive integer \\( n \\) such that \\( 2^n - 1 \\) is divisible by 1023."
+  },
+  {
+    "inquiries": [
+      "candidate-301",
+      "candidate-357"
+    ],
+    "method": "inclusion_exclusion",
+    "experience": "For the size of a union of overlapping cases, add individual counts, subtract pairwise intersections, then alternate signs for higher intersections.",
+    "usable": true,
+    "representative_question": "In a small town, there are 100 households. The probability that any given household has a dog is 0.3, and the probability that any given household has a cat is 0.4. Moreover, the probability that a household has both a dog and a cat is 0.1. What is the expected number of households that have neither a dog nor a cat?"
+  },
+  {
+    "inquiries": [
+      "candidate-183"
+    ],
+    "method": "sum_of_squares",
+    "experience": "When a sum and a sum of squares are known, square the sum and subtract the sum of squares. Divide by two for two variables to obtain their product.",
+    "usable": true,
+    "representative_question": "Let \\( a \\) and \\( b \\) be real numbers such that \\( a + b = 1 \\) and \\( a^2 + b^2 = 1 \\). Find the value of \\( a^3 + b^3 \\)."
+  },
+  {
+    "inquiries": [
+      "candidate-307"
+    ],
+    "method": "distinct_prime_divisors",
+    "experience": "To find distinct prime divisors, factor the integer and list each prime base once. Use the exponents only when the problem asks about multiplicities or all divisors.",
+    "usable": true,
+    "representative_question": "Find the number of distinct prime factors of 2021."
+  },
+  {
+    "inquiries": [
+      "candidate-406"
+    ],
+    "method": "recurrence_invariant",
+    "experience": "For a long recurrence, test whether the initial value is a fixed point. Verify by substitution that the update returns the same value and conclude by induction.",
+    "usable": true,
+    "representative_question": "Consider the sequence \\(a_n\\) defined by \\(a_1 = 2\\) and \\(a_{n+1} = a_n^2 - 2\\). Find the remainder when \\(a_{2023}\\) is divided by 100.\\"
+  }
+]

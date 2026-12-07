@@ -1,0 +1,23 @@
+{
+  "model": "Qwen/Qwen3-4B-Base",
+  "revision": "906bfd4b4dc7f14ee4320094d8b41684abff8539",
+  "candidates": 500,
+  "challenger_questions": 100,
+  "generation_gpus": 2,
+  "samples_per_question": 10,
+  "steps_per_role": 2,
+  "max_answer_tokens": 2048,
+  "lora_rank": 16,
+  "seed": 42,
+  "round": 1,
+  "task": "math",
+  "update": "both",
+  "solver_label_source": "solver",
+  "experience_labels": true,
+  "review_memory": false,
+  "round_review": true,
+  "reference": "base model",
+  "refill_format_invalid_questions": true,
+  "challenger_init": null,
+  "solver_init": null
+}

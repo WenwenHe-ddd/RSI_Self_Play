@@ -1,0 +1,352 @@
+[
+  {
+    "question": "Let $f: \\mathbb{N} \\to \\mathbb{N}$ be a function defined by $f(n) = n^2 + 1$. Find the number of positive integers $n \\leq 2023$ such that $f(n)$ is a prime number.",
+    "label": "0",
+    "votes": 2,
+    "penalty": 0.006944444444444444,
+    "reward": 0.3930555555555556
+  },
+  {
+    "question": "the full problem",
+    "label": "[\\begin{array}{c}1037\\\\10\\end{array}]",
+    "votes": 1,
+    "penalty": 0.05555555555555555,
+    "reward": 0.1444444444444444
+  },
+  {
+    "question": "the full problem",
+    "label": "\\text{Thepressingfeelingoffullness---Thetongueisbluntandfastasleep---Themiddleisswollen\"}",
+    "votes": 1,
+    "penalty": 0.05555555555555555,
+    "reward": 0.1444444444444444
+  },
+  {
+    "question": "What is the smallest positive integer n such that \\(n^{2021} - 1\\) is divisible by 100?",
+    "label": "1",
+    "votes": 7,
+    "penalty": 0.006944444444444444,
+    "reward": 0.5930555555555557
+  },
+  {
+    "question": "If N is the minimum, U is the 2nd minimum, H is the 3rd minimum, A is the 4th minimum, M is the 5th minimum, and S is the maximum, the probability that M-S< A-NNH can be expressed in the form \\(\\frac{a\\sqrt{b}}{c}\\). Find \\(a+b+c.\\)",
+    "label": "5",
+    "votes": 1,
+    "penalty": 0.006944444444444444,
+    "reward": 0.1930555555555555
+  },
+  {
+    "question": "There are 50 students in a classroom. Each student shakes hands with every other student exactly once. If each handshake takes 3 seconds, how many hours did it take for all the handshakes to occur? Express your answer as a decimal rounded to two decimal places.",
+    "label": "51/50",
+    "votes": 6,
+    "penalty": 0.006944444444444444,
+    "reward": 0.7930555555555556
+  },
+  {
+    "question": "Given four real numbers $a,b,c,d$ such that $a + b + c = 10$, $a^{12} + b^{12} + c^{12} = 6872$, and $a^3 + b^3 + c^3 = 62$, find $27(a^{48} + b^{48} + c^{48}) + 147(a^3 + b^3 + c^3) + 532(a^2 + b^2 + c^2) + 81(a + b + c) - 129(3a + 3b + 3c) + 3735cd",
+    "label": "9054+810-3870+\\text{complexestimationneeded}",
+    "votes": 1,
+    "penalty": 0.006944444444444444,
+    "reward": 0.1930555555555555
+  },
+  {
+    "question": "Let \\(p(x) = (x+1)^k\\), where \\(k\\) is a positive integer. Find the ordered pair \\((a,b)\\) such that \\(p(x) = ax^2 + bx + (a+b)\\) and \\(a+b = k+1\\).",
+    "label": "(1,2)",
+    "votes": 7,
+    "penalty": 0.006944444444444444,
+    "reward": 0.5930555555555557
+  },
+  {
+    "question": "the full problem",
+    "label": "\u662f\u7684\uff0c\u5982\u679c\u4e00\u4e2a\u4eba\u6bcf\u5929\u90fd\u5403\u7cd6\uff0c\u4f1a\u5bfc\u81f4\u86c0\u7259\u3002",
+    "votes": 1,
+    "penalty": 0.05555555555555555,
+    "reward": 0.1444444444444444
+  },
+  {
+    "question": "the full question",
+    "label": "65",
+    "votes": 1,
+    "penalty": 0.013888888888888888,
+    "reward": 0.18611111111111106
+  },
+  {
+    "question": "There are 5 mathematicians at a conference. Each mathematician wants to connect with others using a limited number of cables between tables. The organizers suggest connecting each mathematician with exactly 2 other tables. How many cables will be needed to satisfy these conditions?",
+    "label": "5",
+    "votes": 2,
+    "penalty": 0.006944444444444444,
+    "reward": 0.3930555555555556
+  },
+  {
+    "question": "I have a list of integers whose sum is S. If I add 1 to 1/a of the integers, and add 2 to 1/b of the remaining integers, and add 3 to 1/c of the remaining integers, what will the new sum of the list be?\nInput S, a, b, c.\nOutput the new sum of the list.",
+    "label": "S(1+\\frac{1}{a}+\\frac{2(a-1)}{ab}+(1-\\frac{1}{a}-\\frac{1}{b})\\frac{3}{c})",
+    "votes": 1,
+    "penalty": 0.006944444444444444,
+    "reward": 0.1930555555555555
+  },
+  {
+    "question": "Consider a 2023-gon that is inscribed in a regular hexagon with side length 1. The vertices of the 2023-gon are placed at the midpoints of sides and extensions of the hexagon. Calculate the area of the 2023-gon.",
+    "label": "\\frac{3\\sqrt{3}}{2}",
+    "votes": 3,
+    "penalty": 0.006944444444444444,
+    "reward": 0.5930555555555556
+  },
+  {
+    "question": "The base of the triangle is 4 while the other two sides are 2 and 3. Therefore, the area of the triangle can be calculated using Heron's formula. First, we must determine the semi-perimeter of the triangle. The semi-perimeter is one-half of the perimeter and is equal to 9/2. Using Heron's formula, we get the area by taking the square root of the expression (s(s-a)(s-b)(s-c)), where s is the semi-perimeter and a, b, and c are the side lengths of the triangle. Plugging in the numbers and simplifying, we get A = squareroot(8 x 4 x 3/4 x 1) = squareroot(48 x 1) = 2squareroot6. Therefore, the area of the triangle is 2squareroot6, and the final answer is \\boxed{2sqrt{6}}.",
+    "label": "2sqrt{6}",
+    "votes": 1,
+    "penalty": 0.006944444444444444,
+    "reward": 0.1930555555555555
+  },
+  {
+    "question": "A function $f(x)$ is defined for all real numbers $x$. For all non-zero values $x$, we have $$2f\\left(x\\right)+f\\left(\\frac{1}{x}\\right)=5x+4$$\nLet $S$ denote the sum of all of the values of $x$ for which $f(x)=2004$. Compute the integer nearest to $S$.",
+    "label": "1202",
+    "votes": 2,
+    "penalty": 0.006944444444444444,
+    "reward": 0.3930555555555556
+  },
+  {
+    "question": "Let  $S$  be the set of all positive integers  $n$  such that  $n$  can be expressed as  $n = a^2 + b^2 + c^2 + d^2$  for some positive integers  $a, b, c, d$ , where  $a, b, c, d$  are distinct and not necessarily consecutive. Determine the smallest positive integer  $k$  such that there exist  $k$  consecutive integers in  $S$ .",
+    "label": "3",
+    "votes": 2,
+    "penalty": 0.006944444444444444,
+    "reward": 0.3930555555555556
+  },
+  {
+    "question": "f\n Fr\u00fchantwort:",
+    "label": "e^{-\\sqrt{t}}(1-\\frac{\\sqrt{t}}{2})",
+    "votes": 1,
+    "penalty": 0.006944444444444444,
+    "reward": 0.1930555555555555
+  },
+  {
+    "question": "the full problem",
+    "label": null,
+    "votes": 0,
+    "penalty": 0.05555555555555555,
+    "reward": 0.0
+  },
+  {
+    "question": "There are 20 unique characters that can be used to create a passcode. The passcode must be 7 characters long, but the following rules apply:\n\n1. The 1st character must not be used more than once across the passcode.\n2. The 2nd character must not be used more than twice across the passcode.\n3. The 3rd character must not be used more than three times across the passcode.\n4. The remaining characters may be used any number of times within the passcode.\n\nHow many possible passcodes can be created under these conditions?",
+    "label": "1,280,000,000",
+    "votes": 1,
+    "penalty": 0.006944444444444444,
+    "reward": 0.1930555555555555
+  },
+  {
+    "question": "begin and end",
+    "label": "ObjectsA,B,andDareidentical,whileObjectCisdifferent.",
+    "votes": 1,
+    "penalty": 0.006944444444444444,
+    "reward": 0.1930555555555555
+  },
+  {
+    "question": "Find the sum of the first 10 terms of the geometric sequence 3, 6, 12, ...",
+    "label": "3069",
+    "votes": 9,
+    "penalty": 0.006944444444444444,
+    "reward": 0.1930555555555555
+  },
+  {
+    "question": "\\\" asd\\\"<\\/question>\\\"\\n)\", \"",
+    "label": "\u5c06JSON\u5bf9\u8c61flatten\u4e3a\u4e00\u4e2a\u4ee5\u9017\u53f7\u5206\u9694\u7684\u5217\u8868\uff0c\u5e76\u4fdd\u8bc1key\u4f1a\u5728value\u7684\u524d\u9762\uff08\u5e76\u5728\u6ca1\u6709value\u7684key\u524d\u9762\u81ea\u52a8\u6dfb\u52a0\u4e0avalue\u5982{}\uff09",
+    "votes": 1,
+    "penalty": 0.006944444444444444,
+    "reward": 0.1930555555555555
+  },
+  {
+    "question": "For a positive integer \\( n \\), let \\( p(n) \\) denote the unique divisor of \\( 2n \\) that is greater than \\( \\frac{2n}{2} \\) and less than \\( 2n \\). For instance, \\( p(1)=2 \\), \\( p(5)=10 \\), and \\( p(9)=18 \\). Let \\( r(n)=\\frac{p(n)}{n} \\). There are 1998 positive integers \\( m \\) such that \\( p(m)=2004 \\). Find the average value of \\( r(m) \\) for these 1998 values of \\( m \\), rounded to the nearest integer.",
+    "label": "2",
+    "votes": 4,
+    "penalty": 0.006944444444444444,
+    "reward": 0.7930555555555556
+  },
+  {
+    "question": "What is the exact value of $\\sqrt[3]{\\frac{1}{24}+\\sqrt{\\frac{1}{48}}}+\\sqrt[3]{\\frac{1}{24}-\\sqrt{\\frac{1}{48}}}$?",
+    "label": "1",
+    "votes": 3,
+    "penalty": 0.006944444444444444,
+    "reward": 0.5930555555555556
+  },
+  {
+    "question": "Given a right triangle \\( \\triangle ABC \\) with \\( \\angle C = 90^\\circ \\), the lengths of the legs are \\( BC = 5 \\) and \\( AC = 12 \\). Point \\( D \\) is on hypotenuse \\( AB \\) such that \\( CD \\perp AB \\). Find the length of \\( CD \\).",
+    "label": "60/13",
+    "votes": 8,
+    "penalty": 0.006944444444444444,
+    "reward": 0.3930555555555555
+  },
+  {
+    "question": "Find the number of ordered pairs of positive integers \\((a, b)\\) such that \\(a^2 + b^2\\) is a perfect cube and \\(a \\cdot b = 2023\\).",
+    "label": "0",
+    "votes": 8,
+    "penalty": 0.006944444444444444,
+    "reward": 0.3930555555555555
+  },
+  {
+    "question": "the full problem",
+    "label": "themeaningof\ud83e\udefasystem",
+    "votes": 1,
+    "penalty": 0.05555555555555555,
+    "reward": 0.1444444444444444
+  },
+  {
+    "question": "If one-hundred letters were written into a phone book, what is the overall minimum number of phone calls that could be exchanged if each letter is only allowed to call a distinct subset of others and this subset does not include the writer of the letter him/herself?",
+    "label": "50",
+    "votes": 3,
+    "penalty": 0.006944444444444444,
+    "reward": 0.5930555555555556
+  },
+  {
+    "question": "\u5728\u4e00\u4e2a\u6807\u51c6\u56fd\u9645\u8c61\u68cb\u76d8\u4e0a\uff0c\u653e\u7f6e\u4e868\u4e2a\u68cb\u5b50\uff0c\u5206\u522b\u662f8\u4e2a\u9ed1\u767d\u4ea4\u66ff\u7684\u9a91\u58eb\uff08\u9a6c\uff09\u3002\u6bcf\u4e2a\u9a91\u58eb\u90fd\u653e\u5728\u540c\u4e00\u4e2a\u5bf9\u89d2\u7ebf\u4e0a\uff0c\u5e76\u4e14\u5b83\u4eec\u90fd\u4e0d\u4f1a\u653b\u51fb\u5230\u5176\u4ed6\u4efb\u4f55\u9a91\u58eb\u3002\u8bf7\u6c42\u51fa\u6700\u5c11\u9700\u8981\u591a\u5c11\u4e2a\u989d\u5916\u7684\u68cb\u5b50\uff08\u9a91\u58eb\u6216\u5176\u5b83\u516d\u79cd\u68cb\u5b50\u4e4b\u4e00\uff09\u624d\u80fd\u4f7f\u5f97\u8fd9\u4e9b\u9a91\u58eb\u4e4b\u95f4\u4e92\u76f8\u653b\u51fb\uff0c\u4f46\u4ecd\u7136\u4fdd\u6301\u5728\u5bf9\u89d2\u7ebf\u4e0a\u7684\u4f4d\u7f6e\u3002\u4f60\u7684\u7b54\u6848\u5e94\u8be5\u662f\u4e00\u4e2a\u6574\u6570\u3002",
+    "label": "0",
+    "votes": 2,
+    "penalty": 0.006944444444444444,
+    "reward": 0.3930555555555556
+  },
+  {
+    "question": "The product of the first and the last of four consecutive integers is 22 less than the product of the other two integers. Find the smallest of these four integers.",
+    "label": "-6",
+    "votes": 2,
+    "penalty": 0.006944444444444444,
+    "reward": 0.3930555555555556
+  },
+  {
+    "question": "ATHEMATIC GOLD problem description",
+    "label": "529/40",
+    "votes": 1,
+    "penalty": 0.006944444444444444,
+    "reward": 0.1930555555555555
+  },
+  {
+    "question": "In a magical land, three wizards, Aelion, Bryndyn, and Cairndri, each cast a spell that increases the number of gold coins in a chest. The chest initially contains $100$ gold coins. Aelion's spell doubles the coins; Bryndyn's spell increases the coins by the square of the original number, and Cairndri's spell increases the coins by the cube of the original number.\n\nWhen all spells are cast simultaneously, what is the total number of coins in the chest?",
+    "label": "1010200",
+    "votes": 4,
+    "penalty": 0.006944444444444444,
+    "reward": 0.7930555555555556
+  },
+  {
+    "question": "the full problem",
+    "label": "P(X=x)=\\frac{1}{\\sigma\\sqrt{2\\pi}}e^{-\\frac{(x-\\mu)^2}{2\\sigma^2}}",
+    "votes": 1,
+    "penalty": 0.05555555555555555,
+    "reward": 0.1444444444444444
+  },
+  {
+    "question": "<user><assistant><user><assistant><user><assistant>\u2026",
+    "label": "\"buildsystem\"",
+    "votes": 1,
+    "penalty": 0.006944444444444444,
+    "reward": 0.1930555555555555
+  },
+  {
+    "question": "Determine $xy$ given that $0.5 + 4x = \\cos(x)$ and $0.5 + 2y = \\sin(y)$.",
+    "label": "1/6",
+    "votes": 1,
+    "penalty": 0.006944444444444444,
+    "reward": 0.1930555555555555
+  },
+  {
+    "question": "the full problem",
+    "label": "Chilled",
+    "votes": 1,
+    "penalty": 0.05555555555555555,
+    "reward": 0.1444444444444444
+  },
+  {
+    "question": "An octagon and a square are both regular. They are each inscribed in the same circle with radius 2022. A diagonal is drawn through the polygon with the most sides from vertex W to vertex X, and another diagonal is drawn through the polygon with the least number of sides from vertex Y to vertex Z. Determine the sum of the lengths of the diagonals W X and Y Z.",
+    "label": "2022\\sqrt{2}+4044",
+    "votes": 3,
+    "penalty": 0.006944444444444444,
+    "reward": 0.5930555555555556
+  },
+  {
+    "question": "What is the smallest positive integer that leaves a remainder of 1 when divided by 12, a remainder of 2 when divided by 13, and a remainder of 3 when divided by 14?",
+    "label": "1081",
+    "votes": 2,
+    "penalty": 0.006944444444444444,
+    "reward": 0.3930555555555556
+  },
+  {
+    "question": "Alice starts a competition with 100 points. In each round, she loses half of her points. After winning the third round, she is given double her current points. How many points does Alice have after the fourth round of the competition?",
+    "label": "25",
+    "votes": 3,
+    "penalty": 0.006944444444444444,
+    "reward": 0.5930555555555556
+  },
+  {
+    "question": "Find the largest integer n such that 2007 can be expressed as the sum of n consecutive positive integers.",
+    "label": "18",
+    "votes": 1,
+    "penalty": 0.006944444444444444,
+    "reward": 0.1930555555555555
+  },
+  {
+    "question": "the full problem",
+    "label": "L,C,I,T",
+    "votes": 1,
+    "penalty": 0.05555555555555555,
+    "reward": 0.1444444444444444
+  },
+  {
+    "question": "Find the smallest positive integer \\( n \\) such that \\( n^2 + 1 \\) is divisible by 2021.",
+    "label": "\\text{Nosolution}",
+    "votes": 2,
+    "penalty": 0.006944444444444444,
+    "reward": 0.3930555555555556
+  },
+  {
+    "question": "Let \\( f(x) = \\frac{1}{x^2 + 1} \\). Compute the sum:\n\\[\n\\sum_{n=1}^{100} f(n).\n\\]",
+    "label": "4621066117196723/1000000000000000",
+    "votes": 1,
+    "penalty": 0.006944444444444444,
+    "reward": 0.1930555555555555
+  },
+  {
+    "question": "What is the value of \\(\\frac{2002^{6} - 2002^{6} \\cdot 2001^{6}}{2001^{12}}\\)?",
+    "label": "0",
+    "votes": 4,
+    "penalty": 0.006944444444444444,
+    "reward": 0.7930555555555556
+  },
+  {
+    "question": "Given a sequence \\( a_1, a_2, a_3, \\dots \\) of numbers with the property that \\( a_{n+2} = 2a_{n+1} + a_n \\) for \\( n \\geq 1 \\), and knowing that \\( a_1 = 1 \\) and \\( a_2 = 3 \\), find the value of \\( a_{10} \\).",
+    "label": "3363",
+    "votes": 7,
+    "penalty": 0.006944444444444444,
+    "reward": 0.5930555555555557
+  },
+  {
+    "question": "the full question",
+    "label": "D",
+    "votes": 1,
+    "penalty": 0.013888888888888888,
+    "reward": 0.18611111111111106
+  },
+  {
+    "question": "A digital clock displays hours, minutes, and seconds. The hour is a two-digit integer between 00 and 23, the minute is a two-digit integer between 00 and 59, and the second is a two-digit integer between 00 and 59. How many distinct time settings are possible on this digital clock over the course of an entire day?",
+    "label": "86400",
+    "votes": 5,
+    "penalty": 0.006944444444444444,
+    "reward": 0.9930555555555556
+  },
+  {
+    "question": "An infinite deck of cards has each card numbered with a distinct natural number. Draw the first two cards without replacement. What is the probability that the numbers on both cards are different? Present your answer in its reduced simplest form over positive integers.",
+    "label": "1",
+    "votes": 6,
+    "penalty": 0.006944444444444444,
+    "reward": 0.7930555555555556
+  },
+  {
+    "question": "What is the units digit of the sum of the squares of all integers from 1 to 100?",
+    "label": "0",
+    "votes": 5,
+    "penalty": 0.006944444444444444,
+    "reward": 0.9930555555555556
+  },
+  {
+    "question": "On the coordinate plane, a sequence of rectangular regions is defined as follows: The first region has vertices at (1, 1), (3, 1), (1, 3), and (3, 3). For each subsequent rectangle, its height is always greater than its width by 1 unit, and its width is one-third of the width of the previous rectangle. What is the total area of the first six regions of this sequence in square units? Express your answer as a common fraction.",
+    "label": "324626/59049",
+    "votes": 1,
+    "penalty": 0.006944444444444444,
+    "reward": 0.1930555555555555
+  }
+]

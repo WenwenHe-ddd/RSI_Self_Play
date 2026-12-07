@@ -1,0 +1,13 @@
+.*
+!.gitignore
+.env
+.env.*
+__pycache__/
+*.py[cod]
+*.log
+*.pid
+*.lock
+*.safetensors
+*.pt
+*.bin
+/model/

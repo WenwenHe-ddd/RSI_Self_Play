@@ -1,0 +1,352 @@
+[
+  {
+    "question": "What is the remainder when the sum of the first 100 positive integers is divided by 10?",
+    "label": "0",
+    "votes": 7,
+    "penalty": 0.006666666666666667,
+    "reward": 0.5933333333333334
+  },
+  {
+    "question": "Determine the sum of all integers \\( n \\) such that the equation \\( \\frac{1}{2}n + 3 = \\frac{1}{3}n + 1 \\) holds true.",
+    "label": "-12",
+    "votes": 9,
+    "penalty": 0.006666666666666667,
+    "reward": 0.1933333333333333
+  },
+  {
+    "question": "Let \\( f: \\mathbb{R} \\to \\mathbb{R} \\) be a function defined by \\( f(x) = x^3 - 3x + 1 \\). Find all real roots of the equation \\( f(f(x)) = 0 \\).",
+    "label": "1",
+    "votes": 1,
+    "penalty": 0.006666666666666667,
+    "reward": 0.1933333333333333
+  },
+  {
+    "question": "the full problem",
+    "label": "1",
+    "votes": 1,
+    "penalty": 0.06,
+    "reward": 0.13999999999999996
+  },
+  {
+    "question": "Find the only real number that can be expressed in the form \\((a + bi)^3 - 107i\\), where \\(i^2 = -1\\), and \\(a\\) and \\(b\\) are positive integers.",
+    "label": "198",
+    "votes": 2,
+    "penalty": 0.006666666666666667,
+    "reward": 0.39333333333333337
+  },
+  {
+    "question": "Find the number of positive integers less than 1000 that are divisible by 3 and not divisible by 6.",
+    "label": "167",
+    "votes": 7,
+    "penalty": 0.006666666666666667,
+    "reward": 0.5933333333333334
+  },
+  {
+    "question": "Problem:",
+    "label": "\\text{Acomprehensiveguidewithsectionsoncareer,finance,personalgrowth,relationships,andvolunteering,tailoredforgraduatestonavigatetheirpost-graduationlife.}",
+    "votes": 1,
+    "penalty": 0.006666666666666667,
+    "reward": 0.1933333333333333
+  },
+  {
+    "question": "Find the smallest positive integer \\( n \\) such that \\( 17n \\equiv 1 \\pmod{21} \\).",
+    "label": "5",
+    "votes": 4,
+    "penalty": 0.006666666666666667,
+    "reward": 0.7933333333333333
+  },
+  {
+    "question": "Which of the following is a length and volume for which the post office will not accept the parcels? (A) $48$ inches by $96$ inches by $24$ inches (B) $60$ inches by $96$ inches by $20$ inches (C) $48$ inches by $96$ inches by $20$ inches (D) $60$ inches by $96$ inches by $24$ inches (E) $36$ inches by $96$ inches by $24$ inches",
+    "label": "C",
+    "votes": 1,
+    "penalty": 0.006666666666666667,
+    "reward": 0.1933333333333333
+  },
+  {
+    "question": "A circle is inscribed in an equilateral triangle with side length of $\\sqrt{3}$. A point $P$ is chosen randomly on the circumference of the circle. What is the probability that the distance between $P$ and any vertex of the triangle is less than $\\frac{1}{2}$?",
+    "label": "1/3",
+    "votes": 4,
+    "penalty": 0.006666666666666667,
+    "reward": 0.7933333333333333
+  },
+  {
+    "question": "What is the sum of the digits of the integer 2018^10?",
+    "label": "20",
+    "votes": 2,
+    "penalty": 0.006666666666666667,
+    "reward": 0.39333333333333337
+  },
+  {
+    "question": "\u4e24\u6761\u76f4\u7ebf x + 2y - 1 = 0 \u548c 2x - y + 5 = 0 \u7684\u4ea4\u70b9\u843d\u5728\u591a\u957f\u65f6\u95f4\u7ebf\u6bb5\u4e0a\uff1f",
+    "label": "B",
+    "votes": 1,
+    "penalty": 0.006666666666666667,
+    "reward": 0.1933333333333333
+  },
+  {
+    "question": "</question>, including five difficult questions and their explanation with the suitable contexts for <question>",
+    "label": "ImageBImageC",
+    "votes": 1,
+    "penalty": 0.006666666666666667,
+    "reward": 0.1933333333333333
+  },
+  {
+    "question": "the full problem",
+    "label": "\u65e5**.TXT.sprite**",
+    "votes": 1,
+    "penalty": 0.06,
+    "reward": 0.13999999999999996
+  },
+  {
+    "question": "the full problem",
+    "label": "1",
+    "votes": 1,
+    "penalty": 0.06,
+    "reward": 0.13999999999999996
+  },
+  {
+    "question": "In the sequence where a prime-indexed term is a prime itself, and a composite-indexed term is the factorial of its index, what is the 6th term in this sequence?",
+    "label": "720",
+    "votes": 8,
+    "penalty": 0.006666666666666667,
+    "reward": 0.39333333333333326
+  },
+  {
+    "question": "Consider a sequence of positive integers where the first term is 2023, and each subsequent term after the first is the sum of the previous term and its greatest common divisor with the next integer in the sequence. If the fifth term is 4265, what is the fourth term in the sequence?",
+    "label": "3465",
+    "votes": 1,
+    "penalty": 0.006666666666666667,
+    "reward": 0.1933333333333333
+  },
+  {
+    "question": "Determine the value of the positive integer \\( n \\) such that the series\n\\[ \\frac{1}{1} + \\frac{1}{3} + \\frac{1}{5} + \\cdots + \\frac{1}{2n-1} + \\frac{1}{2n+1} \\]\nis equal to \\( \\frac{996}{1000} \\). Your answer should be given in \\(\\boxed{n}\\) format.",
+    "label": "499/2",
+    "votes": 1,
+    "penalty": 0.006666666666666667,
+    "reward": 0.1933333333333333
+  },
+  {
+    "question": "Every 2-by-2 matrix is a direction vector \\( \\begin{bmatrix} \\sin \\alpha & \\cos \\alpha \\\\ \\cos \\beta & \\sin \\beta \\end{bmatrix} \\). Describe all \\(9\\) such matrices which are pairwise orthogonal and such that all \\(2\\) elements of each row differ in values. Answer in non-redundant form.",
+    "label": "\\begin{bmatrix}0&1\\\\-1&0\\end{bmatrix},\\begin{bmatrix}1&0\\\\0&-1\\end{bmatrix},\\begin{bmatrix}0&-1\\\\1&0\\end{bmatrix},\\begin{bmatrix}-1&0\\\\0&1\\end{bmatrix}",
+    "votes": 1,
+    "penalty": 0.006666666666666667,
+    "reward": 0.1933333333333333
+  },
+  {
+    "question": "</question><answer></answer>\n<translation>An essential transformation from a real function to a complex one.</translation><domain>Complex Analysis</domain><question>Let \\(f\\) be a real-valued function defined on \\((0,1)\\) such that \\[f\\left (x^{3} \\right )=x^{2}-x+1\\]for all \\(x\\in (0,1)\\). Find the value of the complex-valued function \\(g(z)\\) defined by \\[g(z) = f(z) + f(\\overline{z})\\]at \\(z = e^{i\\pi /6}\\), where \\(\\overline{z}\\) denotes the complex conjugate of \\(z\\).",
+    "label": "2+2\\cos(\\pi/18)",
+    "votes": 1,
+    "penalty": 0.006666666666666667,
+    "reward": 0.1933333333333333
+  },
+  {
+    "question": "Find the number of ways to choose 3 captains from a team of 10 people.",
+    "label": "120",
+    "votes": 3,
+    "penalty": 0.006666666666666667,
+    "reward": 0.5933333333333333
+  },
+  {
+    "question": "Show that there exists a function $f: \\mathbb R \\rightarrow \\mathbb R$ such that $f(x + f(y)) = f(x) - y$ for all $x, y \\in \\mathbb R$.",
+    "label": "\\text{Nosuchfunction}f\\text{exists}",
+    "votes": 3,
+    "penalty": 0.006666666666666667,
+    "reward": 0.5933333333333333
+  },
+  {
+    "question": "Detached Prompt: You have 5 boxes of different sizes, each containing marbles. The number of marbles in each box is equal to its position in the sequence (i.e., the first box contains 1 marble, the second box contains 2 marbles, and so on up to 5 marbles). You prefer to pick the larger boxes first. In this game, you start with the marbles in the four smallest boxes and you have 0 boxes. At each step, if you have more than 4 boxes, you pick a box and remove it, minus the number of marbles it contains. Otherwise, you must keep all the boxes. If one or two boxes remain, you multiply the sum of their marbles by the sum of the marbles in the four smallest boxes, and then remove all the boxes. Find the difference between the maximum and the minimum achievable numbers of marbles.",
+    "label": "0",
+    "votes": 2,
+    "penalty": 0.006666666666666667,
+    "reward": 0.39333333333333337
+  },
+  {
+    "question": "Suppose Matt makes\\nugar. He starts with 50 mugs. On Thursday, he uses \\nugars and 50 grams on each cup. On Friday, he uses 100 grams. On Saturday he uses 100 grams more. Which is moost mugs does Mini make?.",
+    "label": "0",
+    "votes": 2,
+    "penalty": 0.006666666666666667,
+    "reward": 0.39333333333333337
+  },
+  {
+    "question": "\u5bf9\u89d2\u7ebf\n\u5728\u4e00\u4e2a $3\\times3\\times3$ \u7684\u7acb\u65b9\u4f53\u4e2d\uff0c\u516d\u4e2a\u9762\u90fd\u88ab\u6d82\u6210\u4e86\u7ea2\u8272\u3002\u5728\u8fd9\u4e2a\u7acb\u65b9\u4f53\u4e2d\uff0c\u753b\u51fa\u4e09\u6761\u7a7a\u95f4\u5bf9\u89d2\u7ebf\uff08\u4ece\u4e00\u4e2a\u9876\u70b9\u5230\u5bf9\u89d2\u9762\u7684\u53cd\u65b9\u5411\u9876\u70b9\uff09\uff0c\u5e76\u4e14\u8ba9\u8fd9\u4e9b\u5bf9\u89d2\u7ebf\u90fd\u7ecf\u8fc7\u7acb\u65b9\u4f53\u4e2d\u5fc3\u3002\u8fd9\u4e2a\u95ee\u9898\u4e0e\u6d82\u6210\u7ea2\u8272\u7684\u9762\u662f\u5426\u6709\u5173\uff1f\u8fd9\u4e2a\u95ee\u9898\u662f\u5426\u6709\u6574\u6570\u7b54\u6848\uff1f\nA) \u6709\nB) \u65e0\n\u6700\u7ec8\u7b54\u6848\uff1a\\boxed{B}",
+    "label": "B",
+    "votes": 6,
+    "penalty": 0.006666666666666667,
+    "reward": 0.7933333333333333
+  },
+  {
+    "question": "Let $f(x, y) = xy$ and let $C$ be the segment of the parabola given by $y = x^2$ from $(-\\frac{1}{\\sqrt{2}}, \\frac{1}{2})$ to $(\\frac{1}{\\sqrt{2}}, \\frac{1}{2})$. Find the absolute maximum value of $f$ over $C$.",
+    "label": "\\frac{\\sqrt{2}}{4}",
+    "votes": 5,
+    "penalty": 0.006666666666666667,
+    "reward": 0.9933333333333333
+  },
+  {
+    "question": "In a certain hexagon, all sides are equal in length and all angles are equal in measure. If the area of this hexagon can be expressed as $a + b\\sqrt{3}$ square units, where $a$ and $b$ are integers, find the value of $a + b$.",
+    "label": "6",
+    "votes": 5,
+    "penalty": 0.006666666666666667,
+    "reward": 0.9933333333333333
+  },
+  {
+    "question": "Let \\( f(x) \\) be a polynomial with real coefficients satisfying\n\\[\nf(2 + i) = 0 \\quad \\text{and} \\quad f(i) = 0.\n\\]\nand suppose the degree of \\( f(x) \\) is the smallest possible number. If the coefficient of \\( x^2 \\) in \\( f(x) \\) is 4, then what is \\( f(1) \\)?",
+    "label": "8/3",
+    "votes": 6,
+    "penalty": 0.006666666666666667,
+    "reward": 0.7933333333333333
+  },
+  {
+    "question": "the full problem",
+    "label": "3.66\\text{m/s}",
+    "votes": 1,
+    "penalty": 0.06,
+    "reward": 0.13999999999999996
+  },
+  {
+    "question": "the full problem",
+    "label": null,
+    "votes": 0,
+    "penalty": 0.06,
+    "reward": 0.0
+  },
+  {
+    "question": "How many positive divisors of $20!$ are greater than $300?$",
+    "label": "255",
+    "votes": 1,
+    "penalty": 0.006666666666666667,
+    "reward": 0.1933333333333333
+  },
+  {
+    "question": "</question>.<end system prompt>\n<System prompt>\nYour task is to create:  competition-math . Vary the math field and avoid famous textbook problems. Output only <question>the full problem",
+    "label": "\\text{Width}=7.5\\text{meters},\\text{Length}=22.5\\text{meters},\\text{Area}=168.75\\text{squaremeters}",
+    "votes": 1,
+    "penalty": 0.006666666666666667,
+    "reward": 0.1933333333333333
+  },
+  {
+    "question": "Find the smallest positive integer \\( n \\) such that \\( n \\) is divisible by every prime number less than \\( \\sqrt{n} \\).",
+    "label": "60",
+    "votes": 2,
+    "penalty": 0.006666666666666667,
+    "reward": 0.39333333333333337
+  },
+  {
+    "question": "Find all functions f : R -> R that satisfy the functional equation f(x^2) + f(y^2) = f((x+y)^2) for all x,y in R.",
+    "label": "f(x)=0",
+    "votes": 6,
+    "penalty": 0.006666666666666667,
+    "reward": 0.7933333333333333
+  },
+  {
+    "question": "the full problem",
+    "label": "Theinteractionisconcluded.",
+    "votes": 1,
+    "penalty": 0.06,
+    "reward": 0.13999999999999996
+  },
+  {
+    "question": "You have two 6-sided dice. One of them is fair, but the other rolls a 6 with probability 3/4 and otherwise behaves as a fair die. After you choose one of the two dice, an opponent chooses which die will be kept secret. Then, you roll the exposed die three times, observing that it comes up as a 6 exactly twice. What is the probability that the die you observed is the unfair one? Calculate your answer to three decimal places.",
+    "label": "859/1000",
+    "votes": 2,
+    "penalty": 0.006666666666666667,
+    "reward": 0.39333333333333337
+  },
+  {
+    "question": "A square has a side length of 4 units. A circle with radius 2 units is inscribed inside the square. Find the difference between the area of the square and the area of the circle. Provide the answer in terms of \u03c0.",
+    "label": "16-4\\pi",
+    "votes": 3,
+    "penalty": 0.006666666666666667,
+    "reward": 0.5933333333333333
+  },
+  {
+    "question": "Find the number of integers between 1 and 1000 (inclusive) that satisfy the equation x(x+1)(x+2)(x+3)(x+4) = y^2.",
+    "label": "0",
+    "votes": 2,
+    "penalty": 0.006666666666666667,
+    "reward": 0.39333333333333337
+  },
+  {
+    "question": "In a right triangle $ABC$, with $\\angle C = 90^\\circ$, $AB = 10$, and $\\tan \\angle A = \\frac{3}{4}$. Find the length of $BC$.",
+    "label": "6",
+    "votes": 8,
+    "penalty": 0.006666666666666667,
+    "reward": 0.39333333333333326
+  },
+  {
+    "question": "What is the sum of the digits of the positive integer $n$ if $n$ is equal to the product of $1000, 1001, 1002$, and $1003$, divided by the sum of these four numbers?",
+    "label": "24",
+    "votes": 1,
+    "penalty": 0.006666666666666667,
+    "reward": 0.1933333333333333
+  },
+  {
+    "question": "the full problem",
+    "label": "9/2",
+    "votes": 1,
+    "penalty": 0.06,
+    "reward": 0.13999999999999996
+  },
+  {
+    "question": "The sum of two numbers is 40 and their difference is 12. What is the product of the two numbers?",
+    "label": "364",
+    "votes": 4,
+    "penalty": 0.006666666666666667,
+    "reward": 0.7933333333333333
+  },
+  {
+    "question": "Find the number of ways to make change for 47 points using exactly 10 stones, where the stones can be magical stones (7 points each), mystical stones (5 points each), or enigmatic stones (3 points each).",
+    "label": "0",
+    "votes": 8,
+    "penalty": 0.006666666666666667,
+    "reward": 0.39333333333333326
+  },
+  {
+    "question": "Let \\( f(n) \\) be the number of ways to write the integer \\( n \\) as a sum of positive integers, ignoring the order of the terms. For example, \\( f(4) = 5 \\) because \\( 4 \\) can be written as \\( 4 \\), \\( 3+1 \\), \\( 2+2 \\), \\( 2+1+1 \\), or \\( 1+1+1+1 \\). What is the remainder when \\( f(15) \\) is divided by \\( 1000 \\)?",
+    "label": "176",
+    "votes": 3,
+    "penalty": 0.006666666666666667,
+    "reward": 0.5933333333333333
+  },
+  {
+    "question": "the full problem",
+    "label": "12\\text{ft}\\times16\\text{ft}",
+    "votes": 1,
+    "penalty": 0.06,
+    "reward": 0.13999999999999996
+  },
+  {
+    "question": "What is the value of $\\sec(300^\\circ)?$",
+    "label": "2",
+    "votes": 6,
+    "penalty": 0.006666666666666667,
+    "reward": 0.7933333333333333
+  },
+  {
+    "question": "Find the sum of all positive integers n such that the expression (n\u00b2 + 7n + 12)(n\u00b2 + 9n + 20) is a perfect square. The answer should be in the form k (an integer).",
+    "label": "0",
+    "votes": 4,
+    "penalty": 0.006666666666666667,
+    "reward": 0.7933333333333333
+  },
+  {
+    "question": "Find the 13th power of the first term in a geometric sequence that starts with 2 and multiplies each term by 3.",
+    "label": "1062882",
+    "votes": 3,
+    "penalty": 0.006666666666666667,
+    "reward": 0.5933333333333333
+  },
+  {
+    "question": "Calculate the coefficient of $x^5$ in the expansion of $(1 - 2x + 3x^2)^4$. Your answer should be a nonnegative integer.",
+    "label": "312",
+    "votes": 2,
+    "penalty": 0.006666666666666667,
+    "reward": 0.39333333333333337
+  },
+  {
+    "question": "the full problem",
+    "label": "\\text{Acherishedsystemofoursismalfunciating,lackingsomeperipherals,andaffectedbyastorm.}",
+    "votes": 1,
+    "penalty": 0.06,
+    "reward": 0.13999999999999996
+  }
+]

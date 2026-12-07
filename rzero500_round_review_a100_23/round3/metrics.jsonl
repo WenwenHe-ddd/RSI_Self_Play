@@ -1,0 +1,23 @@
+{"stage": "initialize", "seconds": 22.192}
+{"stage": "challenger_generate_1", "seconds": 163.387, "prompts": 1, "completions": 150, "output_tokens": 49777, "truncated": 60, "format_valid": 50, "selected_questions": 50}
+{"stage": "challenger_score_1", "seconds": 283.916, "prompts": 50, "completions": 500, "output_tokens": 511469, "truncated": 137}
+{"stage": "challenger_rewards_1", "seconds": 0.376, "valid_questions": 50, "positive_rewards": 48}
+{"stage": "challenger_train_1", "seconds": 52.13, "sequences": 150, "sequences_backpropagated": 150, "loss": 1.7707546513291705e-08, "grad_norm": 0.15846721827983856}
+{"stage": "save_challenger_1", "seconds": 0.211}
+{"stage": "challenger_generate_2", "seconds": 84.56, "prompts": 1, "completions": 140, "output_tokens": 47456, "truncated": 69, "format_valid": 53, "selected_questions": 50}
+{"stage": "challenger_score_2", "seconds": 315.289, "prompts": 50, "completions": 500, "output_tokens": 541664, "truncated": 132}
+{"stage": "challenger_rewards_2", "seconds": 0.389, "valid_questions": 50, "positive_rewards": 48}
+{"stage": "challenger_train_2", "seconds": 62.675, "sequences": 137, "sequences_backpropagated": 137, "loss": 1.0504992338879193e-05, "grad_norm": 0.1417480707168579}
+{"stage": "save_challenger_2", "seconds": 0.198}
+{"stage": "candidate_generation", "seconds": 451.935, "prompts": 1, "completions": 1522, "output_tokens": 499302, "truncated": 674, "format_valid": 500, "selected_questions": 500}
+{"stage": "candidate_voting", "seconds": 2434.977, "prompts": 500, "completions": 5000, "output_tokens": 5323576, "truncated": 1367}
+{"stage": "review_candidate_voting", "seconds": 109.241, "prompts": 1, "completions": 10, "output_tokens": 8561, "truncated": 0}
+{"stage": "round_review", "seconds": 0.0, "entries": 4, "screened": 178, "threshold": 0.8, "repolled": 1, "older_matches": 0}
+{"stage": "filter", "seconds": 111.641, "candidates": 500, "valid_questions": 500, "retained": 178, "pass_rate": 0.356, "vote_histogram": {"1": 216, "4": 39, "3": 51, "2": 68, "7": 22, "6": 29, "5": 37, "8": 10, "0": 16, "10": 3, "9": 9}}
+{"stage": "solver_rollout_1", "seconds": 428.27, "prompts": 89, "completions": 890, "output_tokens": 794770, "truncated": 157}
+{"stage": "solver_train_1", "seconds": 401.468, "sequences": 890, "sequences_backpropagated": 860, "loss": 1.2724587069787296e-09, "grad_norm": 0.14345134794712067}
+{"stage": "save_solver_1", "seconds": 0.185}
+{"stage": "solver_rollout_2", "seconds": 429.703, "prompts": 89, "completions": 890, "output_tokens": 801423, "truncated": 153}
+{"stage": "solver_train_2", "seconds": 550.026, "sequences": 890, "sequences_backpropagated": 890, "loss": 5.873862538840146e-06, "grad_norm": 0.14537681639194489}
+{"stage": "save_solver_2", "seconds": 0.185}
+{"stage": "round_total", "seconds": 5794.12}

@@ -1,0 +1,24 @@
+[
+  {
+    "inquiries": [
+      "candidate-25"
+    ],
+    "method": "modular_powers",
+    "experience": "For powers modulo a divisor, reduce the bases first. Find a repeat cycle when needed, then combine the residues and reduce the final result.",
+    "usable": true,
+    "representative_question": "What is the remainder when \\( 3^{100} \\) is divided by 7?",
+    "id": "r5-c0",
+    "round": 5
+  },
+  {
+    "inquiries": [
+      "candidate-88"
+    ],
+    "method": "circle_complete_squares",
+    "experience": "For a circle described by a quadratic equation, complete the square in both coordinates to find the squared radius. Check that it is positive before computing the enclosed area.",
+    "usable": true,
+    "representative_question": "What is the area enclosed by the region defined by the equation $x^2+y^2+12x+16y=0$? Find the radius of the circle and use the formula $A = \\pi r^2",
+    "id": "r5-c1",
+    "round": 5
+  }
+]

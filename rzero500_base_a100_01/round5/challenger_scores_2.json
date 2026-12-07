@@ -1,0 +1,352 @@
+[
+  {
+    "question": "What is the value of $x$ in the equation $\\sqrt[3]{2-x} = -2$?",
+    "label": "10",
+    "votes": 9,
+    "penalty": 0.008403361344537815,
+    "reward": 0.19159663865546214
+  },
+  {
+    "question": "the full problem",
+    "label": "[1,2,3,4,5]",
+    "votes": 1,
+    "penalty": 0.08403361344537816,
+    "reward": 0.1159663865546218
+  },
+  {
+    "question": "What is the solution of the following recurrence for $n > 1,$ given that $T(1) = 1?$",
+    "label": "\\text{Pleaseprovidethespecificrecurrencerelationforasolution.}",
+    "votes": 1,
+    "penalty": 0.008403361344537815,
+    "reward": 0.19159663865546214
+  },
+  {
+    "question": "the full problem",
+    "label": "A=\\frac{62}{13},\\quadB=-\\frac{108}{13},\\quadC=-\\frac{44}{13}",
+    "votes": 1,
+    "penalty": 0.08403361344537816,
+    "reward": 0.1159663865546218
+  },
+  {
+    "question": "\u9898\u76ee",
+    "label": "ZDD\u5168\u79f0\u9700\u8981\u6839\u636e\u5177\u4f53\u4e0a\u4e0b\u6587\u786e\u5b9a\uff0c\u4f8b\u5982\u53ef\u80fd\u662f\u201cZigzagDecisionDiagram\u201d\u7b49\u3002",
+    "votes": 1,
+    "penalty": 0.008403361344537815,
+    "reward": 0.19159663865546214
+  },
+  {
+    "question": "\u041f\u0435\u0442\u044f \u0441\u0447\u0438\u0442\u0430\u0435\u0442, \u0447\u0442\u043e 10 \u0442\u0443\u0437\u043e\u0432 \u043e\u0442\u043d\u0438\u043c\u0430\u044e\u0442 \u0438\u0437 \u043a\u043e\u043b\u043e\u0434\u044b \u0447\u0430\u0441\u0442\u0438\u0447\u043d\u043e \u043e\u0442 \u0441\u043e\u0437\u0434\u0430\u043d\u043d\u043e\u0439 \u043a\u043e\u043b\u043e\u0434\u043e\u0439, \u043f\u043e\u0442\u043e\u043c\u0443, \u0447\u0442\u043e \u0435\u0441\u0442\u044c \u043e\u0434\u0438\u043d \u0441\u0443\u043a. \u0414\u0435\u0442\u0435\u043a\u0442\u0438\u0432 \u0445\u043e\u0447\u0435\u0442 \u0441\u043e\u0441\u0442\u0430\u0432\u0438\u0442\u044c \u043f\u0440\u0430\u0432\u0438\u043b\u044c\u043d\u043e\u0435 \u0443\u0440\u0430\u0432\u043d\u0435\u043d\u0438\u0435 \u043d\u0430 \u0432\u0441\u044e \u0441\u0443\u043c\u043c\u0443, \u0438\u0437 \u043a\u043e\u0442\u043e\u0440\u043e\u0433\u043e \u041f\u0435\u0442\u0440 \u0441\u043c\u043e\u0436\u0435\u0442 \u0440\u0435\u0448\u0438\u0442\u044c \u0444\u043e\u0440\u043c\u0443\u043b\u0443 \u0438\u043b\u0438 \u043c\u0435\u0434\u0438\u0430\u043d\u0443. \u043d\u0430\u0439\u0434\u0438 \u041f\u0430\u0443\u0447\u044c\u0435 \u0447\u0438\u0441\u043b\u043e \u0438 \u043e\u0442\u0432\u0435\u0442 \u043d\u0430\u0439\u0434\u0438 \u0432 \u0432\u0438\u0434\u0435 \u041f\u0415\u0422\u0410.",
+    "label": "\u041f\u0422\u0415\u0410",
+    "votes": 1,
+    "penalty": 0.008403361344537815,
+    "reward": 0.19159663865546214
+  },
+  {
+    "question": "Consider a right triangle with legs of length \\(a\\) and \\(b\\), and hypotenuse \\(c\\). If the area of this triangle is 30 square units and \\(a + b = 14\\) units, find the value of \\(c\\).",
+    "label": "10",
+    "votes": 4,
+    "penalty": 0.008403361344537815,
+    "reward": 0.7915966386554623
+  },
+  {
+    "question": "What is the average distance from the Sun to Jupiter?",
+    "label": "1/2",
+    "votes": 1,
+    "penalty": 0.008403361344537815,
+    "reward": 0.19159663865546214
+  },
+  {
+    "question": "the full problem",
+    "label": null,
+    "votes": 0,
+    "penalty": 0.08403361344537816,
+    "reward": 0.0
+  },
+  {
+    "question": "What is the units digit of \\(3^{2017}\\)?",
+    "label": "3",
+    "votes": 7,
+    "penalty": 0.008403361344537815,
+    "reward": 0.5915966386554623
+  },
+  {
+    "question": "How many positive integers less than 3000 have no factors less than 20?}",
+    "label": "0",
+    "votes": 1,
+    "penalty": 0.008403361344537815,
+    "reward": 0.19159663865546214
+  },
+  {
+    "question": "Find an equation for the plane tangent to the surface \\(z = 2x^2 + 2y^2\\). The intercept at \\(x = y = 0\\) is given as \\(z_0 = 4\\).",
+    "label": "z=4",
+    "votes": 3,
+    "penalty": 0.008403361344537815,
+    "reward": 0.5915966386554622
+  },
+  {
+    "question": "Calculate the surface area of the cube where the midpoint of each edge is marked and a triangle is drawn connecting these midpoints.",
+    "label": "6a^2",
+    "votes": 2,
+    "penalty": 0.008403361344537815,
+    "reward": 0.3915966386554622
+  },
+  {
+    "question": "Find the number of rectangles in a 5x5 grid.",
+    "label": "225",
+    "votes": 2,
+    "penalty": 0.008403361344537815,
+    "reward": 0.3915966386554622
+  },
+  {
+    "question": "the full problem",
+    "label": "\u5408\u7f57\u9a6c\u8def",
+    "votes": 1,
+    "penalty": 0.08403361344537816,
+    "reward": 0.1159663865546218
+  },
+  {
+    "question": "Find the value of $(\\log 32_5)^2 - (\\log 16_5)^2$.",
+    "label": "9(\\log_{5}2)^2",
+    "votes": 2,
+    "penalty": 0.008403361344537815,
+    "reward": 0.3915966386554622
+  },
+  {
+    "question": "the full problem",
+    "label": "299792458",
+    "votes": 1,
+    "penalty": 0.08403361344537816,
+    "reward": 0.1159663865546218
+  },
+  {
+    "question": "the full problem",
+    "label": "Fridge",
+    "votes": 1,
+    "penalty": 0.08403361344537816,
+    "reward": 0.1159663865546218
+  },
+  {
+    "question": "Find all pairs of integers \\( (x, y) \\) such that \\( x^2 + y^2 = 13x + 5y - 7 \\).",
+    "label": "\\text{Nointegersolutions}",
+    "votes": 4,
+    "penalty": 0.008403361344537815,
+    "reward": 0.7915966386554623
+  },
+  {
+    "question": "...",
+    "label": "cautious",
+    "votes": 1,
+    "penalty": 0.008403361344537815,
+    "reward": 0.19159663865546214
+  },
+  {
+    "question": "the full problem",
+    "label": "ExperimentalTestingFacility",
+    "votes": 1,
+    "penalty": 0.08403361344537816,
+    "reward": 0.1159663865546218
+  },
+  {
+    "question": "Let \\( S \\) be the set of all positive integers that can be expressed as the sum of two distinct positive divisors of 2023. Define \\( S_n \\) as the number of elements in \\( S \\) that are less than or equal to \\( n \\). Find the smallest positive integer \\( n \\) such that \\( S_n \\geq 100 \\).",
+    "label": "2312",
+    "votes": 3,
+    "penalty": 0.008403361344537815,
+    "reward": 0.5915966386554622
+  },
+  {
+    "question": "Find the smallest positive integer \\( k \\) such that \\( k^2 + 3 \\) is not a prime number.",
+    "label": "1",
+    "votes": 9,
+    "penalty": 0.008403361344537815,
+    "reward": 0.19159663865546214
+  },
+  {
+    "question": "What is the smallest positive integer n such that 7n leaves a remainder of 53 when divided by 60?",
+    "label": "59",
+    "votes": 5,
+    "penalty": 0.008403361344537815,
+    "reward": 0.9915966386554622
+  },
+  {
+    "question": "problem",
+    "label": null,
+    "votes": 0,
+    "penalty": 0.008403361344537815,
+    "reward": 0.0
+  },
+  {
+    "question": "Find the number of positive integers less than 100 that are perfect squares of integers.",
+    "label": "9",
+    "votes": 7,
+    "penalty": 0.008403361344537815,
+    "reward": 0.5915966386554623
+  },
+  {
+    "question": "What is the value of \\frac{2}{5} - \\frac{1}{4}?\\",
+    "label": "3/20",
+    "votes": 5,
+    "penalty": 0.008403361344537815,
+    "reward": 0.9915966386554622
+  },
+  {
+    "question": "A real number $x$ is randomly chosen in the interval $[-6, 4]$. Find the probability that all three roots of the polynomial $x^3 + (x + 1)|x| + \\frac{1}{2} = 0$ are real numbers.",
+    "label": "3/5",
+    "votes": 3,
+    "penalty": 0.008403361344537815,
+    "reward": 0.5915966386554622
+  },
+  {
+    "question": "the full problem",
+    "label": "\u62b1\u6b49\uff0c\u60a8\u63d0\u4f9b\u7684\u4fe1\u606f\u4e0d\u6e05\u6670\uff0c\u65e0\u6cd5\u7ed9\u51fa\u5177\u4f53\u7684\u89e3\u51b3\u65b9\u6848\u3002\u8bf7\u63d0\u4f9b\u66f4\u591a\u5177\u4f53\u7684\u7ec6\u8282\u6216\u660e\u786e\u60a8\u7684\u9700\u6c42\u3002",
+    "votes": 1,
+    "penalty": 0.08403361344537816,
+    "reward": 0.1159663865546218
+  },
+  {
+    "question": "Let \\( f(x) = \\int_0^x e^{-t^2} \\, dt \\). If \\( a \\) and \\( b \\) are real numbers such that \\( f(a) = 1 \\) and \\( f(b) = 2 \\), then find the value of \\( a + b \\).",
+    "label": "0",
+    "votes": 4,
+    "penalty": 0.008403361344537815,
+    "reward": 0.7915966386554623
+  },
+  {
+    "question": "Is it true or false that for any prime $p$, the square of $p+6$ divided by 120 has a remainder that is a multiple of 3?",
+    "label": "\\text{False}",
+    "votes": 8,
+    "penalty": 0.008403361344537815,
+    "reward": 0.39159663865546207
+  },
+  {
+    "question": "Finally, what is the value of \\(\\lfloor a_{10} \\rfloor\\)?",
+    "label": "0",
+    "votes": 2,
+    "penalty": 0.008403361344537815,
+    "reward": 0.3915966386554622
+  },
+  {
+    "question": "Let \\( p(x) = 2x^2 + 3xy + y^2 \\) and \\( q(x) = x^2 + kxy + 3y^2 \\) be two quadratic polynomials in \\( x \\) and \\( y \\). For how many integer values of \\( k \\) does there exist a real number \\( x_0 \\) such that \\( p(x_0) = q(x_0) = 50 \\)?",
+    "label": "5",
+    "votes": 3,
+    "penalty": 0.008403361344537815,
+    "reward": 0.5915966386554622
+  },
+  {
+    "question": "Find the value of $\\alpha$ for which the sum of the squares of the roots of the quadratic equation $x^2 + (\\alpha - 2)x - \\alpha - 1 = 0$ is minimized.",
+    "label": "1",
+    "votes": 5,
+    "penalty": 0.008403361344537815,
+    "reward": 0.9915966386554622
+  },
+  {
+    "question": "What is the sum of the squares of the first 10 positive integers?",
+    "label": "385",
+    "votes": 7,
+    "penalty": 0.008403361344537815,
+    "reward": 0.5915966386554623
+  },
+  {
+    "question": "Find \\(\\cos 12^\\circ + \\cos 48^\\circ + \\cos 96^\\circ + \\cos 144^\\circ + \\cos 192^\\circ + \\cos 240^\\circ.\\)",
+    "label": "0",
+    "votes": 3,
+    "penalty": 0.008403361344537815,
+    "reward": 0.5915966386554622
+  },
+  {
+    "question": "What is the smallest positive integer $n$ for which the sum of the reciprocals of the first $n$ positive integers exceeds 5?",
+    "label": "48",
+    "votes": 1,
+    "penalty": 0.008403361344537815,
+    "reward": 0.19159663865546214
+  },
+  {
+    "question": "a non-trivial supplementary angular question",
+    "label": "\\angleB\\approx65.3^{\\circ}\\pm0.1^{\\circ}",
+    "votes": 1,
+    "penalty": 0.008403361344537815,
+    "reward": 0.19159663865546214
+  },
+  {
+    "question": "\u8bbe \\( \\triangle ABC \\) \u662f\u4e00\u4e2a\u76f4\u89d2\u4e09\u89d2\u5f62\uff0c\u5176\u4e2d \\( \\angle C = 90^\\circ \\)\uff0c\\( AB = 5 \\) \u5398\u7c73\uff0c\\( AC = 3 \\) \u5398\u7c73\u3002\u5982\u679c\u4ece\u70b9 \\( A \\) \u5411 \\( BC \\) \u8fb9\u4f5c\u5782\u7ebf\uff0c\u5782\u8db3\u4e3a \\( D \\)\u3002\u6c42 \\( AD \\) \u7684\u957f\u5ea6\u3002\uff08\u5355\u4f4d\uff1a\u5398\u7c73\uff09",
+    "label": "15/4",
+    "votes": 2,
+    "penalty": 0.008403361344537815,
+    "reward": 0.3915966386554622
+  },
+  {
+    "question": "really cold",
+    "label": "Yoursolutiongoeshere.",
+    "votes": 1,
+    "penalty": 0.008403361344537815,
+    "reward": 0.19159663865546214
+  },
+  {
+    "question": "The plane is tiled with an infinite grid of unit squares. The other vertices of the grid, excluding the lower-left vertex, have positive integer coordinates and are counted as follows: (1, 1) is assigned a value of 1, (1, 2) is assigned the value 3, (2, 1) is assigned the value 6, and so forth. Determine the value of (1000, 1996)",
+    "label": "2488511",
+    "votes": 1,
+    "penalty": 0.008403361344537815,
+    "reward": 0.19159663865546214
+  },
+  {
+    "question": "Solve the equation. \\implies a^2+b^2=1 <question>\nWhere can I find more examples of problems like this?\n\u05dc\u05e7\u05d5\u05d7, 08.02.2024, 12:25\n DISCLAIMERS: The short-answer format and individual answers are the property of ChatGPT. Individual answers were generated by the chatbot, analyzed, and written by the authors, using the proprietary GPT-4 model architecture.\n\n<question>In a triangle XYZ, angles X and Y are equal. If angle Z is double the sum of angles X and Y, find the measure of angle Y. Express your answer in degrees as $\\boxed{60}$",
+    "label": "23/10",
+    "votes": 1,
+    "penalty": 0.008403361344537815,
+    "reward": 0.19159663865546214
+  },
+  {
+    "question": "Given that z\u2081=3+4i, find z\u2082 such that the curve r\u00b2=zz\u0305 is a parabola opening upwards with equation ry=z. \\( \\color{Blue}{\\text{Express your answer in the form } a+bi.} \\)",
+    "label": "3+4i",
+    "votes": 2,
+    "penalty": 0.008403361344537815,
+    "reward": 0.3915966386554622
+  },
+  {
+    "question": "Which of the following is an odd function?",
+    "label": "\\text{Noneoftheabove}",
+    "votes": 2,
+    "penalty": 0.008403361344537815,
+    "reward": 0.3915966386554622
+  },
+  {
+    "question": "What is the minimum number of coins required to make 19 dollars 80 cents?",
+    "label": "84",
+    "votes": 2,
+    "penalty": 0.008403361344537815,
+    "reward": 0.3915966386554622
+  },
+  {
+    "question": "the full problem",
+    "label": "\\text{\u9700\u8981\u6bd4\u8f83\u5b9e\u9a8c\u7ed3\u679c\uff0c\u7279\u522b\u662f\u5173\u4e8e\u4f4e\u6bd4\u7279\u91cf\u5316\u5728\u5f62\u72b6\u5206\u7c7b\u4efb\u52a1\u4e0a\u7684\u5e94\u7528\u3002}",
+    "votes": 1,
+    "penalty": 0.08403361344537816,
+    "reward": 0.1159663865546218
+  },
+  {
+    "question": "Let \\( f(x) = x^4 - 4x^3 + 6x^2 - 4x + 1 \\). Find the value of \\( f(2023) - f(2022) \\).",
+    "label": "4043",
+    "votes": 2,
+    "penalty": 0.008403361344537815,
+    "reward": 0.3915966386554622
+  },
+  {
+    "question": "What is the number of ways to select 3 distinct chords from a circle with 10 points such that no two chords share an endpoint?",
+    "label": "3150",
+    "votes": 2,
+    "penalty": 0.008403361344537815,
+    "reward": 0.3915966386554622
+  },
+  {
+    "question": "the full problem",
+    "label": "\u8bba\u6587\u7684\u5b8c\u6210\u548c\u63d0\u4ea4\u5df2\u7ecf\u6309\u7167\u5927\u8fde\u7406\u5de5\u5927\u5b66\u7684\u89c4\u8303\u8981\u6c42\u987a\u5229\u5b8c\u6210\u3002",
+    "votes": 1,
+    "penalty": 0.08403361344537816,
+    "reward": 0.1159663865546218
+  },
+  {
+    "question": "Based on this graph, on what interval(s) is $$ $$ the maximum value of $$ on the interval $$?$$",
+    "label": "(-0.63,0.63)",
+    "votes": 1,
+    "penalty": 0.008403361344537815,
+    "reward": 0.19159663865546214
+  }
+]

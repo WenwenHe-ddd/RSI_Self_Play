@@ -1,0 +1,35 @@
+[
+  {
+    "inquiries": [
+      "candidate-87"
+    ],
+    "method": "distinct_prime_divisors",
+    "experience": "To find distinct prime divisors, factor the integer and list each prime base once. Use the exponents only when the problem asks about multiplicities or all divisors.",
+    "usable": true,
+    "representative_question": "Find the smallest positive integer \\( n \\) such that the number of distinct prime factors of \\( n \\) is exactly 3, and \\( n \\) is the product of 3 different primes.",
+    "id": "r1-c0",
+    "round": 1
+  },
+  {
+    "inquiries": [
+      "candidate-300"
+    ],
+    "method": "floor_ceiling",
+    "experience": "For floor and ceiling, locate the input between consecutive integers. Floor takes the lower bound and ceiling the upper bound. At an integer both return that integer.",
+    "usable": true,
+    "representative_question": "Find the value of \\([x] + [x^2]\\) where \\(x = 0.75 + \\sqrt{2}\\). Here, \\([ \\cdot ]\\) denotes the greatest integer function (floor function).",
+    "id": "r1-c1",
+    "round": 1
+  },
+  {
+    "inquiries": [
+      "candidate-386"
+    ],
+    "method": "modular_powers",
+    "experience": "For powers modulo a divisor, reduce the bases first. Find a repeat cycle when needed, then combine the residues and reduce the final result.",
+    "usable": true,
+    "representative_question": "What is the remainder when the sum \\(1^3 + 2^3 + 3^3 + \\cdots + 100^3\\) is divided by 6?",
+    "id": "r1-c2",
+    "round": 1
+  }
+]

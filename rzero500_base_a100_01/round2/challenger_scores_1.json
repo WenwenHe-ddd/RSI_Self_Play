@@ -1,0 +1,352 @@
+[
+  {
+    "question": "A 7.5-pound bag of flour is divided equally between 5 people. What fraction of a pound does each person get?",
+    "label": "3/2",
+    "votes": 3,
+    "penalty": 0.007042253521126761,
+    "reward": 0.5929577464788732
+  },
+  {
+    "question": "What is the largest positive integer \\(n\\) less than 100 for which the remainder when \\(2^n\\) is divided by \\(n\\) is 3?",
+    "label": "35",
+    "votes": 1,
+    "penalty": 0.007042253521126761,
+    "reward": 0.1929577464788732
+  },
+  {
+    "question": "Let \\( n \\) be a positive integer between 1 and 9999999 inclusive, chosen at random. Remove its unit digit to get a new number. Then, select two numbers \\( a \\) and \\( b \\) between 1 and 99974 inclusive. Find the probability that the product of the kineheso number (the new number obtained by removing the unit digit from \\( n \\)) and the two numbers \\( a \\) and \\( b \\) is fully divisible by the original number \\( n \\). Provide your answer in terms of \\( n \\), \\( a \\), \\( b \\), and \\( k \\), where \\( k \\) represents the number of times the process is repeated.",
+    "label": "0",
+    "votes": 2,
+    "penalty": 0.007042253521126761,
+    "reward": 0.39295774647887327
+  },
+  {
+    "question": "Consider the nonlinear system of differential equations:\n\ndx/dt = y - x\u00b3 + 1\ndy/dt = -x - y\u00b3 + x\u00b2y\n\nFind all equilibrium points of this system and classify them as stable, unstable, or semi-stable.",
+    "label": "\u0e40\u0e08\u0e49\u0e32\u0e08\u0e32\u0e01\u0e02\u0e49\u0e2d\u0e2a\u0e2d\u0e1a\\\\\u0e1c\u0e39\u0e49\u0e17\u0e35\u0e48\u0e16\u0e39\u0e01\u0e2a\u0e2d\u0e07\u0e2a\u0e27\u0e31\u0e2a\u0e14\u0e34\u0e4c\u0e43\u0e04\u0e23\u0e2a\u0e21\u0e31\u0e22\u0e14\u0e35\u0e2a\u0e31\u0e21\u0e1e\u0e31\u0e19\u0e18\u0e4c\u0e2a\u0e33\u0e2b\u0e23\u0e31\u0e1a\u0e40\u0e2b\u0e25\u0e48\u0e32\u0e19\u0e48\u0e32\u0e08\u0e30\u0e17\u0e31\u0e49\u0e07\u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25\\\\5.4\\%\\\\3.8\\%\\\\\u0e40\u0e01\u0e35\u0e48\u0e22\u0e27\ub2e4\uace0\u0e2d\u0e35\u0e01\u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25",
+    "votes": 1,
+    "penalty": 0.007042253521126761,
+    "reward": 0.1929577464788732
+  },
+  {
+    "question": "Consider the polynomial \\( P(x) = x^3 + ax^2 + bx + c \\) with real coefficients. It is known that the polynomial has a double root at \\( x = 2 \\) and a single root at \\( x = -3 \\). Find the value of \\( a + b + c \\).",
+    "label": "3",
+    "votes": 8,
+    "penalty": 0.007042253521126761,
+    "reward": 0.39295774647887316
+  },
+  {
+    "question": "A spinner with four equally spaced regions is used in a game. If the spinner is spun twice, what is the probability that the sum of the numbers from the two spins is 5? Express your answer as a common fraction.",
+    "label": "1/4",
+    "votes": 6,
+    "penalty": 0.007042253521126761,
+    "reward": 0.7929577464788733
+  },
+  {
+    "question": "What is the cosine of an angle that is zero degrees?",
+    "label": "1",
+    "votes": 3,
+    "penalty": 0.007042253521126761,
+    "reward": 0.5929577464788732
+  },
+  {
+    "question": "Given a square $ABCD$ with side length 4 units, construct the point $P$ inside the square such that the areas of triangles $APB$, $BPC$, $CPD$, and $DPA$ are all equal. What is the greatest distance from $P$ to any side of the square?",
+    "label": "2",
+    "votes": 6,
+    "penalty": 0.007042253521126761,
+    "reward": 0.7929577464788733
+  },
+  {
+    "question": "Let $a$, $b$, and $c$ be positive integers satisfying $ab - c \\cdot 2^{a-1} = bc - a \\cdot 2^{b-1} = ca - b \\cdot 2^{c-1}$. Determine the smallest value of $abc$.",
+    "label": "1",
+    "votes": 2,
+    "penalty": 0.007042253521126761,
+    "reward": 0.39295774647887327
+  },
+  {
+    "question": "Find all positive integers  $n$  such that  $3^n + n^2$  is a perfect square. How many such  $n$  are there?",
+    "label": "2",
+    "votes": 4,
+    "penalty": 0.007042253521126761,
+    "reward": 0.7929577464788733
+  },
+  {
+    "question": "Full question",
+    "label": "Insecurityisastumblingblockinlife,butovercomingitcanleadtopersonalgrowthandempowerment.Focusonyourinnerqualitiesandbuildself-confidence!",
+    "votes": 1,
+    "penalty": 0.007042253521126761,
+    "reward": 0.1929577464788732
+  },
+  {
+    "question": "Imagine you have a pack of cards. You start with 1 card. In the first round, you double the number of cards. In the second round, you add 3 new cards. How many cards do you have in the third round if you triple the number of cards then?",
+    "label": "15",
+    "votes": 5,
+    "penalty": 0.007042253521126761,
+    "reward": 0.9929577464788732
+  },
+  {
+    "question": "the full problem",
+    "label": "\\text{Thesystemformsasolidphaseorseparatesintotwosolidphasesuponcooling.}",
+    "votes": 1,
+    "penalty": 0.02112676056338028,
+    "reward": 0.17887323943661967
+  },
+  {
+    "question": "Find all positive integers \\( n \\) such that \\( n^2 - n + 1 \\) is a prime number and \\( n^3 + n^2 + 1 \\) is a perfect cube.",
+    "label": "\\text{Nosuch}n",
+    "votes": 3,
+    "penalty": 0.007042253521126761,
+    "reward": 0.5929577464788732
+  },
+  {
+    "question": "Peter has a standard six-sided dice with faces numbered from 1 to 6. He rolls the dice once and gets number n. Next, Peter will continuously roll the dice until he has rolled a number less than n. What is the expected number of dice rolls including the initial roll where Peter gets n on the initial roll?",
+    "label": "19/12",
+    "votes": 1,
+    "penalty": 0.007042253521126761,
+    "reward": 0.1929577464788732
+  },
+  {
+    "question": "Two boys start together on a journey in the same direction by a common point with different velocities and $\\degfrac{b}{a}=\\frac{2}{3}$, with B travelling at the rate of $1\\frac{2}{3}\\frac{miles}{hour}$. D finds that A was at a distance of 90 meters from him while journeying for 60 minutes. Find the velocity of A in $\\frac{miles}{hour}$.[19-55]",
+    "label": "201.7792\\frac{miles}{hour}",
+    "votes": 1,
+    "penalty": 0.007042253521126761,
+    "reward": 0.1929577464788732
+  },
+  {
+    "question": "What is the sum of the coefficients of the polynomial $(x-1)^5$?",
+    "label": "0",
+    "votes": 6,
+    "penalty": 0.007042253521126761,
+    "reward": 0.7929577464788733
+  },
+  {
+    "question": "Calculate the probability that the sum of four randomly chosen positive integers less than 20 is even.",
+    "label": "652/1615",
+    "votes": 2,
+    "penalty": 0.007042253521126761,
+    "reward": 0.39295774647887327
+  },
+  {
+    "question": "Pan in front:",
+    "label": "Pleaseprovideaclearerquestionorinstructionforameaningfulresponse.",
+    "votes": 1,
+    "penalty": 0.007042253521126761,
+    "reward": 0.1929577464788732
+  },
+  {
+    "question": "\ub2f9\uc2e0\uc758 \uc774\ub984\uc744 \ub9d0\ud574\ubcf4\uc2dc\uc624?",
+    "label": null,
+    "votes": 0,
+    "penalty": 0.007042253521126761,
+    "reward": 0.0
+  },
+  {
+    "question": "A square has a side length of 4 units. If you inscribe a circle in this square, what is the total area of the square that is not covered by the circle? Express your answer as a fraction in simplest form.",
+    "label": "16-4\\pi",
+    "votes": 6,
+    "penalty": 0.007042253521126761,
+    "reward": 0.7929577464788733
+  },
+  {
+    "question": "What is the sum of all the positive integral solutions less than or equal to 20 of the equation \\((x-6)(x+8) = 0\\)?",
+    "label": "6",
+    "votes": 7,
+    "penalty": 0.007042253521126761,
+    "reward": 0.5929577464788733
+  },
+  {
+    "question": "A sequence is defined by the expression a_1 = 3 and a_n = 2a_{n-1} + 3 for all n greater than 1. If a_m = 3, what is the value of m?",
+    "label": "1",
+    "votes": 3,
+    "penalty": 0.007042253521126761,
+    "reward": 0.5929577464788732
+  },
+  {
+    "question": "Find the sum of the coordinates of the centroid of a triangle with vertices at (2, 3), (8, 7), and (4, 12).",
+    "label": "12",
+    "votes": 6,
+    "penalty": 0.007042253521126761,
+    "reward": 0.7929577464788733
+  },
+  {
+    "question": "Suppose [extract_itex]f(n) = \\left\\{\\matrix{0&\\matrix{{\\mathrm{if\\ }}n\\ \\mathrm{is\\ not\\ a\\ perfect\\ square,}\\cr \\frac2n\\!\\mathrm{\\quad if\\ }}n\\ \\mathrm{is\\ a\\ perfect\\ square,}}\\right.[/extract_itex] Find [extract_itex]f(f(f(f(10649^2))))![/extract_itex] (Assume the reciprocal of 0 is [extract_itex]\\infty.[/extract_itex])\\",
+    "label": "1",
+    "votes": 3,
+    "penalty": 0.007042253521126761,
+    "reward": 0.5929577464788732
+  },
+  {
+    "question": "Among the numbers from 0 to 9, find the number of ordered pairs (a, b) that satisfy the following conditions.(1)You randomly select one integer in [0, 9] to form a (positive) two-digit integer a.(2)You randomly select one integer in [0, 9] to form a (positive) two-digit integer b.(3)You randomly select one integer in [0, 9] to form a (positive) two-digit integer c.\nHow many divisions are there which satisfy the following conditions?(1)a is larger than b.(2)ab is greater than ca.(3)The last two digits of the number b\u00b7c are $5$. in [0, 9].",
+    "label": "2500",
+    "votes": 1,
+    "penalty": 0.007042253521126761,
+    "reward": 0.1929577464788732
+  },
+  {
+    "question": "the full problem",
+    "label": null,
+    "votes": 0,
+    "penalty": 0.02112676056338028,
+    "reward": 0.0
+  },
+  {
+    "question": "the full problem",
+    "label": "Theprobleminvolvesanalyzingorsolvingasystem-basedtask,whichrequiresidentifyingthecomponentsofthesystemandapplyingappropriatemathematicalorcomputationalmethodstofindthesolution.",
+    "votes": 1,
+    "penalty": 0.02112676056338028,
+    "reward": 0.17887323943661967
+  },
+  {
+    "question": "A parallelogram has a shorter side of 4 units and a longer side of 8 units. The height drawn to the longer side measures 5 units. Find the area of the parallelogram.",
+    "label": "40",
+    "votes": 6,
+    "penalty": 0.007042253521126761,
+    "reward": 0.7929577464788733
+  },
+  {
+    "question": "Find the sum of all positive integers \\( n \\) less than \\( 100 \\) such that \\( n \\) is one less than a multiple of 3 and two less than a multiple of 4.",
+    "label": "450",
+    "votes": 9,
+    "penalty": 0.007042253521126761,
+    "reward": 0.1929577464788732
+  },
+  {
+    "question": "Let $1,2,3,\\ldots,n$ be a sequence of numbers. Reorganize the sequence such that $(1-2)(2-3)(3-4)\\cdots(n-1)-n$ becomes the maximum possible number. For example, if $n=2$, then you would have $((1-2)(2-3)(3-4)\\cdots(n-1)-n)$. What is the maximum possible value?",
+    "label": "-1",
+    "votes": 3,
+    "penalty": 0.007042253521126761,
+    "reward": 0.5929577464788732
+  },
+  {
+    "question": "In a certain town, there are two types of coins: gold and silver. If you flip a coin, there is a 60% chance it is gold and a 40% chance it is silver. Gold coins weigh 10 grams and silver coins weigh 20 grams. Suppose you have a bag containing 100 coins. When you randomly draw coins one by one without replacement, what is the probability that the total weight of the first five coins you draw is exactly 80 grams?",
+    "label": "P(\\text{TotalWeight}=80\\text{grams})=\\sum_{\\text{validcombinations}}P(X=k,Y=s)",
+    "votes": 1,
+    "penalty": 0.007042253521126761,
+    "reward": 0.1929577464788732
+  },
+  {
+    "question": "The Great Prime GCD",
+    "label": null,
+    "votes": 0,
+    "penalty": 0.007042253521126761,
+    "reward": 0.0
+  },
+  {
+    "question": "In a magical forest, there is a mystical fountain that dispenses water in a very peculiar way: It fills a watermelon scale with the number of watermelons that match the square root of the number of watermelons currently on the scale, rounded down to the nearest whole number. If you start with 1 watermelon on the scale, and then, every night for 10 consecutive nights, the fountain adds the number of watermelons it dispenses the previous night, how many watermelons will be on the scale at the end of the 10th night?",
+    "label": "24",
+    "votes": 4,
+    "penalty": 0.007042253521126761,
+    "reward": 0.7929577464788733
+  },
+  {
+    "question": "8",
+    "label": "system",
+    "votes": 1,
+    "penalty": 0.007042253521126761,
+    "reward": 0.1929577464788732
+  },
+  {
+    "question": "Find the area of the region in the coordinate plane that is below the graph of y = x^3, above the x-axis, and between the lines x = \u22123 and x = 4.",
+    "label": "175/4",
+    "votes": 3,
+    "penalty": 0.007042253521126761,
+    "reward": 0.5929577464788732
+  },
+  {
+    "question": "Given three functions, \\(f(x) = x^2 + 2x + 1\\), \\(g(x) = 3x + 2\\), and \\(h(x) = f(g(x))\\), find the number of integer values of \\(x\\) for which \\(h(x)\\) is less than 2000.",
+    "label": "29",
+    "votes": 8,
+    "penalty": 0.007042253521126761,
+    "reward": 0.39295774647887316
+  },
+  {
+    "question": "You recently graduated from university after a long academic journey. Just as you\u2019re ready to leave school, you receive an invitation for a chance of life! Choose your answer based on how you would spend your day with one million dollars.\n\n- Eat at the buffet\n- Go fishing\n- Song to myth\n- Take a trip to",
+    "label": "\u4eba\u7c7b\u6301\u6709\u7684\u77f3\u6cb9\uff0c\u4f1a\u8ba1\u7684\u4e07\u5143\u5b58\u6b3e\u7a0e\u540e\u6536\u5165\uff0c",
+    "votes": 1,
+    "penalty": 0.007042253521126761,
+    "reward": 0.1929577464788732
+  },
+  {
+    "question": "If \\( f(x) = 3x^2 - 4x + 2 \\), find the value of \\( f(-1) + f(1) \\).",
+    "label": "10",
+    "votes": 7,
+    "penalty": 0.007042253521126761,
+    "reward": 0.5929577464788733
+  },
+  {
+    "question": "The prices of Volkswagen vehicles in a market are given as follows:\n- Passat: 35K\n- Jetta: 30K\n- Beetle: 50K\n\nIn an auction, there are 5 Passat, 10 Jetta, 2 Beetle; and a buyer buys 3 Passat, 5 Jetta, and 4 Beetle. What is the total price paid by the buyer?",
+    "label": "455K",
+    "votes": 2,
+    "penalty": 0.007042253521126761,
+    "reward": 0.39295774647887327
+  },
+  {
+    "question": "Let $a,$ $b,$ and $c$ be the roots of the equation $x^3 - px^2 + qx - r = 0.$  Find the monic cubic polynomial, in $x,$ whose roots are $a + 1,$ $b + 1,$ and $c + 1.$",
+    "label": "x^3+(p-3)x^2+(3-q)x+r",
+    "votes": 1,
+    "penalty": 0.007042253521126761,
+    "reward": 0.1929577464788732
+  },
+  {
+    "question": "\"\u3002\u52a1\nautomation:\u4f7f\u7528\u7b80\u5355\u7684\u6570\u5b66, \u4e0d\u8981\u6d89\u53ca\u5fae\u79ef\u5206\u6216\u7ebf\u6027\u4ee3\u6570\u3002\u52d9\nautomation:\u5728\u7b54\u6848\u524d\u9762\u52a0\"",
+    "label": null,
+    "votes": 0,
+    "penalty": 0.007042253521126761,
+    "reward": 0.0
+  },
+  {
+    "question": "Let $f(x)$ be a continuous and differentiable function on the interval $[0, 1]$ such that $f(0) = 0$ and $f(1) = 1$. Furthermore, suppose that $|f'(x)| < 1$ for all $x$ in the interval $(0, 1)$. Let $A$ be the area of the region enclosed by the curve $y = f(x)$, the $x$-axis, and the vertical lines $x = 0$ and $x = 1$. Find the maximum possible value of $A$.",
+    "label": "1/2",
+    "votes": 7,
+    "penalty": 0.007042253521126761,
+    "reward": 0.5929577464788733
+  },
+  {
+    "question": "What is the sum of all integers \\( x \\) satisfying \\( 0 < 60x^2 < 150x^4 \\)?",
+    "label": "0",
+    "votes": 8,
+    "penalty": 0.007042253521126761,
+    "reward": 0.39295774647887316
+  },
+  {
+    "question": "Find the number of integer solutions (x, y, z) of the equation x^2 + y^2 + z^2 + xy + yz + zx = 100.",
+    "label": "12",
+    "votes": 1,
+    "penalty": 0.007042253521126761,
+    "reward": 0.1929577464788732
+  },
+  {
+    "question": "Three distinct digits 1, 2, and 3 are used to form six-digit numbers. How many of these six-digit numbers are palindromes?",
+    "label": "6",
+    "votes": 4,
+    "penalty": 0.007042253521126761,
+    "reward": 0.7929577464788733
+  },
+  {
+    "question": "Determine the sum of the numerical values of the distinct letters in the sequence \"HARD ASS HARD.\"",
+    "label": "50",
+    "votes": 3,
+    "penalty": 0.007042253521126761,
+    "reward": 0.5929577464788732
+  },
+  {
+    "question": "Calculate the sum\n$$\n\\sum_{k=1}^{2022} \\sum_{i=1}^{k} \\sum_{j=1}^{i} j^3\n$$",
+    "label": "2022^5",
+    "votes": 1,
+    "penalty": 0.007042253521126761,
+    "reward": 0.1929577464788732
+  },
+  {
+    "question": "Find the value of \\(x\\) in the equation \\(2^{x} = 8^{x-2}\\).",
+    "label": "3",
+    "votes": 7,
+    "penalty": 0.007042253521126761,
+    "reward": 0.5929577464788733
+  },
+  {
+    "question": "Find the sum of all positive integers \\( n \\) for which the equation\n\\[\n\\left\\lfloor \\frac{n}{1} \\right\\rfloor + \\left\\lfloor \\frac{n}{2} \\right\\rfloor + \\left\\lfloor \\frac{n}{3} \\right\\rfloor + \\cdots + \\left\\lfloor \\frac{n}{n} \\right\\rfloor = 2023\n\\]\nholds true, where \\( \\left\\lfloor x \\right\\rfloor \\) denotes the greatest integer less than or equal to \\( x \\).",
+    "label": "323",
+    "votes": 1,
+    "penalty": 0.007042253521126761,
+    "reward": 0.1929577464788732
+  }
+]

@@ -1,0 +1,352 @@
+[
+  {
+    "question": "the full problem",
+    "label": "Theresponsedoesnotclearlyaddresstheinstructionandlackscoherencetodetermineifitviolatesthegiveninstructions.",
+    "votes": 1,
+    "penalty": 0.07627118644067797,
+    "reward": 0.12372881355932198
+  },
+  {
+    "question": "\u8bbe $f(n)$ \u4e3a\u51fd\u6570\uff0c\u5b9a\u4e49\u4e3a $f(n)=n^2+20n+12$, \u8bf7\u95ee $f(3)$ \u7684\u503c\u662f\u591a\u5c11\uff1f",
+    "label": "81",
+    "votes": 5,
+    "penalty": 0.00847457627118644,
+    "reward": 0.9915254237288136
+  },
+  {
+    "question": "What is the area, in square units, of a trapezoid bounded by the lines y = x, y = 10, y = 5, and the y-axis?",
+    "label": "75/2",
+    "votes": 4,
+    "penalty": 0.00847457627118644,
+    "reward": 0.7915254237288136
+  },
+  {
+    "question": "Let's consider three functions defined over the set of positive integers:",
+    "label": "y_0=d",
+    "votes": 1,
+    "penalty": 0.00847457627118644,
+    "reward": 0.1915254237288135
+  },
+  {
+    "question": "Find the sum of the reciprocals of all the divisors of 360. \\boxed{}",
+    "label": "13/4",
+    "votes": 2,
+    "penalty": 0.00847457627118644,
+    "reward": 0.3915254237288136
+  },
+  {
+    "question": "Two mathematicians may split a cake, each taking a piece in turn. Given a cake of  $n\\times1$  units in size, how many different values of  $m$ , the size of the largest piece in  $n\\times1$ , are possible for squares sized differently?",
+    "label": "n",
+    "votes": 3,
+    "penalty": 0.00847457627118644,
+    "reward": 0.5915254237288136
+  },
+  {
+    "question": "Consider a complete graph \\(K_n\\) with \\(n\\) vertices. A perfect matching is a set of edges that covers every vertex exactly once. Let \\(P(n)\\) denote the number of perfect matchings in \\(K_n\\). Find the value of \\(P(n)\\) for \\(n = 6\\).",
+    "label": "15",
+    "votes": 4,
+    "penalty": 0.00847457627118644,
+    "reward": 0.7915254237288136
+  },
+  {
+    "question": "the full problem",
+    "label": "\u4fee\u590d\u5b57\u6bb5\u8d4b\u503c\u3001\u6539\u8fdb\u9519\u8bef\u5904\u7406\u3001\u786e\u4fdd\u7f16\u7801\u6b63\u786e\u5e76\u91cd\u65b0\u7f16\u8bd1\u6d4b\u8bd5\u4ee3\u7801",
+    "votes": 1,
+    "penalty": 0.07627118644067797,
+    "reward": 0.12372881355932198
+  },
+  {
+    "question": "In a game of poker, there are 5 players seated around a table. Each player receives a hand of 5 cards from a standard 52-card deck. Two of the players, Alex and Bob, have been keeping track of the numbers of high card, one pair, two pairs, three of a kind, four of a kind, and straight hands they've seen in the game. After the final hand of the game, their records show that together they've seen 25 high card hands, 40 one pair hands, 36 two pairs hands, 15 three of a kind hands, 4 four of a kind hands, and 5 straight hands. If they saw a total of 13 straight flushes (including royal flushes) in the game, how many player hands were there in total?",
+    "label": "\\text{Cannotbedetermined}",
+    "votes": 1,
+    "penalty": 0.00847457627118644,
+    "reward": 0.1915254237288135
+  },
+  {
+    "question": "What is the hundreds digit of the integer \\[7^{2010}\\]?",
+    "label": "2",
+    "votes": 3,
+    "penalty": 0.00847457627118644,
+    "reward": 0.5915254237288136
+  },
+  {
+    "question": "\u82e5\u6709\u4e00\u7fa4\u4eba\u7ec4\u6210\u4e00\u4e2a\u8bba\u575b\uff0c\u4ed6\u4eec\u5728\u8bba\u575b\u4e0a\u5c55\u5f00\u5bf9\u67d0\u79cd\u7efc\u5408\u80fd\u529b\u7684\u8003\u8bd5\uff0c\u6700\u7ec8\u8003\u8bd5\u7ed3\u679c\u7684\u8ba1\u7b97\u65b9\u5f0f\u4e3a\u6240\u6709\u53c2\u52a0\u8003\u8bd5\u7684\u4eba\u7684\u5e73\u5747\u5206\u6570\u7684\u4e24\u500d\u51cf\u53bb\u4e3e\u529e\u8bba\u575b\u7684\u91d1\u989d\u6570\uff0c\u5df2\u77e5\u521d\u59cb\u8bba\u575b\u7684\u603b\u82b1\u8d39\u4e3a200\u4e07\u5143\uff0c\u90a3\u4e48\u5f53\u8bba\u575b\u7684\u53c2\u4e0e\u4eba\u6570\u6ee1\u8db3\u591a\u5c11\u65f6\uff0c\u6700\u7ec8\u8003\u8bd5\u7ed3\u679c\u4e3a1.77\u5206\uff08\u5c0f\u6570\u70b9\u540e\u4fdd\u75592\u4f4d\uff09\uff1f",
+    "label": "\u65e0\u6cd5\u786e\u5b9a\u53c2\u4e0e\u4eba\u6570",
+    "votes": 1,
+    "penalty": 0.00847457627118644,
+    "reward": 0.1915254237288135
+  },
+  {
+    "question": "Find the sum of the infinite series:",
+    "label": "2\\sqrt{3}+3",
+    "votes": 1,
+    "penalty": 0.00847457627118644,
+    "reward": 0.1915254237288135
+  },
+  {
+    "question": "Let \\( S \\) be the set of integers \\( n \\) from 1 to 100 for which the sum of the digits of \\( n \\) is greater than 50. How many elements of \\( S \\) are there?",
+    "label": "0",
+    "votes": 5,
+    "penalty": 0.00847457627118644,
+    "reward": 0.9915254237288136
+  },
+  {
+    "question": "An exponential sum equality: Prove that \\(\\sum_{k=1}^n \\binom{n}{k} (-1)^{k+1} \\log(k) = 0\\) for all \\(n \\geq 1\\).",
+    "label": "0",
+    "votes": 8,
+    "penalty": 0.00847457627118644,
+    "reward": 0.3915254237288135
+  },
+  {
+    "question": "What is the remainder when the sum of the first 100 positive integers is divided by 10?",
+    "label": "0",
+    "votes": 8,
+    "penalty": 0.00847457627118644,
+    "reward": 0.3915254237288135
+  },
+  {
+    "question": "Determine the sum of all integers \\( n \\) such that the equation \\( \\frac{1}{2}n + 3 = \\frac{1}{3}n + 5 \\) holds true. The solution will be a single integer.",
+    "label": "12",
+    "votes": 10,
+    "penalty": 0.00847457627118644,
+    "reward": 0.0
+  },
+  {
+    "question": "Let \\( f: \\mathbb{R} \\to \\mathbb{R} \\) be a function such that for all real numbers \\( x \\) and \\( y \\), the equation \\( f(x^2 + y^2) = f(x)^2 + f(y)^2 \\) holds. If \\( f(1) = 2 \\), find the value of \\( f(4) \\).",
+    "label": "257/4",
+    "votes": 2,
+    "penalty": 0.00847457627118644,
+    "reward": 0.3915254237288136
+  },
+  {
+    "question": "Find the smallest positive integer \\( n \\) such that \\( n \\) is divisible by 20, \\( n^2 \\) is a perfect square, and \\( n^3 \\) is a perfect cube.",
+    "label": "8000",
+    "votes": 4,
+    "penalty": 0.00847457627118644,
+    "reward": 0.7915254237288136
+  },
+  {
+    "question": "What is the number of real roots of the equation\n[x][\\sqrt{2x^2 - 1}]^2 + 1 = (x - 2) \\sqrt{2x^2 - 1}\n\u0438\u043c\u0435\u0440where [x] denotes the floor function of x\n\u0438\u043c\u0435\u0440",
+    "label": "0",
+    "votes": 4,
+    "penalty": 0.00847457627118644,
+    "reward": 0.7915254237288136
+  },
+  {
+    "question": "the full problem",
+    "label": "\\text{Thereexistsasubsetwhosesumisdivisiblebythenumberofelementsintheset.}",
+    "votes": 1,
+    "penalty": 0.07627118644067797,
+    "reward": 0.12372881355932198
+  },
+  {
+    "question": "the full problem",
+    "label": "\\text{\u62b1\u6b49\uff0c\u7531\u4e8e\u7f3a\u4e4f\u8db3\u591f\u7684\u4fe1\u606f\u6216\u80cc\u666f\u77e5\u8bc6\uff0c\u6211\u65e0\u6cd5\u63d0\u4f9b\u51c6\u786e\u7684\u7b54\u6848\u3002}",
+    "votes": 1,
+    "penalty": 0.07627118644067797,
+    "reward": 0.12372881355932198
+  },
+  {
+    "question": "Find the only real number that can be expressed in the form \\((a + bi)^3 - 107i\\), where \\(i^2 = -1\\), and \\(a\\) and \\(b\\) are positive integers.",
+    "label": "198",
+    "votes": 7,
+    "penalty": 0.00847457627118644,
+    "reward": 0.5915254237288137
+  },
+  {
+    "question": "Determine the positive integer \\( n \\) for which the sequence defined as \\( a_k = \\sigma(k^2) \\) (the sum of the divisors of \\( k^2 \\)) from \\( k = 1 \\) to \\( k = n \\) first equals 2024.",
+    "label": "15",
+    "votes": 3,
+    "penalty": 0.00847457627118644,
+    "reward": 0.5915254237288136
+  },
+  {
+    "question": "\u6c42\u6b63\u65b9\u4f53\u7684\u5bf9\u89d2\u7ebf\u957f\u3002",
+    "label": "a\\sqrt{3}",
+    "votes": 2,
+    "penalty": 0.00847457627118644,
+    "reward": 0.3915254237288136
+  },
+  {
+    "question": "Find the number of positive integers less than 1000 that are divisible by 3 and not divisible by 6.",
+    "label": "167",
+    "votes": 6,
+    "penalty": 0.00847457627118644,
+    "reward": 0.7915254237288136
+  },
+  {
+    "question": "Problem:",
+    "label": "No",
+    "votes": 1,
+    "penalty": 0.00847457627118644,
+    "reward": 0.1915254237288135
+  },
+  {
+    "question": "Find the smallest positive integer \\( n \\) such that \\( 17n \\equiv 1 \\pmod{21} \\).",
+    "label": "5",
+    "votes": 7,
+    "penalty": 0.00847457627118644,
+    "reward": 0.5915254237288137
+  },
+  {
+    "question": "Find the largest possible length of a cube for which the post office will accept it, given that the length $L$ inches and volume $V$ cubic inches must satisfy the condition that $2L + V$ is a perfect square.",
+    "label": "9",
+    "votes": 2,
+    "penalty": 0.00847457627118644,
+    "reward": 0.3915254237288136
+  },
+  {
+    "question": "There is a set of 2023 spheres, each with a diameter of 1 in the space \\(\\mathbb{R}^3\\). Each sphere intersects or touches two neighboring spheres. It is known that no plane can intersect all of them, and among any four spheres, there are always two that do not intersect. What is the maximum number of spheres that can be placed in a plane?",
+    "label": "6",
+    "votes": 3,
+    "penalty": 0.00847457627118644,
+    "reward": 0.5915254237288136
+  },
+  {
+    "question": "the full problem",
+    "label": "\\text{Copies}count\\text{elementsfrom}FLAGS\\text{startingatindex}mask\\text{to}copy\\text{startingatindex}pos.",
+    "votes": 1,
+    "penalty": 0.07627118644067797,
+    "reward": 0.12372881355932198
+  },
+  {
+    "question": "What is the sum of the digits of the integer 2018^10?",
+    "label": "7",
+    "votes": 2,
+    "penalty": 0.00847457627118644,
+    "reward": 0.3915254237288136
+  },
+  {
+    "question": "\u4e24\u6761\u76f4\u7ebf x + 2y - 1 = 0 \u548c 2x - y + 5 = 0 \u7684\u4ea4\u70b9\u843d\u5728\u591a\u957f\u65f6\u95f4\u7ebf\u6bb5\uff1aA.0\u2264x\u22643; 0\u2264y\u22643 B.0\u2264x\u22642, 0\u2264y\u22643 C.-2\u2264x\u22643,-2\u2264y\u22643 D.-2\u2264x\u22644,-2\u2264y\u22644 E.0\u2264x\u22643, -1\u2264y\u22643",
+    "label": "C",
+    "votes": 3,
+    "penalty": 0.00847457627118644,
+    "reward": 0.5915254237288136
+  },
+  {
+    "question": "How to count the number of elements in the orbit through $Z/4Z$ in the vector space $(Z/2Z)^6$?\n:(a) Discuss the structure of the orbit $Z/4Z \\cdot v$ for any vector $v \\in (Z/2Z)^6$.\n:(b) What is the total number of orbits under $Z/4Z$ for all $v$ in $(Z/2Z)^6$?",
+    "label": "16",
+    "votes": 3,
+    "penalty": 0.00847457627118644,
+    "reward": 0.5915254237288136
+  },
+  {
+    "question": "the full problem",
+    "label": "b_{for}",
+    "votes": 1,
+    "penalty": 0.07627118644067797,
+    "reward": 0.12372881355932198
+  },
+  {
+    "question": "the full problem",
+    "label": "\u041e\u0431\u0440\u0430\u0442\u0438\u0442\u0435\u0441\u044c\u0434\u043b\u044f\u0431\u043e\u043b\u0435\u0435\u043f\u043e\u0434\u0440\u043e\u0431\u043d\u043e\u0433\u043e\u043e\u0431\u044a\u044f\u0441\u043d\u0435\u043d\u0438\u044f",
+    "votes": 1,
+    "penalty": 0.07627118644067797,
+    "reward": 0.12372881355932198
+  },
+  {
+    "question": "In the sequence where a prime-indexed term is a prime itself, and a composite-indexed term is the factorial of its index, what is the 6th term in this sequence?",
+    "label": "720",
+    "votes": 3,
+    "penalty": 0.00847457627118644,
+    "reward": 0.5915254237288136
+  },
+  {
+    "question": "the full problem",
+    "label": "4",
+    "votes": 1,
+    "penalty": 0.07627118644067797,
+    "reward": 0.12372881355932198
+  },
+  {
+    "question": "Consider a sequence of positive integers where the first term is 2 and each subsequent term is the sum of the squares of its digits. For instance, the second term is 4 because $2^2 = 4$, and the third term is 16 because $4^2 = 16$. What is the smallest positive integer $k$ for which the $k$-th term of the sequence is equal to the term 145?",
+    "label": "7",
+    "votes": 7,
+    "penalty": 0.00847457627118644,
+    "reward": 0.5915254237288137
+  },
+  {
+    "question": "Determine the value of the positive integer \\( n \\) such that the series\n\\[ \\frac{1}{1 \\cdot 3} + \\frac{1}{3 \\cdot 5} + \\dots + \\frac{1}{(2n-1) \\cdot (2n+1)} \\]\nequals \\( \\frac{44}{99} \\).",
+    "label": "4",
+    "votes": 8,
+    "penalty": 0.00847457627118644,
+    "reward": 0.3915254237288135
+  },
+  {
+    "question": "Every 2-by-2 matrix is a direction vector \\( \\begin{bmatrix} \\sin \\alpha & \\cos \\alpha \\\\ \\cos \\beta & \\sin \\beta \\end{bmatrix} \\) where \\( \\alpha, \\beta \\) are acute angles (at most \\( 90^\\circ \\)). Let \\( S \\) be the set of the direction vectors of four matrices chosen uniformly at random. Using brute force, what is the probability that the angle between the projections of those four direction vectors and the horizontal direction remains constant as \\( \\alpha \\) and \\( \\beta \\) are varied? Express your answer as a common fraction.",
+    "label": "0",
+    "votes": 3,
+    "penalty": 0.00847457627118644,
+    "reward": 0.5915254237288136
+  },
+  {
+    "question": "Find the number of ways to choose 3 captains from a team of 10 people.",
+    "label": "120",
+    "votes": 4,
+    "penalty": 0.00847457627118644,
+    "reward": 0.7915254237288136
+  },
+  {
+    "question": "Show that there exists a function \\( f: \\mathbb{Z} \\to \\mathbb{Z} \\) such that \\( f(f(x) + y) = f(x) + f(y) \\) for all \\( x, y \\in \\mathbb{Z}. \\)",
+    "label": "\\text{D}",
+    "votes": 1,
+    "penalty": 0.00847457627118644,
+    "reward": 0.1915254237288135
+  },
+  {
+    "question": "Imagine a vertical tower with an irregular rectangular base measuring 40 meters in length and 20 meters in width. There are two points on the base, one at each corner along the rectangle's diagonal. You are tasked with placing a flag on the tower such that it's equidistant from both corner points. The task is to calculate the height of the tower that ensures this condition. The base of the tower is flat, 22 meters in length and has a height that increases proportionally as you move away from the east and west boundaries. East is 8 meters higher than west in a linear gradient. At what height should the flag be placed if it is horizontally 32 meters from the tower's equator?",
+    "label": "32/5",
+    "votes": 1,
+    "penalty": 0.00847457627118644,
+    "reward": 0.1915254237288135
+  },
+  {
+    "question": "A square with side length 6 units is divided into 6 smaller squares, each of which is filled by a unique digit from 1 to 6. No digit is repeated. The digits in each row and column must all be different. Diagonal sums must also be different from each other and the sums must all be different from each other as well. Also, the sums of the top left 2x2 square must equal the diagonal sums. Diagonal sums must be greater than the sum of the other squares. Let D represent the sum of the bottom right square. Find D.\\",
+    "label": "11",
+    "votes": 1,
+    "penalty": 0.00847457627118644,
+    "reward": 0.1915254237288135
+  },
+  {
+    "question": "... problem description...",
+    "label": "14",
+    "votes": 1,
+    "penalty": 0.00847457627118644,
+    "reward": 0.1915254237288135
+  },
+  {
+    "question": "the full problem",
+    "label": "Toaddressasound-relatedsystemissue,analyzethesystem,identifytheproblem,diagnosecauses,proposesolutions,andverifyimprovements.Forprecisesteps,providethesystemandproblemdetails.",
+    "votes": 1,
+    "penalty": 0.07627118644067797,
+    "reward": 0.12372881355932198
+  },
+  {
+    "question": "Area of a Trapezoid",
+    "label": "\\frac{1}{2}\\times(b_1+b_2)\\timesh",
+    "votes": 1,
+    "penalty": 0.00847457627118644,
+    "reward": 0.1915254237288135
+  },
+  {
+    "question": "the full question",
+    "label": "\\begin{itemize}\\itemSystemrestartcanresolveissueswithmonitordisplays.\\itemDaycarechangescanaffectfittingprocessesinmonitordisplays.\\itemControlmodesincludeeffectcreation,buttonpresses,overPaint,andothers.\\itemRetargetinginvolvesadjustingdaycarethroughongoingformatsandmanners.\\itemDoctrineprovidesoptionsforimprovementsthroughvariousdefinitions.\\end{itemize}",
+    "votes": 1,
+    "penalty": 0.00847457627118644,
+    "reward": 0.1915254237288135
+  },
+  {
+    "question": "How many numbers from $1$ to $100$ are divisible by exactly three of the numbers $2$, $3$, or $5$?",
+    "label": "3",
+    "votes": 3,
+    "penalty": 0.00847457627118644,
+    "reward": 0.5915254237288136
+  },
+  {
+    "question": "A circle with radius $r$ rolls without slipping along the x-axis, centered at $(0, 0)$ at time $t = 0$. The circle's center traces the path $y = r$. A point $P$ is located on the circumference of the circle at a distance $r/3$ from the point of contact with the x-axis. At time $t = 0$, $P$ is vertically aligned with the center of the circle. Find the maximum vertical distance between the point $P$ and the x-axis as the circle rolls along a straight line for one complete revolution.",
+    "label": "\\frac{4r}{3}",
+    "votes": 3,
+    "penalty": 0.00847457627118644,
+    "reward": 0.5915254237288136
+  }
+]

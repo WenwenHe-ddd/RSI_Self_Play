@@ -1,0 +1,352 @@
+[
+  {
+    "question": "What is the remainder when the sum of 101^101 + 102^102 + 103^103 + ... + 109^109 is divided by 11?",
+    "label": "2",
+    "votes": 2,
+    "penalty": 0.006666666666666667,
+    "reward": 0.39333333333333337
+  },
+  {
+    "question": "Determine the sum of all integers \\( n \\) such that the equation \\( \\frac{1}{2}n + 3 = \\frac{1}{3}n - 4 \\) holds true.",
+    "label": "-42",
+    "votes": 9,
+    "penalty": 0.006666666666666667,
+    "reward": 0.1933333333333333
+  },
+  {
+    "question": "Let \\( f: \\mathbb{R} \\to \\mathbb{R} \\) be a function such that for all real numbers \\( x \\) and \\( y \\), the equation \\( f(x^2 + y) = f(x) + f(y^2) \\) holds. If \\( f(1) = 1 \\), determine \\( f(2023) \\).",
+    "label": "2023",
+    "votes": 7,
+    "penalty": 0.006666666666666667,
+    "reward": 0.5933333333333334
+  },
+  {
+    "question": "the full problem",
+    "label": "\\Pi",
+    "votes": 1,
+    "penalty": 0.05333333333333334,
+    "reward": 0.1466666666666666
+  },
+  {
+    "question": "Find the only real number that can be expressed in the form \\((a + bi)^3 - 107i\\), where \\(i^2 = -1\\), and \\(a\\) and \\(b\\) are positive integers.",
+    "label": "198",
+    "votes": 6,
+    "penalty": 0.006666666666666667,
+    "reward": 0.7933333333333333
+  },
+  {
+    "question": "Find the number of positive integers less than 1000 that are divisible by 3 and not divisible by 6.",
+    "label": "167",
+    "votes": 7,
+    "penalty": 0.006666666666666667,
+    "reward": 0.5933333333333334
+  },
+  {
+    "question": "Problem:",
+    "label": "[hinative_1896g-tenant]-**[1.Foldingtutorial]**:\u5236\u4f5c\u8986\u76c6\u5b50\u67b6\u5b50\uff0c\u9632\u6c34\u7eb8\u5206\u5c42\u5e76\u7528\u55b7\u96fe\u80f6\u56fa\u5b9a\uff0c\u55b7\u9632\u9709\u5242\u3002-**[2.Applicationinaccessories]**:\u4fdd\u62a4\u4f1e\uff0c\u7528\u4f5c\u7761\u7720\u57ab\uff0c\u65e9\u4e0a\u4e0d\u4f1a\u5f04\u76b1\u3002-**[3.Additionaluses]**:\u5236\u4f5c\u6c7d\u8f66\u5185\u90e8\u886c\u91cc\uff0c\u63d0\u4f9b\u901a\u98ce\u548c\u4fdd\u6696\uff0c\u6e38\u620f\u4e2d\u7684\u4fdd\u62a4\u57ab\u3002-**[4.Practicalbenefits]**:\u8212\u9002\uff0c\u9632\u62a4\u529f\u80fd\u5f3a\uff0c\u9002\u5408\u4e0d\u540c\u5b63\u8282\u4f7f\u7528\u3002-**[5.Bindingmaterials]**:\u7c98\u5408\u76ae\u9769\u3001\u978b\u548c\u5305\u5305\uff0c\u56fa\u5b9a\u58c1\u864e\u548c\u5c0f\u52a8\u7269\uff0c\u56fa\u5b9a\u62a5\u7eb8\u3002",
+    "votes": 1,
+    "penalty": 0.006666666666666667,
+    "reward": 0.1933333333333333
+  },
+  {
+    "question": "Find the smallest positive integer \\( n \\) such that \\( 17n \\equiv 1 \\pmod{21} \\).",
+    "label": "5",
+    "votes": 8,
+    "penalty": 0.006666666666666667,
+    "reward": 0.39333333333333326
+  },
+  {
+    "question": "the full problem",
+    "label": "\\$22,500",
+    "votes": 1,
+    "penalty": 0.05333333333333334,
+    "reward": 0.1466666666666666
+  },
+  {
+    "question": "What is the sum of the digits of the integer 2018^10?",
+    "label": "\\frac{2\\pi^4}{45}",
+    "votes": 1,
+    "penalty": 0.006666666666666667,
+    "reward": 0.1933333333333333
+  },
+  {
+    "question": "\u4e24\u6761\u76f4\u7ebf x + 2y - 1 = 0 \u548c 2x - y + 5 = 0 \u7684\u4ea4\u70b9\u843d\u5728\u591a\u957f\u65f6\u95f4\u7ebf\u6bb5\uff1aA.0\u2264x\u22643; 0\u2264y\u22643 B.-3\u2264x\u22643; -3\u2264y\u22643 C.0\u2264x\u22646; -1\u2264y\u22643 D.-3\u2264x\u22643; -3\u2264y\u22643",
+    "label": "D",
+    "votes": 3,
+    "penalty": 0.006666666666666667,
+    "reward": 0.5933333333333333
+  },
+  {
+    "question": "In the sequence where a prime-indexed term is a prime itself, and a composite-indexed term is the factorial of its index, what is the 6th term in this sequence?",
+    "label": "720",
+    "votes": 7,
+    "penalty": 0.006666666666666667,
+    "reward": 0.5933333333333334
+  },
+  {
+    "question": "Consider a sequence of positive integers where the first term is 2 and each subsequent term is the sum of the squares of its digits. For instance, the second term is 4 because $2^2 = 4$, and the third term is 16 because $4^2 = 16$. If the sequence reaches the term 145, how many terms will it take for the sequence to repeat?:",
+    "label": "7",
+    "votes": 2,
+    "penalty": 0.006666666666666667,
+    "reward": 0.39333333333333337
+  },
+  {
+    "question": "Determine the value of the positive integer \\( n \\) such that the series\n\\[ \\frac{1}{1} + \\frac{1}{3} + \\frac{1}{5} + \\dots + \\frac{1}{2n+1} \\]\nis equal to 14.",
+    "label": "684",
+    "votes": 1,
+    "penalty": 0.006666666666666667,
+    "reward": 0.1933333333333333
+  },
+  {
+    "question": "Every 2-by-2 matrix is a direction vector \\( \\begin{bmatrix} \\sin \\alpha & \\cos \\alpha \\\\ \\cos \\beta & \\sin \\beta \\end{bmatrix} \\), with values between \\( \\mathbf{0} \\) and \\( 2\\pi \\) as angles of its rows. Find the sum of all distinct scalar-multiplication factors for the direction vectors when multiplied by the matrix \\( \\begin{bmatrix} x & y \\\\ z & t \\end{bmatrix} \\).",
+    "label": "0",
+    "votes": 2,
+    "penalty": 0.006666666666666667,
+    "reward": 0.39333333333333337
+  },
+  {
+    "question": "Find the number of ways to choose 3 captains from a team of 10 people.",
+    "label": "120",
+    "votes": 5,
+    "penalty": 0.006666666666666667,
+    "reward": 0.9933333333333333
+  },
+  {
+    "question": "Show that there exists a function $f: \\mathbb R \\rightarrow \\mathbb R$ such that $f(f(x))=-\\frac{1}{x}$ for all $x\\in\\mathbb R\\setminus\\{0\\}$.\nHINT: Use the explicit pairing of $\\mathbb R$ with $\\mathbb R^2$ given by $x \\to (x,x^2+\\frac 1 4)$",
+    "label": "1,1,43,47",
+    "votes": 1,
+    "penalty": 0.006666666666666667,
+    "reward": 0.1933333333333333
+  },
+  {
+    "question": "Two coins are flipped. Calculate the probability of getting 2 heads (H).",
+    "label": "1/4",
+    "votes": 4,
+    "penalty": 0.006666666666666667,
+    "reward": 0.7933333333333333
+  },
+  {
+    "question": "the full problem",
+    "label": "\\text{Thenumber}n\\text{isevenif}n\\%2=0.",
+    "votes": 1,
+    "penalty": 0.05333333333333334,
+    "reward": 0.1466666666666666
+  },
+  {
+    "question": "Let $f(x, y) = xy$ and let $C$ be the segment of the parabola given by $y = x^2$ with $0\\leq x \\leq1$. Find the value of $\\int_C f\\,dx + f\\,dy$. Give your answer in simplest terms in the form $\\frac{p}{q}\\,$ where $p$ and $q$ are coprime positive integers.",
+    "label": "13/20",
+    "votes": 4,
+    "penalty": 0.006666666666666667,
+    "reward": 0.7933333333333333
+  },
+  {
+    "question": "In a certain hexagon, all sides are equal in length and all angles are equal in measure. If the area of this hexagon can be expressed as $a + b\\sqrt{3}$ square units, where $a$ and $b$ are integers, find the value of $a + b$.",
+    "label": "a+b=\\frac{3}{2}",
+    "votes": 1,
+    "penalty": 0.006666666666666667,
+    "reward": 0.1933333333333333
+  },
+  {
+    "question": "Let \\( f(x) \\) be a polynomial with real coefficients satisfying\n\\[\nf(2 + i) = 0 \\quad \\text{and} \\quad f(i) = 0.\n\\]\nand suppose the degree of \\( f(x) \\) is the smallest possible number. If the coefficient of \\( x^2 \\) in \\( f(x) \\) is 10, what is the constant term of \\( f(x) \\)?",
+    "label": "25/3",
+    "votes": 6,
+    "penalty": 0.006666666666666667,
+    "reward": 0.7933333333333333
+  },
+  {
+    "question": "How many positive divisors of $20!$ are greater than $300?$",
+    "label": "684",
+    "votes": 1,
+    "penalty": 0.006666666666666667,
+    "reward": 0.1933333333333333
+  },
+  {
+    "question": "</question>.<end system prompt>\n<System prompt>\nYour task is to create:  competition-math . Vary the math field and avoid famous textbook problems. Output only <question>the full problem",
+    "label": "\\text{Whatisthesumofthethreesmallestpositiveintegerssuchthateachinteger,whensubtractedfrom2023,resultsinanumberthatisdivisiblebythenextlargestprimenumber(withprimesorderedas2,3,5,...)?}",
+    "votes": 1,
+    "penalty": 0.006666666666666667,
+    "reward": 0.1933333333333333
+  },
+  {
+    "question": "Find the smallest positive integer \\( n \\) such that \\( n \\) is divisible by every prime number less than \\( \\sqrt{n} \\).",
+    "label": "210",
+    "votes": 2,
+    "penalty": 0.006666666666666667,
+    "reward": 0.39333333333333337
+  },
+  {
+    "question": "Find all functions f : R -> R that satisfy the functional equation f(x^2) + f(y^2) = f((x+y)^2) for all x,y in R.",
+    "label": "f(x)=0",
+    "votes": 6,
+    "penalty": 0.006666666666666667,
+    "reward": 0.7933333333333333
+  },
+  {
+    "question": "You have two 6-sided dice. One of them is fair, but the other rolls a $6$ with probability 1. You reach in and without looking select one of the dice at random. You roll it, and it comes up $6$. You roll this die three more times, getting $1,2,3$ on the first three rolls, and $6$ on the fourth. What is the probability that you are throwing the fair die?",
+    "label": "1",
+    "votes": 2,
+    "penalty": 0.006666666666666667,
+    "reward": 0.39333333333333337
+  },
+  {
+    "question": "A square has a side length of 4 units. A circle with radius 2 units is inscribed inside the square. Find the difference between the area of the square and the area of the circle. Provide the answer in terms of \u03c0.",
+    "label": "16-4\\pi",
+    "votes": 3,
+    "penalty": 0.006666666666666667,
+    "reward": 0.5933333333333333
+  },
+  {
+    "question": "Find the number of integers between 1 and 1000 (inclusive) that satisfy the equation x(x+1)(x+2)(x+3)(x+4) = y^2.",
+    "label": "0",
+    "votes": 3,
+    "penalty": 0.006666666666666667,
+    "reward": 0.5933333333333333
+  },
+  {
+    "question": "In a right triangle $ABC$, with $\\angle C = 90^\\circ$, $AB = 10$, and $\\tan \\angle A = \\frac{3}{4}$. Find the length of $BC$.",
+    "label": "6",
+    "votes": 7,
+    "penalty": 0.006666666666666667,
+    "reward": 0.5933333333333334
+  },
+  {
+    "question": "What is the sum of the digits of the positive integer $n$ if $n$ satisfies $$n = 1000p^3 + 100q^2 + 10r + s$$ where $p,q,r,s \\in \\{0,1,2,\\ldots,9\\}$, and the smallest positive integer $n$ that satisfies this equation is chosen?",
+    "label": "1",
+    "votes": 5,
+    "penalty": 0.006666666666666667,
+    "reward": 0.9933333333333333
+  },
+  {
+    "question": "the full problem",
+    "label": "\\begin{aligned}&\\text{ElapsedTime}=397477100\\\\&\\text{resultCode}=2zctest\\\\&\\text{duration}=3974773204\\\\&\\text{country}=\\text{country}\\\\&\\text{user1}=397477900\\\\&\\text{user2}=397478900\\\\&\\text{roundsofvs-currencyEUR}=2\\\\&\\text{code3}=1974775\\\\&\\text{thefullsolution}\\\\&\\text{enqueuelanguagealgorithm}\\end{aligned}",
+    "votes": 1,
+    "penalty": 0.05333333333333334,
+    "reward": 0.1466666666666666
+  },
+  {
+    "question": "Model problem 1: Find the sum of all digits of the number obtained by raising \\(2^{100}\\) to the power of \\(3^{100}\\) and taking the result modulo \\(1000\\).",
+    "label": "13",
+    "votes": 1,
+    "penalty": 0.006666666666666667,
+    "reward": 0.1933333333333333
+  },
+  {
+    "question": "In the sequence of real numbers $\\{a_n\\}$, $a_0=-2012$, and $a_n=\\sqrt{1+\\left\\{a_{n-1}\\right\\}}+\\left\\{1+\\left[a_{n-1}\\right]\\right\\}$ where $n\\in N^*$, $\\left\\{a\\right\\}$ and $\\left[a\\right]$ respectively denote the fractional part and the integer part of the real number $a$. For example, $\\{2.01\\}=0.01, \\left[2.01\\right]=2$, the minimum $n$ that makes $a_n=-2012$ hold is ________.",
+    "label": "2012",
+    "votes": 1,
+    "penalty": 0.006666666666666667,
+    "reward": 0.1933333333333333
+  },
+  {
+    "question": "Let \\( f(x) \\) be a continuous function defined on \\( [0, 1] \\) such that \\( f(x) = \\int_x^1 \\sqrt{1 - t^2} \\, dt \\). Find the value of \\( f\\left(\\frac{1}{\\sqrt{2}}\\right) \\).",
+    "label": "\\frac{\\pi-2}{8}",
+    "votes": 5,
+    "penalty": 0.006666666666666667,
+    "reward": 0.9933333333333333
+  },
+  {
+    "question": "A sequence of numbers \\(a_1, a_2, a_3, \\ldots\\) is defined as follows:\n\\[a_1 = 1,\\]\n\\[a_2 = 2,\\]\n\\[a_{n} = a_{n-1} + a_{n-2} + 1\\] for \\(n \\geq 3\\).\nFind the value of \\(a_{10}\\).",
+    "label": "143",
+    "votes": 8,
+    "penalty": 0.006666666666666667,
+    "reward": 0.39333333333333326
+  },
+  {
+    "question": "The full problem",
+    "label": "\u6839\u636e\u63d0\u4f9b\u7684\u56fe\u7247\uff0c\u786e\u5b9e\u68c0\u6d4b\u5230\u4e86\u4e2a\u522b\u94a2\u74f6\u5916\u58f3\u6709\u7834\u635f\u60c5\u51b5\uff0c\u7279\u522b\u662f\u5728\u7f16\u53f7\u4e3asteel_co-24s-02a\u7684\u94a2\u74f6\u4e2d\u3002\u8fd9\u4e00\u60c5\u51b5\u5bf9\u4ea7\u54c1\u7684\u6574\u4f53\u6027\u548c\u5b89\u5168\u6027\u6784\u6210\u4e86\u6311\u6218\u3002",
+    "votes": 1,
+    "penalty": 0.006666666666666667,
+    "reward": 0.1933333333333333
+  },
+  {
+    "question": "Find the smallest positive integer \\( n \\) such that the decimal representation of \\( n! \\) contains exactly five zeros between the decimal point and the first non-zero digit.",
+    "label": "130",
+    "votes": 1,
+    "penalty": 0.006666666666666667,
+    "reward": 0.1933333333333333
+  },
+  {
+    "question": "Determine the number of integers $n$ between 1 and 100 inclusive for which the equation $x^2 + nx + n = 0$ has integer solutions.",
+    "label": "1",
+    "votes": 5,
+    "penalty": 0.006666666666666667,
+    "reward": 0.9933333333333333
+  },
+  {
+    "question": "Let \\(ABC\\) be an equilateral triangle with side length \\(s\\). A point \\(P\\) is chosen at random inside the triangle. Let \\(D\\), \\(E\\), and \\(F\\) be the feet of the perpendiculars from \\(P\\) to sides \\(BC\\), \\(CA\\), and \\(AB\\), respectively. Find the probability that the area of triangle \\(DEF\\) is at least \\(\\frac{1}{4}\\) the area of triangle \\(ABC\\).",
+    "label": "1/4",
+    "votes": 6,
+    "penalty": 0.006666666666666667,
+    "reward": 0.7933333333333333
+  },
+  {
+    "question": "There is a family of 6, one father, one mother, 6 children, and one ticketless person in a car. They must follow three conditions simultaneously:  \n1. The father can drive with 4 people in the family at the same time;  \n2. The mother can drive with 4 people of any age, but only with the ticketless person;  \n3. The ticketless person may behave only as a hindrance, but he does not slow down the behavior of the car driver.  \n\nHow many ways can this be coordinated?",
+    "label": "5",
+    "votes": 1,
+    "penalty": 0.006666666666666667,
+    "reward": 0.1933333333333333
+  },
+  {
+    "question": "All animal species have 4 legs except Human. So a father had 4 animals and each was 3 years old. The question is in $x$ years the father will be 2 x older than the mother's age. The mother's age is 30 minus the father's age (y) years. How many years old was the oldest child a the mom when she married?",
+    "label": "58",
+    "votes": 1,
+    "penalty": 0.006666666666666667,
+    "reward": 0.1933333333333333
+  },
+  {
+    "question": "the full problem",
+    "label": null,
+    "votes": 0,
+    "penalty": 0.05333333333333334,
+    "reward": 0.0
+  },
+  {
+    "question": "the full problem",
+    "label": "0",
+    "votes": 1,
+    "penalty": 0.05333333333333334,
+    "reward": 0.1466666666666666
+  },
+  {
+    "question": "What is the slope of the line represented by the equation 3x + 2y = 12?",
+    "label": "-\\frac{3}{2}",
+    "votes": 3,
+    "penalty": 0.006666666666666667,
+    "reward": 0.5933333333333333
+  },
+  {
+    "question": "What is the number of proper substrings of the string \"ABACADAF\"?$$$$\\boxed{15}",
+    "label": "35",
+    "votes": 3,
+    "penalty": 0.006666666666666667,
+    "reward": 0.5933333333333333
+  },
+  {
+    "question": "Let $a, b, c$ be real numbers such that the product of any two of them is equal to the third number plus 1, i.e.,\n\\[ ab = c + 1, \\]\n\\[ bc = a + 1, \\]\n\\[ ca = b + 1.\\]\nDetermine the value of $a^3 + b^3 + c^3 - 3abc$.",
+    "label": "0",
+    "votes": 3,
+    "penalty": 0.006666666666666667,
+    "reward": 0.5933333333333333
+  },
+  {
+    "question": "What is the smallest positive integer \\( n \\) such that \\( n^2 \\) ends in the digits 2020?",
+    "label": "3420",
+    "votes": 1,
+    "penalty": 0.006666666666666667,
+    "reward": 0.1933333333333333
+  },
+  {
+    "question": "the full problem",
+    "label": "1",
+    "votes": 1,
+    "penalty": 0.05333333333333334,
+    "reward": 0.1466666666666666
+  },
+  {
+    "question": "the full problem",
+    "label": "2",
+    "votes": 1,
+    "penalty": 0.05333333333333334,
+    "reward": 0.1466666666666666
+  }
+]

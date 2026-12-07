@@ -1,0 +1,352 @@
+[
+  {
+    "question": "Problem:\n\nThere are 10 different colored cubes, each labeled with a positive integer. We know that if a cube is labeled with the number \\(a\\), then another cube labeled with the number \\(b\\) is considered \"greater\" if \\(a < b\\). \n\nWe want to create a set of 5 cubes such that no cube is \"greater\" than any other cube in the set. In how many different ways can we choose such a set of 5 cubes?",
+    "label": "252",
+    "votes": 5,
+    "penalty": 0.006578947368421052,
+    "reward": 0.993421052631579
+  },
+  {
+    "question": "the full problem",
+    "label": "p\\nmido(h)",
+    "votes": 1,
+    "penalty": 0.05263157894736842,
+    "reward": 0.14736842105263154
+  },
+  {
+    "question": "What is the area, in square units, of a trapezoid bounded by the lines y = x, y = 10, y = 5, and the y-axis?",
+    "label": "75/2",
+    "votes": 3,
+    "penalty": 0.006578947368421052,
+    "reward": 0.593421052631579
+  },
+  {
+    "question": "Let's play a game. There is a road stretched left-right on a plane with two flag poles at positions $F_1$ and $F_2$ located in the middle of each square mile (in miles), with $F_1$ right of $F_2$. A thirsty animal will first look at the pole at $F_1$ and walk to any point on the circle $C_1$ within one mile distance from $F_1$. After rest, the animal will consult with the flag at $F_2$ and walk to a point on circle $C_2$ within one mile distance from $F_2$. Given that there is river whose plane is described by the line $y=\\frac{1}{x}$, the animal will stay at a point $P$ (on $C_1$ or $C_2$) such that it will minimize the total traveling distance to the river. What is the area of the region on the plane the animal can stay at points like $P$?",
+    "label": "2\\pi",
+    "votes": 2,
+    "penalty": 0.006578947368421052,
+    "reward": 0.39342105263157895
+  },
+  {
+    "question": ".<other hint>\u200b",
+    "label": "900",
+    "votes": 1,
+    "penalty": 0.006578947368421052,
+    "reward": 0.1934210526315789
+  },
+  {
+    "question": "Compute the value \\( k \\) such that \\( 2^{11} + k \\) is the sum of all entries within the parallelogram formed by the fifth and sixth rows of Pascal's Triangle.",
+    "label": "6",
+    "votes": 2,
+    "penalty": 0.006578947368421052,
+    "reward": 0.39342105263157895
+  },
+  {
+    "question": "Find the sum of the reciprocals of all the divisors of 360. \\boxed{}",
+    "label": "13/4",
+    "votes": 5,
+    "penalty": 0.006578947368421052,
+    "reward": 0.993421052631579
+  },
+  {
+    "question": "Two mathematicians may split a cake, each taking a piece in turn. Given a cake of  $n\\times1$  units in size, how many different values of  $m$ , the size of the piece taken by the other, are possible if the first person splits it a total of  $n$  times?",
+    "label": "n",
+    "votes": 4,
+    "penalty": 0.006578947368421052,
+    "reward": 0.793421052631579
+  },
+  {
+    "question": "Let f(x) be a monic quadratic polynomial with real coefficients and integer roots. It is known that f(1) = 2019, and that the quadratic discriminant of f(x) is a positive perfect square. Determine the smallest possible value of the product of the roots of f(x).",
+    "label": "-325",
+    "votes": 1,
+    "penalty": 0.006578947368421052,
+    "reward": 0.1934210526315789
+  },
+  {
+    "question": "the full problem",
+    "label": "removeglyphssmoothly",
+    "votes": 1,
+    "penalty": 0.05263157894736842,
+    "reward": 0.14736842105263154
+  },
+  {
+    "question": "In a game of poker, there are 5 players seated around a table. Each player is dealt 2 cards face down. What is the probability that at least one player will have a pair of Kings?",
+    "label": "2",
+    "votes": 1,
+    "penalty": 0.006578947368421052,
+    "reward": 0.1934210526315789
+  },
+  {
+    "question": "What is the hundreds digit of the integer \\[7^{2010}\\]?",
+    "label": "2",
+    "votes": 6,
+    "penalty": 0.006578947368421052,
+    "reward": 0.793421052631579
+  },
+  {
+    "question": "The full question in a single line. Use markdown format, which can be used in solutions filed, for all symbols and function that might not be show in txt format, e.g. $\\int _a ^b $, $m\\rightarrow \\infty$, $\\sum_{i=1}^{\\infty} a_i, \\dotsc$.",
+    "label": "y>\\frac{3x-8}{4}\\text{(negativeregion)}",
+    "votes": 1,
+    "penalty": 0.006578947368421052,
+    "reward": 0.1934210526315789
+  },
+  {
+    "question": "Find the sum of the infinite series:",
+    "label": "105/2",
+    "votes": 1,
+    "penalty": 0.006578947368421052,
+    "reward": 0.1934210526315789
+  },
+  {
+    "question": "the full problem",
+    "label": "365",
+    "votes": 1,
+    "penalty": 0.05263157894736842,
+    "reward": 0.14736842105263154
+  },
+  {
+    "question": "An exponential sum identity: Let \\( S \\) be the sum of the series \\( S = \\sum_{n=0}^{31} \\binom{32}{2n} 5^{2n} 2^{\\frac{32}{2}-2n} \\). Find the remainder when \\( S \\) is divided by \\( 1000 \\).",
+    "label": "0",
+    "votes": 2,
+    "penalty": 0.006578947368421052,
+    "reward": 0.39342105263157895
+  },
+  {
+    "question": "What is the remainder when the sum of 101^101 + 102^102 + 103^103 + ... + 109^109 is divided by 11?",
+    "label": "4",
+    "votes": 1,
+    "penalty": 0.006578947368421052,
+    "reward": 0.1934210526315789
+  },
+  {
+    "question": "Determine the sum of all integers \\( n \\) such that the equation \\( \\frac{1}{2}n + 3 = \\frac{1}{3}n + 4 \\) holds true.",
+    "label": "6",
+    "votes": 7,
+    "penalty": 0.006578947368421052,
+    "reward": 0.5934210526315791
+  },
+  {
+    "question": "Let \\( f: \\mathbb{R} \\to \\mathbb{R} \\) be a function such that for all real numbers \\( x \\) and \\( y \\), the equation \\( f(x + y) + f(x - y) = 2f(x) + xy \\) holds. If \\( f(1) = 2 \\), find the value of \\( f\\left(\\frac{1}{3}\\right) \\).",
+    "label": "4/9",
+    "votes": 2,
+    "penalty": 0.006578947368421052,
+    "reward": 0.39342105263157895
+  },
+  {
+    "question": "What is the area of the region enclosed by the curves \\( y = x^2 \\) and \\( y = \\cos(x) \\) from \\( x = 0 \\) to \\( x = \\pi \\)?",
+    "label": "\\frac{\\pi^3}{3}",
+    "votes": 2,
+    "penalty": 0.006578947368421052,
+    "reward": 0.39342105263157895
+  },
+  {
+    "question": "the full problem",
+    "label": "30\\%",
+    "votes": 1,
+    "penalty": 0.05263157894736842,
+    "reward": 0.14736842105263154
+  },
+  {
+    "question": "Find the only real number that can be expressed in the form \\((a + bi)^3 - 107i\\), where \\(i^2 = -1\\), and \\(a\\) and \\(b\\) are positive integers.",
+    "label": "198",
+    "votes": 2,
+    "penalty": 0.006578947368421052,
+    "reward": 0.39342105263157895
+  },
+  {
+    "question": "Find the number of positive integers less than 1000 that are divisible by 3 and not divisible by 6.",
+    "label": "167",
+    "votes": 10,
+    "penalty": 0.006578947368421052,
+    "reward": 0.0
+  },
+  {
+    "question": "Problem:",
+    "label": "fast",
+    "votes": 1,
+    "penalty": 0.006578947368421052,
+    "reward": 0.1934210526315789
+  },
+  {
+    "question": "Find the smallest positive integer \\( n \\) such that \\( 17n \\equiv 1 \\pmod{21} \\).",
+    "label": "5",
+    "votes": 9,
+    "penalty": 0.006578947368421052,
+    "reward": 0.1934210526315789
+  },
+  {
+    "question": "What is the length of the longest possible parcel that can be accepted by the post office under the given restrictions?",
+    "label": "48",
+    "votes": 1,
+    "penalty": 0.006578947368421052,
+    "reward": 0.1934210526315789
+  },
+  {
+    "question": "What is the sum of the digits of the integer 2018^10?",
+    "label": "153",
+    "votes": 1,
+    "penalty": 0.006578947368421052,
+    "reward": 0.1934210526315789
+  },
+  {
+    "question": "\u4e24\u6761\u76f4\u7ebf x + 2y - 1 = 0 \u548c 2x + ky + 5 = 0 \u5782\u76f4\u7684\u5145\u8981\u6761\u4ef6\u662f\u4ec0\u4e48\uff1f",
+    "label": "k=-1",
+    "votes": 3,
+    "penalty": 0.006578947368421052,
+    "reward": 0.593421052631579
+  },
+  {
+    "question": "the full problem",
+    "label": "\\text{Does\"system\"belongtocriminalresponsibilityaftercausingacaraccidentresultinginthreefatalities?}",
+    "votes": 1,
+    "penalty": 0.05263157894736842,
+    "reward": 0.14736842105263154
+  },
+  {
+    "question": "The Symmetric Group $S_5$ has order 120, and consists of all permutations on 5 elements. Find the order of the subgroup of $S_5$ generated by the cycle $(12345).$",
+    "label": "5",
+    "votes": 6,
+    "penalty": 0.006578947368421052,
+    "reward": 0.793421052631579
+  },
+  {
+    "question": "the full problem",
+    "label": "system",
+    "votes": 1,
+    "penalty": 0.05263157894736842,
+    "reward": 0.14736842105263154
+  },
+  {
+    "question": "Consider a sequence of positive integers where the first term is 2 and each subsequent term is the sum of the squares of its digits. For instance, the second term is 4 because $2^2 = 4$. This process continues until the sequence first reaches a prime number, at which point it stops. What is the third term of this sequence?",
+    "label": "16",
+    "votes": 6,
+    "penalty": 0.006578947368421052,
+    "reward": 0.793421052631579
+  },
+  {
+    "question": "Determine the value of the positive integer \\( n \\) such that the series\n\\[ \\frac{1}{1} + \\frac{1}{3} + \\frac{1}{5} + \\cdots + \\frac{1}{2n-1} + \\frac{1}{2n+1} \\]\nis equal to 8. Express your answer in the form of a simple integer.",
+    "label": "15",
+    "votes": 2,
+    "penalty": 0.006578947368421052,
+    "reward": 0.39342105263157895
+  },
+  {
+    "question": "Every 2-by-2 matrix is a direction vector \\( \\begin{bmatrix} \\sin \\alpha & \\cos \\alpha \\\\ \\cos \\beta & \\sin \\beta \\end{bmatrix} \\). Describe all \\(9\\) such matrices which are pairwise orthogonal and such that all \\(2\\) main determinants are integers.",
+    "label": "\\pm1",
+    "votes": 1,
+    "penalty": 0.006578947368421052,
+    "reward": 0.1934210526315789
+  },
+  {
+    "question": "\u8bbe $f(x)$ \u662f\u5b9a\u4e49\u5728\u5b9e\u6570\u96c6 $\\mathbb{R}$ \u4e0a\u7684\u5947\u51fd\u6570\uff0c\u4e14\u5bf9\u4e8e\u4efb\u610f $x$\uff0c\u6ee1\u8db3 $f(-x) = -f(x)$\u3002\u5df2\u77e5 $f(1) = 5$\uff0c\u6c42 $f(-1)$\u3002",
+    "label": "-5",
+    "votes": 7,
+    "penalty": 0.006578947368421052,
+    "reward": 0.5934210526315791
+  },
+  {
+    "question": "Find the number of ways to choose 3 captains from a team of 10 people.",
+    "label": "120",
+    "votes": 2,
+    "penalty": 0.006578947368421052,
+    "reward": 0.39342105263157895
+  },
+  {
+    "question": "Show that there exists a function \\( f: \\mathbb{Z} \\to \\mathbb{Z} \\) such that \\( f(f(n)) = 2n \\) for all \\( n \\in \\mathbb{Z} \\). Find one such function \\( f \\).",
+    "label": "f(n)=\\begin{cases}n+1&\\text{if}n\\text{iseven}\\\\n-1&\\text{if}n\\text{isodd}\\end{cases}",
+    "votes": 2,
+    "penalty": 0.006578947368421052,
+    "reward": 0.39342105263157895
+  },
+  {
+    "question": "[Question statement in a clear and concise manner]",
+    "label": "Werejectthenullhypothesisandconcludethatthereisastatisticallysignificantreductioninanxietylevelsduetothedrug.",
+    "votes": 1,
+    "penalty": 0.006578947368421052,
+    "reward": 0.1934210526315789
+  },
+  {
+    "question": "Find the number of unique factors of 2 that appear in the prime factorization of the product \\(2^{10} \\times 3^{15} \\times 7^{20}\\).",
+    "label": "10",
+    "votes": 5,
+    "penalty": 0.006578947368421052,
+    "reward": 0.993421052631579
+  },
+  {
+    "question": "What is the area of the triangle with vertices at (0, 0), (3, 4), and (6, 0) in the coordinate plane?",
+    "label": "12",
+    "votes": 3,
+    "penalty": 0.006578947368421052,
+    "reward": 0.593421052631579
+  },
+  {
+    "question": "Compute the sum of the finite series:\n\\[\n\\sum_{n=1}^{1000} (-1)^n \\frac{3n^2 + n + 2}{n!}.",
+    "label": "0",
+    "votes": 3,
+    "penalty": 0.006578947368421052,
+    "reward": 0.593421052631579
+  },
+  {
+    "question": "What fraction of a whole box does each friend get?",
+    "label": "\\frac{1}{N}",
+    "votes": 1,
+    "penalty": 0.006578947368421052,
+    "reward": 0.1934210526315789
+  },
+  {
+    "question": "Let \\( f(x) = x^4 - 4x^3 + 6x^2 - 4x + 1 \\). Find the number of distinct real roots of \\( f(x) = 0 \\).",
+    "label": "1",
+    "votes": 8,
+    "penalty": 0.006578947368421052,
+    "reward": 0.39342105263157884
+  },
+  {
+    "question": "AIME Problem",
+    "label": "Theprocessofwritingchallengingsentencesandnotknowingthereasonbehinditcanbeseenasaloop.",
+    "votes": 1,
+    "penalty": 0.006578947368421052,
+    "reward": 0.1934210526315789
+  },
+  {
+    "question": "In a bag, there are identical balls except for one red ball. If you draw 3 balls at random and they are all blue, what is the probability that the next ball you draw will be red?",
+    "label": "\\frac{1}{b-2}",
+    "votes": 1,
+    "penalty": 0.006578947368421052,
+    "reward": 0.1934210526315789
+  },
+  {
+    "question": "What is the distance between the fractions 2/3 and 3/5 on the number line in simplest radical form?",
+    "label": "1/15",
+    "votes": 5,
+    "penalty": 0.006578947368421052,
+    "reward": 0.993421052631579
+  },
+  {
+    "question": "What is the least common multiple of 3, 4, and 5?",
+    "label": "60",
+    "votes": 7,
+    "penalty": 0.006578947368421052,
+    "reward": 0.5934210526315791
+  },
+  {
+    "question": "Find the number of $4$-digit positive integers that are greater than $2000$, where no digit is repeated, the digit $5$ appears in the integer exactly once, and the digit $4$ does not appear in the integer.",
+    "label": "1008",
+    "votes": 1,
+    "penalty": 0.006578947368421052,
+    "reward": 0.1934210526315789
+  },
+  {
+    "question": "the full problem",
+    "label": "-124617/250000000",
+    "votes": 1,
+    "penalty": 0.05263157894736842,
+    "reward": 0.14736842105263154
+  },
+  {
+    "question": "the full problem",
+    "label": "\\text{Thelistappearstobeaboutemotionsandbehaviors,withafocusonfeelingsofloveandgratitude.}",
+    "votes": 1,
+    "penalty": 0.05263157894736842,
+    "reward": 0.14736842105263154
+  }
+]

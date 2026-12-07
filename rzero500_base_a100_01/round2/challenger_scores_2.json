@@ -1,0 +1,352 @@
+[
+  {
+    "question": "Find all positive integers \\( n \\) such that \\[ 3^n - 1 \\equiv 0 \\pmod{2^n - 1}. \\]",
+    "label": "1",
+    "votes": 4,
+    "penalty": 0.006711409395973154,
+    "reward": 0.7932885906040269
+  },
+  {
+    "question": "The circumcircle of a right-angled triangle with sides of lengths 6, 8, and 10 has a diameter of length 8. Consider the points inside or on the boundary of this circle that have integer coordinates. How many such points are there?",
+    "label": "223",
+    "votes": 1,
+    "penalty": 0.006711409395973154,
+    "reward": 0.1932885906040268
+  },
+  {
+    "question": "the full problem",
+    "label": "29/999",
+    "votes": 1,
+    "penalty": 0.087248322147651,
+    "reward": 0.11275167785234895
+  },
+  {
+    "question": "Find the sum of all the real values of x such that x^3 - 8x^2 + 20x - 13 = 0. Which of the following intervals contains this sum?\nA) 0.5 < sum < 2\nB) 2 < sum < 3\nC) 3 < sum < 4\nD) 4 < sum < 5\nE) 5 < sum < 6",
+    "label": "E",
+    "votes": 3,
+    "penalty": 0.006711409395973154,
+    "reward": 0.5932885906040268
+  },
+  {
+    "question": "the full problem",
+    "label": "\"Wavywidders\"\u226410.",
+    "votes": 1,
+    "penalty": 0.087248322147651,
+    "reward": 0.11275167785234895
+  },
+  {
+    "question": "The graph \\( G \\) consists of 20 vertices, each with a degree of 5. Find the number of edges in \\( G \\), denoted by \\( m \\).",
+    "label": "50",
+    "votes": 8,
+    "penalty": 0.006711409395973154,
+    "reward": 0.39328859060402677
+  },
+  {
+    "question": "the full problem",
+    "label": "\\text{\u6839\u636e\u5e93\u5b58\u60c5\u51b5\uff0c\u4f18\u5148\u9009\u62e9\u82f9\u679c\u548c\u6a59\u5b50\u4f5c\u4e3a\u91d1\u4e09\u89d2\u9e38\u9e35\u7684\u66ff\u4ee3\u54c1\uff0c\u540c\u65f6\u6700\u5927\u5316\u5e93\u5b58\u5229\u7528\u3002}",
+    "votes": 1,
+    "penalty": 0.087248322147651,
+    "reward": 0.11275167785234895
+  },
+  {
+    "question": "A function \\( f \\) is defined on the set of real numbers such that for all real numbers \\( x \\) and \\( y \\), the following holds: \n\\[ f(x + y) + f(x - y) = 2f(x) + 2f(y). \\]\nIf \\( f(0) = 1 \\), find the value of \\( f(2). \\)",
+    "label": "5",
+    "votes": 3,
+    "penalty": 0.006711409395973154,
+    "reward": 0.5932885906040268
+  },
+  {
+    "question": "the full problem",
+    "label": "3k",
+    "votes": 1,
+    "penalty": 0.087248322147651,
+    "reward": 0.11275167785234895
+  },
+  {
+    "question": "Find the sum of all integers \\( n \\) such that \\( 0 < n < 100 \\) and \\( n^2 \\equiv 1 \\pmod{13} \\).",
+    "label": "729",
+    "votes": 3,
+    "penalty": 0.006711409395973154,
+    "reward": 0.5932885906040268
+  },
+  {
+    "question": "the full problem",
+    "label": "\u6b63\u786e",
+    "votes": 1,
+    "penalty": 0.087248322147651,
+    "reward": 0.11275167785234895
+  },
+  {
+    "question": "The expression $\\displaystyle\\dfrac6{1-\\dfrac6{1+\\dfrac6{1-\\dfrac6{1+\\dfrac61\\cdots}}}}$ equals $p+q\\sqrt r$, where $p, q$, and $r$ are whole numbers and $r$ is not divisible by the square of a prime. Find $p+q+r$.",
+    "label": "155",
+    "votes": 1,
+    "penalty": 0.006711409395973154,
+    "reward": 0.1932885906040268
+  },
+  {
+    "question": "Given a right triangle with a hypotenuse of length $\\sqrt{193}$, what is the maximum possible area of the triangle?",
+    "label": "193/4",
+    "votes": 6,
+    "penalty": 0.006711409395973154,
+    "reward": 0.7932885906040269
+  },
+  {
+    "question": "Consider a regular icosahedron, which is a 20-faced polyhedron with triangular faces. Each vertex of the icosahedron is connected to five other vertices. If we choose any three vertices such that they do not form a triangle, what is the maximum number of such sets of three vertices we can find?",
+    "label": "200",
+    "votes": 5,
+    "penalty": 0.006711409395973154,
+    "reward": 0.9932885906040269
+  },
+  {
+    "question": "What is the sum of the 8th and 9th distinct prime numbers?",
+    "label": "42",
+    "votes": 5,
+    "penalty": 0.006711409395973154,
+    "reward": 0.9932885906040269
+  },
+  {
+    "question": "If we consider all possible five-digit numbers with distinct digits chosen from the set of digits \\( \\{0, 1, 2, ..., 9\\} \\), what is the probability that a randomly selected number is divisible by 5? The probability is given by the ratio \\( \\frac{a}{b} \\) where \\( \\gcd(a, b) = 1 \\). Evaluate \\( a + b \\).",
+    "label": "98",
+    "votes": 1,
+    "penalty": 0.006711409395973154,
+    "reward": 0.1932885906040268
+  },
+  {
+    "question": "the full problem",
+    "label": "174",
+    "votes": 1,
+    "penalty": 0.087248322147651,
+    "reward": 0.11275167785234895
+  },
+  {
+    "question": "\u95ee\u9898\uff1a",
+    "label": "\u5e72\u65f1\u73b0\u8c61\u6709\u6700\u957f\u8bb0\u5f55",
+    "votes": 1,
+    "penalty": 0.006711409395973154,
+    "reward": 0.1932885906040268
+  },
+  {
+    "question": "the full problem",
+    "label": "\\text{Ebola(JE-system)disruptsecosystemsandaffectswildlifeandhumancommunities.}",
+    "votes": 1,
+    "penalty": 0.087248322147651,
+    "reward": 0.11275167785234895
+  },
+  {
+    "question": "Find the number of distinct solutions to the equation \\( x^2 - 5x + 6 = 0 \\) where \\( x \\) is an integer.",
+    "label": "2",
+    "votes": 9,
+    "penalty": 0.006711409395973154,
+    "reward": 0.1932885906040268
+  },
+  {
+    "question": "the full problem",
+    "label": "\\mathrm{IntegratedSafety,Quality,Discipline,AccelerateImprovement.}",
+    "votes": 1,
+    "penalty": 0.087248322147651,
+    "reward": 0.11275167785234895
+  },
+  {
+    "question": "Consider the two points a = (2, 5) and b = (2, -3). Find the coordinates of the point on the line segment ab that is one-third of the way from a to b.",
+    "label": "(2,\\frac{7}{3})",
+    "votes": 4,
+    "penalty": 0.006711409395973154,
+    "reward": 0.7932885906040269
+  },
+  {
+    "question": "A frustum of a regular triangular pyramid is sliced from the larger pyramid. If the base side of the whole pyramid is 6 units and the smaller base side is 2 units, determine the height of the frustum if the slant height of the pyramid is 9 units.",
+    "label": "4\\sqrt{2}",
+    "votes": 1,
+    "penalty": 0.006711409395973154,
+    "reward": 0.1932885906040268
+  },
+  {
+    "question": "What is the value of $n$ if the mean of the data set $\\{1,3,3,4,5,n\\}$ is $6$?",
+    "label": "20",
+    "votes": 7,
+    "penalty": 0.006711409395973154,
+    "reward": 0.5932885906040269
+  },
+  {
+    "question": "Let \\( a = 1834 \\), \\( b = 529 \\), and \\( c = 339 \\). What is the smallest positive integer \\( x \\) such that the equation\n\\[ x + 4a + 5b + 9c \\equiv 0 \\pmod{9} \\]\nholds?",
+    "label": "9",
+    "votes": 5,
+    "penalty": 0.006711409395973154,
+    "reward": 0.9932885906040269
+  },
+  {
+    "question": "tags when you are ready to respond.\nDo not start a solution directly. The goal is to present a question that fits the guidelines above.\u7b49\u65b0\u5f62\u52bf\uff0c\u751f\u621010\u6761\u7c7b\u4f3c\u7684\u65b0\u7684\u6570\u5b66\u9898\u3002\u062a\u0644\u0641\u0632\u064a\nartz\ngenerate 10 questions now.\nesz\n\u10d9\u10de\u10d8\u10e0\u10d9\u10e3\u10da\u10d8 \u6839\u636e\u60a8\u7684\u8981\u6c42\uff0c\u6211\u5c06\u51c6\u590710\u4e2a\u7b26\u5408\u7ade\u4e89\u6027\u6570\u5b66\u95ee\u9898\u8bbe\u7f6e\u6807\u51c6\u7684\u95ee\u9898\u3002\u8fd9\u4e9b\u95ee\u9898\u662f\u591a\u6837\u5316\u4e14\u5177\u6709\u4e00\u5b9a\u7684\u96be\u5ea6\uff0c\u65e8\u5728\u6fc0\u53d1\u89e3\u9898\u8005\u7684\u601d\u8003\u800c\u4e0d\u4f7f\u7528\u8fc7\u4e8e\u57fa\u7840\u6216\u76f4\u89c9\u6027\u7684\u7b54\u6848\u3002\n\n---\n\n<question>\u5728\u4e09\u7ef4\u7a7a\u95f4\u4e2d\uff0c\u6709\u4e09\u4e2a\u7403\u4f53\uff0c\u5b83\u4eec\u4e24\u4e24\u76f8\u5207\u3002\u6bcf\u4e2a\u7403\u4f53\u7684\u534a\u5f84\u5206\u522b\u662f2, 3, \u548c4\u5355\u4f4d\u3002\u6c42\u8fd9\u4e09\u4e2a\u7403\u4f53\u76f8\u4ea4\u7684\u90e8\u5206\u6240\u6784\u6210\u7684\u56fe\u5f62\u7684\u4f53\u79ef\u3002",
+    "label": "10",
+    "votes": 1,
+    "penalty": 0.006711409395973154,
+    "reward": 0.1932885906040268
+  },
+  {
+    "question": "3. Given a circle with the equation \\( x^2 + y^2 + ax + by + c = 0 \\), and the respective points (2,3), (4,-1), and (-2,-5) lying on this circle, what would be the value of b + a + c?",
+    "label": "-17",
+    "votes": 4,
+    "penalty": 0.006711409395973154,
+    "reward": 0.7932885906040269
+  },
+  {
+    "question": "the full problem",
+    "label": "\u8bf7\u63d0\u4f9b\u5177\u4f53\u7684\u6bb5\u843d\u6216\u53e5\u5b50\uff0c\u5e76\u6307\u51fa\u60a8\u9700\u8981\u7ffb\u8bd1\u6216\u89e3\u91ca\u7684\u90e8\u5206\u3002",
+    "votes": 1,
+    "penalty": 0.087248322147651,
+    "reward": 0.11275167785234895
+  },
+  {
+    "question": "An adventurous merchant has 4 bags of coins, each containing 100 coins. Each bag has a different type of coin: silver, bronze, gold, and diamonds. It is known that one bag contains counterfeit coins, all the other coins look the same and weigh 10 grams each. The weight of the counterfeit coins is either 9 or 11 grams. The merchant has a scale with unlimited capacity but can only use it once. How can the merchant determine which bag contains the counterfeit coins and its weight with a single weighing?",
+    "label": "\\text{Take1coinfromtheSilverbag,2coinsfromtheBronzebag,3coinsfromtheGoldbag,and4coinsfromtheDiamondbag.Thenusethescaletodeterminethecounterfeitbaganditsweight.}",
+    "votes": 1,
+    "penalty": 0.006711409395973154,
+    "reward": 0.1932885906040268
+  },
+  {
+    "question": "Find the number of ways to arrange the letters in the word \"COMMUNICATIONS\" such that the vowels are always together.",
+    "label": "180",
+    "votes": 1,
+    "penalty": 0.006711409395973154,
+    "reward": 0.1932885906040268
+  },
+  {
+    "question": "Compute the value of \\[\\sum_{n=1}^{2000} \\frac{1}{n^2 + n}.\\]",
+    "label": "2000/2001",
+    "votes": 7,
+    "penalty": 0.006711409395973154,
+    "reward": 0.5932885906040269
+  },
+  {
+    "question": "\uc138 \uc218 a, b, c\uac00 a+b+c = 5\uc77c \ub54c, \uc815\uc218 a, b, c\uc5d0\uc11c \uac00\ub2a5\ud55c \ubaa8\ub4e0 \uc870\ud569\uc758 \uac1c\uc218\ub97c \uad6c\ud558\ub77c.",
+    "label": "6",
+    "votes": 1,
+    "penalty": 0.006711409395973154,
+    "reward": 0.1932885906040268
+  },
+  {
+    "question": "the full problem",
+    "label": "-\\frac{317}{744}-\\frac{31}{58}i",
+    "votes": 1,
+    "penalty": 0.087248322147651,
+    "reward": 0.11275167785234895
+  },
+  {
+    "question": "The original problem",
+    "label": "\\pi=\\{\\unistd\\diamondcol\\unistd,\\unistd\\unistd\\diamondcol,\\diamondcol\\unistd\\unistd\\}",
+    "votes": 1,
+    "penalty": 0.006711409395973154,
+    "reward": 0.1932885906040268
+  },
+  {
+    "question": "What is the nearest integer to the value of\n\\begin{align*}\n\\sqrt{31+\\sqrt{62}+\\sqrt{111}}\n\\end{align*}\n$\\textbf{(A) } 8 \\qquad\\textbf{(B) } 9 \\qquad\\textbf{(C) } 10 \\qquad\\textbf{(D) } 11 \\qquad\\textbf{(E) } 12",
+    "label": "8",
+    "votes": 4,
+    "penalty": 0.006711409395973154,
+    "reward": 0.7932885906040269
+  },
+  {
+    "question": "Context context = new Context();\n  context.set(\"str\", \"Hello, World!\");\n  int length = context.getString(\"str\");\n  return length;",
+    "label": "13",
+    "votes": 2,
+    "penalty": 0.006711409395973154,
+    "reward": 0.3932885906040269
+  },
+  {
+    "question": "What is the most meaningful graduation event",
+    "label": "{\"ekyll.yml\":\":true\"}",
+    "votes": 1,
+    "penalty": 0.006711409395973154,
+    "reward": 0.1932885906040268
+  },
+  {
+    "question": "Let $A$ be a $5 \\times 5$ real symmetric matrix with entries chosen randomly from the set $\\{0, 1, -1\\}$ with equal probability. If $\\lambda_1$ and $\\lambda_5$ are the smallest and largest eigenvalues of $A$ respectively, compute the expected value of $\\lambda_5 - \\lambda_1$. The answer should be a simple fraction.",
+    "label": "10/3",
+    "votes": 2,
+    "penalty": 0.006711409395973154,
+    "reward": 0.3932885906040269
+  },
+  {
+    "question": "What's the significance of the number 2 in the expression $4^\\frac{3}{2}$?",
+    "label": "8",
+    "votes": 2,
+    "penalty": 0.006711409395973154,
+    "reward": 0.3932885906040269
+  },
+  {
+    "question": "the full problem",
+    "label": "42/5",
+    "votes": 1,
+    "penalty": 0.087248322147651,
+    "reward": 0.11275167785234895
+  },
+  {
+    "question": "the full problem",
+    "label": "6\\text{hours}",
+    "votes": 1,
+    "penalty": 0.087248322147651,
+    "reward": 0.11275167785234895
+  },
+  {
+    "question": "A magical fountain in a enchanted forest refills its water trough at a rate of 1 cup per minute. However, the mythical siren next to the trough can drain water at a rate of 1/3 cup per minute. Every hour, a dragon visits the fountain and drinks all the water in the trough. How many cups of water does the dragon drink in total after the fountain has been operating for 12 hours?",
+    "label": "480",
+    "votes": 6,
+    "penalty": 0.006711409395973154,
+    "reward": 0.7932885906040269
+  },
+  {
+    "question": "What is the smallest positive integer \\( n \\) such that \\( n! \\) is divisible by \\( 100 \\)?",
+    "label": "10",
+    "votes": 9,
+    "penalty": 0.006711409395973154,
+    "reward": 0.1932885906040268
+  },
+  {
+    "question": "Find the number of ways 3 of 10 people can be selected as chairperson, secretary, and public relations director assuming that no person can hold more than one post.",
+    "label": "720",
+    "votes": 3,
+    "penalty": 0.006711409395973154,
+    "reward": 0.5932885906040268
+  },
+  {
+    "question": "Miguela and Ramon play a game where a number is randomly selected from the set {1, 2, 3, 4, 5}. Miguela wins if the number is prime, and Ramon wins if the number is not. What is the probability of Miguela winning?",
+    "label": "3/5",
+    "votes": 6,
+    "penalty": 0.006711409395973154,
+    "reward": 0.7932885906040269
+  },
+  {
+    "question": "In the sequence \\( S \\), each term \\( a_n \\) is defined as \\( a_n = n^2 + kn \\) for \\( n = 1, 2, 3, \\ldots \\), where \\( k \\) is a real number. If the sum of the first 5 terms of \\( S \\) is 55, what is the value of \\( k \\)?",
+    "label": "0",
+    "votes": 8,
+    "penalty": 0.006711409395973154,
+    "reward": 0.39328859060402677
+  },
+  {
+    "question": "Find the value of \\( x \\) that satisfies the equation:\n\\[ \\log_2(x^2 - 1) - \\log_2(x + 1) = 1 \\]",
+    "label": "3",
+    "votes": 7,
+    "penalty": 0.006711409395973154,
+    "reward": 0.5932885906040269
+  },
+  {
+    "question": "Let $f$ be a continuous function such that $f(a) = 0$ and $f(a+b) = f(a) + f(b)$ for all real numbers $a$ and $b$. Find $f(1)$ if $f(2) = 5$.",
+    "label": "5/2",
+    "votes": 6,
+    "penalty": 0.006711409395973154,
+    "reward": 0.7932885906040269
+  },
+  {
+    "question": "What is the number of 4-digit positive integers that equal exactly the sum of the cubes of their 4 digits?",
+    "label": "4",
+    "votes": 2,
+    "penalty": 0.006711409395973154,
+    "reward": 0.3932885906040269
+  },
+  {
+    "question": "the full problem",
+    "label": null,
+    "votes": 0,
+    "penalty": 0.087248322147651,
+    "reward": 0.0
+  }
+]

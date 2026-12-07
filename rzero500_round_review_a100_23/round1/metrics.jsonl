@@ -1,0 +1,14 @@
+{"stage": "initialize", "seconds": 61.203}
+{"stage": "save_challenger_2", "seconds": 0.194}
+{"stage": "candidate_generation", "seconds": 232.192, "prompts": 1, "completions": 1548, "output_tokens": 516237, "truncated": 708, "format_valid": 500, "selected_questions": 500}
+{"stage": "candidate_voting", "seconds": 1328.789, "prompts": 500, "completions": 5000, "output_tokens": 5206112, "truncated": 1338}
+{"stage": "review_candidate_voting", "seconds": 58.763, "prompts": 6, "completions": 60, "output_tokens": 52990, "truncated": 4}
+{"stage": "round_review", "seconds": 0.0, "entries": 3, "screened": 177, "threshold": 0.8, "repolled": 6, "older_matches": 0}
+{"stage": "filter", "seconds": 61.59, "candidates": 500, "valid_questions": 500, "retained": 177, "pass_rate": 0.354, "vote_histogram": {"1": 200, "4": 42, "2": 80, "5": 33, "3": 49, "6": 24, "9": 13, "7": 27, "8": 17, "0": 15}}
+{"stage": "solver_rollout_1", "seconds": 245.767, "prompts": 89, "completions": 890, "output_tokens": 817062, "truncated": 166}
+{"stage": "solver_train_1", "seconds": 347.91, "sequences": 890, "sequences_backpropagated": 840, "loss": 4.487091227333047e-09, "grad_norm": 0.036376953125}
+{"stage": "save_solver_1", "seconds": 0.124}
+{"stage": "solver_rollout_2", "seconds": 427.695, "prompts": 88, "completions": 880, "output_tokens": 795242, "truncated": 153}
+{"stage": "solver_train_2", "seconds": 473.958, "sequences": 880, "sequences_backpropagated": 880, "loss": 5.800645789065485e-06, "grad_norm": 0.0576171875}
+{"stage": "save_solver_2", "seconds": 0.114}
+{"stage": "round_total", "seconds": 3179.785}

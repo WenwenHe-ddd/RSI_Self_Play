@@ -1,0 +1,352 @@
+[
+  {
+    "question": "Let $A,$ $B,$ and $C$ be three distinct, coprime positive integers whose sum is $101.$ Find the maximum possible product of $A,$ $B,$ and $C.$",
+    "label": "10000",
+    "votes": 2,
+    "penalty": 0.0072992700729927005,
+    "reward": 0.39270072992700733
+  },
+  {
+    "question": "In an election, the republican candidate won significantly against the democrat, third, and independent candidates. The combined votes of the third and independent candidates were 30% fewer than those of the republican candidate. The republican and democrat candidates received an equal percentage of votes at 62.5%. How many independent voters did the independent candidate receive if each independent voter cast one vote?",
+    "label": "44",
+    "votes": 1,
+    "penalty": 0.0072992700729927005,
+    "reward": 0.19270072992700726
+  },
+  {
+    "question": "What's the GCD of 2^(31) - 1 and 2^(15) - 1?",
+    "label": "1",
+    "votes": 2,
+    "penalty": 0.0072992700729927005,
+    "reward": 0.39270072992700733
+  },
+  {
+    "question": "the full problem",
+    "label": "Nospecificproblemtosolve",
+    "votes": 1,
+    "penalty": 0.058394160583941604,
+    "reward": 0.14160583941605837
+  },
+  {
+    "question": "Given two circles with radii r1 and r2 and a distance d between their centers, what is the length of the common external tangent between the two circles?leaves:</leaves><indents>\u7528\u4e00\u82f1\u5c3a\u6746\u642d\u6210\u5916\u5899\u5708",
+    "label": "\\sqrt{d^2-(r1-r2)^2}",
+    "votes": 2,
+    "penalty": 0.0072992700729927005,
+    "reward": 0.39270072992700733
+  },
+  {
+    "question": "A convex quadrilateral $ABCD$ has area $90$. Diagonals $AC$ and $BD$ intersect at point $E$ with $\\overline{AC}$ being divided into segments of length $3$ and $5$, and $\\overline{BD}$ being divided into segments of length $m$ and $n$. If the area of quadrilateral $ABCD$ can be expressed as $a(m + n)$ for some real number $a$, find $a$. (We take segments of $m$ and $n$ to mean that $E$ is a distance $m$ from $A$ along $\\overline{BD}$ and $n$ from $D$ along $\\overline{BD}$.)",
+    "label": "45/4",
+    "votes": 4,
+    "penalty": 0.0072992700729927005,
+    "reward": 0.7927007299270074
+  },
+  {
+    "question": "Determine the quantity of possible **durable** strings modulo $1000$.",
+    "label": "\\text{FinalAnswerDependsonSpecificDefinition}",
+    "votes": 1,
+    "penalty": 0.0072992700729927005,
+    "reward": 0.19270072992700726
+  },
+  {
+    "question": "Find the greatest integer less than or equal to $S_{1000}$.",
+    "label": "500500",
+    "votes": 2,
+    "penalty": 0.0072992700729927005,
+    "reward": 0.39270072992700733
+  },
+  {
+    "question": "Find the smallest positive integer \\( n \\) such that \\( n \\) has exactly 144 positive divisors.",
+    "label": "2265624",
+    "votes": 1,
+    "penalty": 0.0072992700729927005,
+    "reward": 0.19270072992700726
+  },
+  {
+    "question": "Let \\( p \\) be a prime number, and let \\( n \\) be a positive integer such that \\( p \\mid n \\). Find the remainder when \\( n^{p} + p \\) is divided by \\( p^{2} \\).",
+    "label": "p",
+    "votes": 8,
+    "penalty": 0.0072992700729927005,
+    "reward": 0.3927007299270072
+  },
+  {
+    "question": "Let $f(x)$ be a polynomial with real coefficients such that $f(2)=17$, $f(3)=34$, and $f(5)=51$. Find the remainder when $f(x)$ is divided by $(x-2)(x-3)(x-5)$.",
+    "label": "-\\frac{17}{6}x^2+\\frac{187}{6}x-34",
+    "votes": 3,
+    "penalty": 0.0072992700729927005,
+    "reward": 0.5927007299270073
+  },
+  {
+    "question": "A pension fund manager is considering three mutual funds. The first is a stock fund, the second is a long-term government and corporate bond fund, and the third is a money market fund that provides a safe rate of 7.6%.\n\nThe probability distribution of the risky funds is as follows:\nExpected Return | Standard Deviation\n----------------|------------------\nStock fund      | 24%             | 41.5%\nBond fund       | 15%             | 26.8%\n\nThe correlation between the fund returns is 1.20.\n\nGiven the capital allocation line, in what proportions should the manager invest in the three funds to maximize the expected return while keeping the portfolio standard deviation at 22.0%?\n\n\\boxed{0.52, 0.25, 0.23}",
+    "label": "0.52,0.25,0.23",
+    "votes": 1,
+    "penalty": 0.0072992700729927005,
+    "reward": 0.19270072992700726
+  },
+  {
+    "question": "Let  $A$  be a set such that  $(2A-3)\\subseteq A$ . If  $A$  is a subset of the set  $\\{1,2,\\dots,19\\}$ , find the largest possible sum of the elements of  $A$ .",
+    "label": "135",
+    "votes": 1,
+    "penalty": 0.0072992700729927005,
+    "reward": 0.19270072992700726
+  },
+  {
+    "question": "What is the last three digits of the product of the following numbers: 3, 13, 23, ..., 93?",
+    "label": "159",
+    "votes": 1,
+    "penalty": 0.0072992700729927005,
+    "reward": 0.19270072992700726
+  },
+  {
+    "question": "A five-digit natural number is called interesting if, after deleting any one digit, the remaining four-digit number is divisible by 4. How many interesting numbers are there?",
+    "label": "22500",
+    "votes": 3,
+    "penalty": 0.0072992700729927005,
+    "reward": 0.5927007299270073
+  },
+  {
+    "question": "problem:",
+    "label": "Pleaseprovideaclearandstructuredquestionorproblemforaccurateassistance.",
+    "votes": 1,
+    "penalty": 0.0072992700729927005,
+    "reward": 0.19270072992700726
+  },
+  {
+    "question": "What is the remainder when \\(2^{100}\\) is divided by \\(7\\)?",
+    "label": "2",
+    "votes": 7,
+    "penalty": 0.0072992700729927005,
+    "reward": 0.5927007299270074
+  },
+  {
+    "question": "T",
+    "label": null,
+    "votes": 0,
+    "penalty": 0.0072992700729927005,
+    "reward": 0.0
+  },
+  {
+    "question": "\u0423\u0447\u0438\u0442\u0435\u043b\u044c \u0441\u044b\u0433\u0440\u0430\u043b \u0432 \u043b\u043e\u0442\u0435\u0440\u0435\u044e. \u041e\u043a\u0430\u0437\u0430\u043b\u043e\u0441\u044c, \u0447\u0442\u043e \u043f\u0440\u043e\u0434\u0430\u0436\u043d\u0430\u044f \u0446\u0435\u043d\u0430 \u043b\u043e\u0442\u0435\u0440\u0435\u0439\u043d\u043e\u0433\u043e \u0431\u0438\u043b\u0435\u0442\u0430 \u0431\u044b\u043b\u0430 \u0440\u0430\u0432\u043d\u0430 0.5 \u043e\u0442 \u0441\u0443\u043c\u043c\u044b \u0432\u044b\u0438\u0433\u0440\u044b\u0448\u0430, \u0430 \u043f\u0440\u043e\u0438\u0433\u0440\u044b\u0448 \u043b\u043e\u0442\u0435\u0440\u0435\u0435 \u0441\u043e\u0441\u0442\u0430\u0432\u0438\u043b 1% \u0435\u0433\u043e \u0443\u0434\u0432\u043e\u0435\u043d\u043d\u043e\u0439 \u043f\u0440\u043e\u0434\u0430\u0436\u043d\u043e\u0439 \u0446\u0435\u043d\u044b. \u041a\u0430\u043a\u043e\u0439 \u043f\u0440\u043e\u0446\u0435\u043d\u0442 \u043f\u0440\u0438\u0431\u044b\u043b\u0438 \u043f\u043e\u043b\u0443\u0447\u0438\u043b \u0443\u0447\u0438\u0442\u0435\u043b\u044c?",
+    "label": "98\\%",
+    "votes": 2,
+    "penalty": 0.0072992700729927005,
+    "reward": 0.39270072992700733
+  },
+  {
+    "question": "A cylindrical container with a height of 10 and a radius of 3 is filled with water. If a solid cone with a radius of 1 and height of 6 is fully submerged in the water, what fraction of the initial water volume is displaced? Express your answer as a common fraction.",
+    "label": "1/45",
+    "votes": 5,
+    "penalty": 0.0072992700729927005,
+    "reward": 0.9927007299270073
+  },
+  {
+    "question": "\u6570\u5b66\u554f\u984c: \u7279\u5b9a\u306e\u6574\u6570\u90e8\u5206\u306e\u5e73\u65b9\u6839\u306e\u5e73\u65b9\n \n\n\u3042\u308b\u6574\u6570 \\( p \\) \u306b\u95a2\u3057\u3066 \\[ \\left( {\\sqrt {p + 2\\sqrt {p - 1} } + \\sqrt {p - 2\\sqrt {p - 1} } } \\right)^2 = q \\] \u3067\u3042\u308b\u3002\u305f\u3060\u3057\u3001\\( p > 1 \\) \u3068\u3059\u308b\u3002\\( q \\) \u306f\u6574\u6570\u3067\u3042\u308b\u3053\u3068\u3092\u793a\u3057\u3001\u305d\u306e\u5024\u3092 \\( p \\) \u306e\u95a2\u6570\u3068\u3057\u3066\u8868\u305b\u3002",
+    "label": "q=4(p-1)",
+    "votes": 2,
+    "penalty": 0.0072992700729927005,
+    "reward": 0.39270072992700733
+  },
+  {
+    "question": "There are 5 people standing in a line. If two people among them hate each other, how many different ways can the line be arranged so that these two people are not next to each other?",
+    "label": "72",
+    "votes": 7,
+    "penalty": 0.0072992700729927005,
+    "reward": 0.5927007299270074
+  },
+  {
+    "question": "the full problem",
+    "label": "42",
+    "votes": 1,
+    "penalty": 0.058394160583941604,
+    "reward": 0.14160583941605837
+  },
+  {
+    "question": "What is the length of one side?",
+    "label": "\u611f\u8c22\u60a8\u7684\u7406\u89e3",
+    "votes": 1,
+    "penalty": 0.0072992700729927005,
+    "reward": 0.19270072992700726
+  },
+  {
+    "question": "the full problem",
+    "label": "\"\u3129\",\"\u03a4\",\"\u3146\"",
+    "votes": 1,
+    "penalty": 0.058394160583941604,
+    "reward": 0.14160583941605837
+  },
+  {
+    "question": "Find the number of real solutions to the equation \\[x^3 - 3x^2 + 4 = 0.\\]",
+    "label": "1",
+    "votes": 3,
+    "penalty": 0.0072992700729927005,
+    "reward": 0.5927007299270073
+  },
+  {
+    "question": "Some numbers can be considered \"magical\" due to their unique property of being the sum of distinct nonzero powers of three; for example, \\( 21 = 3^2 + 3^0 \\). Determine the smallest \"magical\" number that cannot be expressed as the sum of at most five such numbers.",
+    "label": "50",
+    "votes": 1,
+    "penalty": 0.0072992700729927005,
+    "reward": 0.19270072992700726
+  },
+  {
+    "question": "Find the remainder when the product of $(1 + 1) (1 - 2) (1 + 3) (1 - 4) \\dotsm (1 + 999) (1 - 1000)$ is divided by $1000.$",
+    "label": "0",
+    "votes": 4,
+    "penalty": 0.0072992700729927005,
+    "reward": 0.7927007299270074
+  },
+  {
+    "question": "A particle moves along a curve in the plane, starting at the origin. At time \\( t = 0 \\), it is at position \\( (0, 0) \\). The particle's speed is proportional to the square of the distance it has traveled from the origin, and the proportionality constant is \\( k \\). Derive a differential equation describing the motion of the particle, and find the distance traveled by the particle as a function of time.",
+    "label": "s(t)=\\frac{1}{k\\cdott}",
+    "votes": 1,
+    "penalty": 0.0072992700729927005,
+    "reward": 0.19270072992700726
+  },
+  {
+    "question": "the full problem",
+    "label": "\\text{\u65e0\u6cd5\u786e\u5b9a\u662f\u5426\u80fd\u591f\u88ab\u9009\u5165\u56fe\u5179\u79d1\u514b\u53bf\u533a\u5217\u8868\uff0c\u5177\u4f53\u53d6\u51b3\u4e8e\u591a\u79cd\u56e0\u7d20\u3002}",
+    "votes": 1,
+    "penalty": 0.058394160583941604,
+    "reward": 0.14160583941605837
+  },
+  {
+    "question": "How many distinct fractions can be formed using two distinct numbers from the set {1, 2, 3, 4, 5}?",
+    "label": "20",
+    "votes": 2,
+    "penalty": 0.0072992700729927005,
+    "reward": 0.39270072992700733
+  },
+  {
+    "question": "How many unique pathways are there to travel from the bottom-left corner to the top-right corner of a 6x6 grid, if you can only move right or up, and you must pass through exactly one of the two vertical midpoints of the grid?",
+    "label": "84+28=112",
+    "votes": 1,
+    "penalty": 0.0072992700729927005,
+    "reward": 0.19270072992700726
+  },
+  {
+    "question": "...",
+    "label": "/***\u8fd9\u662f\u4e00\u4e2a\u7b80\u5355\u7684C++\u548cQt\u5e94\u7528\u7a0b\u5e8f\uff0c\u5c55\u793a\u4e86\u5982\u4f55\u521b\u5efa\u548c\u663e\u793a\u4e00\u4e2a\u4e3b\u7a97\u53e3\u3002*\u4ee3\u7801\u4e2d\u5305\u542b\u4e86\u6784\u9020\u51fd\u6570\u548c\u6790\u6784\u51fd\u6570\uff0c\u7528\u4e8e\u521d\u59cb\u5316\u548c\u6e05\u7406\u8d44\u6e90\u3002*\u4e3b\u4e8b\u4ef6\u5faa\u73af\u901a\u8fc7`app.exec()`\u8fdb\u5165\uff0c\u7b49\u5f85\u7528\u6237\u4ea4\u4e92\u3002*/",
+    "votes": 1,
+    "penalty": 0.0072992700729927005,
+    "reward": 0.19270072992700726
+  },
+  {
+    "question": "Let \\( f(x) \\) be a polynomial of degree 3 with integer coefficients, such that \\( f(1) = 4 \\), \\( f(2) = 11 \\), and \\( f(-1) = -2 \\). Find the value of \\( f(3) + f(4) \\).",
+    "label": "107",
+    "votes": 2,
+    "penalty": 0.0072992700729927005,
+    "reward": 0.39270072992700733
+  },
+  {
+    "question": "Find the smallest positive angle \\(x\\) (in degrees) such that \\[\\cos 2x \\cos 6x \\sin 3x \\sin 8x = \\cos 9x \\cos 3x \\sin x \\sin 5x.\\]",
+    "label": "15",
+    "votes": 2,
+    "penalty": 0.0072992700729927005,
+    "reward": 0.39270072992700733
+  },
+  {
+    "question": "There are 100 wizards sitting around a round table. Each wizard has agreed to play a game where they can only communicate with their immediate neighbors. The game is called \"A Haunting\" and the objective is for one wizard to convey a secret to the next wizard without any player having to be the one to receive it directly from the sender. If the secret is conveyed successfully, the wizards will all receive 10 points each. However, if the secret is not conveyed, all the wizards will receive zero points.\n\nEach wizard must execute a series of actions where they can either give or receive information from their immediate neighbor. If a wizard receives information from a neighbor, they can choose to either pass the information on to the next neighbor or keep it for themselves. The wizards can also communicate with each other secretly using a special signal that can only be observed by the organizers.\n\nAs the game is played, the organizers observe the outcome and reward the wizards who have executed the game successfully. Assuming that the wizards can work together and strategize effectively to ensure that the secret is conveyed to the next wizard, what is the minimum number of rounds required to guarantee that the secret will be conveyed to the next wizard?amework\nSure, let's create a competition math problem involving probability and combinatorics. I'll maintain the spirit of the original problem while keeping it unique and engaging. Here's the revised problem with a new field of mathematics:\n\n---\n\n<question>\nIn a classroom, there are 10 students. Each student flips a fair coin. If at least one student gets heads, the class participates in a game. What is the expected value of the number of games the class participates in after 100 days, assuming that each day the students flip the coins independently and the outcome does not affect the next flip?\n\nA: \\(\\frac{96}{101}\\)  \nB: \\(\\frac{97}{101}\\)  \nC: \\(\\frac{98}{101}\\)  \nD: \\(\\frac{99}{101}\\)  \nE: \\(1\\)",
+    "label": "99/101",
+    "votes": 3,
+    "penalty": 0.0072992700729927005,
+    "reward": 0.5927007299270073
+  },
+  {
+    "question": "Output only <question>the full problem",
+    "label": null,
+    "votes": 0,
+    "penalty": 0.0072992700729927005,
+    "reward": 0.0
+  },
+  {
+    "question": "Define the \"k-exponential function,\" denoted by f(k)(x), recursively as follows:\n- f(1)(x) = e^x (the standard exponential function),\n- f(k+1)(x) = f(k)(x) + f(2)(x) * integral(f(k)(x)).\n\nFind the smallest integer x such that f(5)(x) > 20.",
+    "label": "0",
+    "votes": 1,
+    "penalty": 0.0072992700729927005,
+    "reward": 0.19270072992700726
+  },
+  {
+    "question": "Compute the value of $\\sum_{n=1}^{40} \\frac{2}{n^2 \\sin^2(n^2 \\theta)}$ for all positive angles $\\theta$ that satisfy $\\sin(\\theta) = \\cos(\\theta)$.",
+    "label": "237/100",
+    "votes": 1,
+    "penalty": 0.0072992700729927005,
+    "reward": 0.19270072992700726
+  },
+  {
+    "question": "Suppose you have a deck of 9 cards numbered from 1 to 9. You shuffle the deck and lay out the cards in a row. What is the probability that the sequence of cards starts and ends with an odd number?",
+    "label": "62.5\\text{km}",
+    "votes": 1,
+    "penalty": 0.0072992700729927005,
+    "reward": 0.19270072992700726
+  },
+  {
+    "question": "Let \\( a, b, c \\) be positive real numbers such that \\( a + b + c = 1 \\). Find the minimum value of \\( \\frac{1}{a} + \\frac{1}{b} + \\frac{1}{c} \\).",
+    "label": "9",
+    "votes": 9,
+    "penalty": 0.0072992700729927005,
+    "reward": 0.19270072992700726
+  },
+  {
+    "question": "calculate and simplify $(log_\\frac{5}{2}5)(log_3\\frac{9}{4})$ to a fraction in lowest terms",
+    "label": "31/50",
+    "votes": 1,
+    "penalty": 0.0072992700729927005,
+    "reward": 0.19270072992700726
+  },
+  {
+    "question": "\u8def\u5f84\u89e3\u91cb",
+    "label": "\u660e\u786e\u7cfb\u7edf\u76ee\u6807\u3001\u6536\u96c6\u6570\u636e\u3001\u5206\u6790\u6570\u636e\u3001\u63d0\u51fa\u4f18\u5316\u5efa\u8bae\u3001\u5b9e\u65bd\u548c\u6d4b\u8bd5",
+    "votes": 1,
+    "penalty": 0.0072992700729927005,
+    "reward": 0.19270072992700726
+  },
+  {
+    "question": "the full problem",
+    "label": "29",
+    "votes": 1,
+    "penalty": 0.058394160583941604,
+    "reward": 0.14160583941605837
+  },
+  {
+    "question": "Let \\( f(n) \\) be a function defined for positive integers \\( n \\) such that \\( f(1) = 2 \\) and for all positive integers \\( n \\):\n\\[ f(n) = n^2 + f(n-1) - 2023 \\]\n\nFind the smallest positive integer \\( k \\) such that \\( f(k) > 5000 \\).",
+    "label": "86",
+    "votes": 1,
+    "penalty": 0.0072992700729927005,
+    "reward": 0.19270072992700726
+  },
+  {
+    "question": "the full problem",
+    "label": "731",
+    "votes": 1,
+    "penalty": 0.058394160583941604,
+    "reward": 0.14160583941605837
+  },
+  {
+    "question": "the full problem",
+    "label": "(1)Theparagraphneedstoberewrittenas:Althoughtheterm'femalerevolution'canbeambiguous,itgenerallyreferstomovementsseekinggreatermaterialandsocialequalityamongpostcolonialAfricanwomeninmedia.(2)Theconceptofa'femalerevolution'inpostcolonialAfricanmediaencompasseseffortstoachievematerialandsocialequality.Thesemovementsoftenaddressissuesbeyondtraditionalgenderroles,advocatingformorecomprehensivereformsinmediarepresentationandlaborconditions.(3)Initiativeisnecessaryforachievingsignificantchanges,butsometimestheseeffortsarechallengingduetothecomplexityandinterconnectednatureoftheissuesinvolved.Acoordinatedapproachinvolvingmultiplestakeholdersisoftenrequiredforeffectiveoutcomes.",
+    "votes": 1,
+    "penalty": 0.058394160583941604,
+    "reward": 0.14160583941605837
+  },
+  {
+    "question": "Let S_n be the sum of the first n terms of the sequence defined by a_k = 2^k + 2^-k, k >= 1. What is the remainder when S_12 is divided by 10?",
+    "label": "1",
+    "votes": 4,
+    "penalty": 0.0072992700729927005,
+    "reward": 0.7927007299270074
+  },
+  {
+    "question": "the full problem",
+    "label": "\\sum_{n=0}^{infinity}[(-1)^n*(2n-1)*p^[2n]*(1-p)^[2n]]=1/(1+2p*(1-p))",
+    "votes": 1,
+    "penalty": 0.058394160583941604,
+    "reward": 0.14160583941605837
+  },
+  {
+    "question": "Let \\( f: \\mathbb{R}^2 \\to \\mathbb{R} \\) be a twice continuously differentiable function defined by \\( f(x, y) = x^3 - 3xy^2 + y^3 \\). Determine whether there exists a point \\( (x_0, y_0) \\in \\mathbb{R}^2 \\) such that \\( f \\) has a critical point of order exactly 3 at \\( (x_0, y_0) \\). If such a point exists, explicitly find the coordinates of \\( (x_0, y_0) \\).",
+    "label": "(0,0)",
+    "votes": 7,
+    "penalty": 0.0072992700729927005,
+    "reward": 0.5927007299270074
+  }
+]

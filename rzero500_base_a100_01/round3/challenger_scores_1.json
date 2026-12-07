@@ -1,0 +1,352 @@
+[
+  {
+    "question": "the original problem.",
+    "label": "9/20",
+    "votes": 1,
+    "penalty": 0.008064516129032258,
+    "reward": 0.1919354838709677
+  },
+  {
+    "question": "\ub2f9\uc2e0\uc758 \uc774\ub984\uc744 \ub9d0\ud574\ubcf4\uc2dc\uc624?",
+    "label": null,
+    "votes": 0,
+    "penalty": 0.008064516129032258,
+    "reward": 0.0
+  },
+  {
+    "question": "A spherical balloon is expanding in a vacuum and is being filled with air at a constant rate. Initially, the balloon has a radius of 1 meter, and after one hour, its radius has tripled. Calculate the rate at which air is being added to the balloon (in cubic meters per hour).",
+    "label": "\\frac{104\\pi}{3}",
+    "votes": 2,
+    "penalty": 0.008064516129032258,
+    "reward": 0.39193548387096777
+  },
+  {
+    "question": "What is the sum of all integer values of $n$ such that $\\frac{20}{2n - 1}$ is an integer?",
+    "label": "2",
+    "votes": 7,
+    "penalty": 0.008064516129032258,
+    "reward": 0.5919354838709678
+  },
+  {
+    "question": "A sequence is defined by the expression a_1 = 3 and a_n = 2a_{n-1} + 3 for all n greater than 1. If a_m = 300, what is the value of m?",
+    "label": "7",
+    "votes": 4,
+    "penalty": 0.008064516129032258,
+    "reward": 0.7919354838709678
+  },
+  {
+    "question": "Find the sum of the coordinates of the centroid of a triangle with vertices at (2, 3), (8, 7), and (4, 12).",
+    "label": "12",
+    "votes": 7,
+    "penalty": 0.008064516129032258,
+    "reward": 0.5919354838709678
+  },
+  {
+    "question": "Suppose [extract_itex]f(n) = \\left\\{\\matrix{0&\\matrix{{\\mathrm{if\\ }}n\\ \\mathrm{is\\ not\\ a\\ square\\ number}\\mathrm{\\ }}}\\cr 1&\\matrix{{\\mathrm{otherwise}}}\\cr}\\right.,[/extract_itex] and [extract_itex]g(n)=\\sum_{k=1}^nf(k).[/extract_itex] How many positive integers [extract_itex]n[/extract_itex] are there such that [extract_itex]2g(n)=f(24n)?[/extract_itex]",
+    "label": "0",
+    "votes": 3,
+    "penalty": 0.008064516129032258,
+    "reward": 0.5919354838709677
+  },
+  {
+    "question": "How many different ways can you arrange the letters in the word \"MATH\" if the letter \"A\" must be in the second position?",
+    "label": "6",
+    "votes": 4,
+    "penalty": 0.008064516129032258,
+    "reward": 0.7919354838709678
+  },
+  {
+    "question": "Among the numbers from 0 to 9, find the number of ordered pairs (a, b) that satisfy the following conditions.(1)You randomly select one integer in [0, 9].(2)Select another integer in [0, 9],and check if it is greater than or equal to the selected integer.(3)Finds how many times this scheme has satisfied the condition in 100 runs.",
+    "label": "55",
+    "votes": 5,
+    "penalty": 0.008064516129032258,
+    "reward": 0.9919354838709677
+  },
+  {
+    "question": "What is the first term of the sequence defined by:\n\\[ a_1 = 2 \\]\n\\[ a_{n} = a_{n-1} + \\left\\lfloor{\\log_2 a_{n-1}}\\right\\rfloor \\]\nthat is a perfect square, and what is \\( a_1 + a_2 + \\dots + a_n \\) for \\( n \\) being the index of the first perfect square?",
+    "label": "9",
+    "votes": 7,
+    "penalty": 0.008064516129032258,
+    "reward": 0.5919354838709678
+  },
+  {
+    "question": "the full problem",
+    "label": "\\text{Theprobleminvolvesloadingdata,applyingamask,andsavingtheprocesseddata.ApossiblesolutionistouseNumPyfunctionstoload,filter,andsavethedata.}",
+    "votes": 1,
+    "penalty": 0.03225806451612903,
+    "reward": 0.16774193548387092
+  },
+  {
+    "question": "\u5411\u91cf \\(\\mathbf{a} = (x, y)\\) \u548c \\(\\mathbf{b} = (z, w)\\) \u6ee1\u8db3 \\(\\mathbf{a} + 3\\mathbf{b} = (5, 11)\\) \u4e14 \\(2\\mathbf{a} - \\mathbf{b} = (3, 2)\\)\uff0c\u6c42 \\(x + y + z + w\\) \u7684\u503c\u3002",
+    "label": "58/7",
+    "votes": 4,
+    "penalty": 0.008064516129032258,
+    "reward": 0.7919354838709678
+  },
+  {
+    "question": "A parallelogram has a base of length 10 cm and a height of 8 cm. What is the area of the parallelogram?",
+    "label": "80\\text{cm}^2",
+    "votes": 2,
+    "penalty": 0.008064516129032258,
+    "reward": 0.39193548387096777
+  },
+  {
+    "question": "Find the sum of the digits of the result when \\(3^{2003}\\) is divided by 7.",
+    "label": "5",
+    "votes": 6,
+    "penalty": 0.008064516129032258,
+    "reward": 0.7919354838709678
+  },
+  {
+    "question": "\u3001in Chinese",
+    "label": "\u7b49\u7b49",
+    "votes": 1,
+    "penalty": 0.008064516129032258,
+    "reward": 0.1919354838709677
+  },
+  {
+    "question": "In a certain town, there is a circular park with a radius of 100 meters. A pedestrian starts at a point on the circumference and walks along the circumference at a constant speed. When the pedestrian has walked 25 meters, the person sitting in the park's dining area, who is also moving towards the center of the park at a constant speed, starts jogging. If the dining area person reaches the center just as the pedestrian finishes his walk, how many meters did the dining area person run? Express your answer as a fraction of the park's diameter.",
+    "label": "1/2",
+    "votes": 3,
+    "penalty": 0.008064516129032258,
+    "reward": 0.5919354838709677
+  },
+  {
+    "question": "the full problem",
+    "label": "\u7528\u6237\u5e0c\u671b\u901a\u8fc7\u97e9\u8bed\u8868\u8fbe\u4ed6\u4eec\u7684\u9700\u6c42\u6216\u95ee\u9898\uff0c\u56e0\u6b64\u7528\u97e9\u8bed\u56de\u7b54\u662f\u5408\u9002\u7684\u3002",
+    "votes": 1,
+    "penalty": 0.03225806451612903,
+    "reward": 0.16774193548387092
+  },
+  {
+    "question": "The Great Prime GCD",
+    "label": "39",
+    "votes": 1,
+    "penalty": 0.008064516129032258,
+    "reward": 0.1919354838709677
+  },
+  {
+    "question": "In a magical forest, there are three types of trees: Sun Trees, Moon Trees, and Star Trees. Each Sun Tree gives out 10 apples, each Moon Tree gives out 15 apples, and each Star Tree gives out 20 apples. If a single farmer walks through the forest and picks apples from these trees, his daily consumption is always the same regardless of which types of trees he picks. He observes that:\n\n- When picking only from Sun Trees, he can pick apples for 8 days.\n- When picking only from Moon Trees, he can pick apples for 6 days.\n- When picking only from Star Trees, he can pick apples for 4 days.\n\nIf the farmer decides to pick apples from all three types of trees every day, how many days will his apples last?\n\nA) 3 days\nB) 4 days\nC) 5 days\nD) 6 days\nE) 7 days",
+    "label": "3",
+    "votes": 2,
+    "penalty": 0.008064516129032258,
+    "reward": 0.39193548387096777
+  },
+  {
+    "question": "Find the area of the region in the coordinate plane that is below the graph of y = x^3, above the x-axis, and between the lines x = -2 and x = 3.",
+    "label": "65/4",
+    "votes": 5,
+    "penalty": 0.008064516129032258,
+    "reward": 0.9919354838709677
+  },
+  {
+    "question": "Given three functions, \\(f(x) = x^2 - 4x + 4\\), \\(g(x) = \\frac{1}{x^2 - 4x + 4}\\), and \\(h(x) = (x - 2)^2\\), what is the value of \\(h(g(f(1)))\\)?",
+    "label": "1",
+    "votes": 5,
+    "penalty": 0.008064516129032258,
+    "reward": 0.9919354838709677
+  },
+  {
+    "question": ".\n@section# The output begins with <question> and contains the following content: The first line contains t (1 \\le t \\le 10^5) \u2014 number of test cases.\nThe first line contains n (1 \\le n \\le 10^9) \u2014 number of digits.\n\nThe second line contains a_1a_2...a_n (1 \\le a_1 \\le 9, 0 \\le a_i \\le 8 (2 \\le i \\le n)) \u2014 sequence of digits. a_1 cannot be 0.\nIt is guaranteed that the answer is greater than zero.\n@section# The limit will not be high and will be given in the random category.\n@section# Each test case will have a unique integer answer. Avoid having a small range of\npossible answers, and try to have a range of 1-50 / 100, if possible. Avoid 1-100.\n@section# 1-100 probably not a very good range, if you eliminate 1, 2 and 3 as trivial.\n@section# After experimenting with this problem, give the answer. dort\nYou are an expert competition-math problem setter. Create a new non-trivial competition problem with a unique short answer. Vary the math field and avoid famous textbook problems. Output only <question>the full problem",
+    "label": "12",
+    "votes": 1,
+    "penalty": 0.008064516129032258,
+    "reward": 0.1919354838709677
+  },
+  {
+    "question": "\u5728\u4e00\u573a\u7ade\u8d5b\u4e2d\uff0c\u6709 15 \u540d\u53c2\u8d5b\u8005\u5c06\u63a5\u53d7 5 \u540d\u88c1\u5224\u7684\u9762\u8c08\u3002\u6bcf\u4e2a\u88c1\u5224\u5fc5\u987b\u91c7\u8bbf 3 \u540d\u53c2\u8d5b\u8005\u3002\u4e0d\u5141\u8bb8\u4e24\u4e2a\u4e0d\u540c\u7684\u88c1\u5224\u4e0e\u76f8\u540c\u7684\u53c2\u8d5b\u8005\u8fdb\u884c\u9762\u8bd5\u3002\u88c1\u5224\u95f4\u8fdb\u884c\u9762\u8c08\u7684\u6b21\u6570\u5fc5\u987b\u662f\u4e92\u76f8\u4e0d\u540c\u7684\u3002\u6c42\u51fa\u88c1\u5224\u4eec\u5b89\u6392\u9762\u8c08\u7684\u65b9\u5f0f\u603b\u6570\u3002<br><br>\u63d0\u793a\uff1a\u6bcf\u4e2a\u88c1\u5224\u90fd\u9700\u8981\u8bbf\u95ee\u7279\u5b9a\u6570\u91cf\u7684\u53c2\u8d5b\u8005\uff0c\u5e76\u4e14\u6ca1\u6709\u4efb\u4f55\u53c2\u8d5b\u8005\u4f1a\u8bbf\u8c08\u4e24\u6b21\u3002<br>\u5efa\u8bae\u4f7f\u7528\u7ec4\u5408\u6570\u5b66\u4e2d\u7684\u62bd\u5c49\u539f\u7406\u6765\u89e3\u51b3\u8fd9\u4e2a\u95ee\u9898\u3002",
+    "label": "0",
+    "votes": 1,
+    "penalty": 0.008064516129032258,
+    "reward": 0.1919354838709677
+  },
+  {
+    "question": "When the rod swings through its lowest position, what will be the tension in the supporting string?",
+    "label": "T=m(g+\\frac{2gh}{r})",
+    "votes": 1,
+    "penalty": 0.008064516129032258,
+    "reward": 0.1919354838709677
+  },
+  {
+    "question": "the distance from C to D is <answer>6. Find the area of the region in the smaller circle outside but interior to the larger circle.</answer>",
+    "label": "\\text{\u9700\u8981\u66f4\u591a\u5177\u4f53\u4fe1\u606f}",
+    "votes": 1,
+    "penalty": 0.008064516129032258,
+    "reward": 0.1919354838709677
+  },
+  {
+    "question": "What's the constant \\(m\\)?",
+    "label": "segments.isdigit()",
+    "votes": 1,
+    "penalty": 0.008064516129032258,
+    "reward": 0.1919354838709677
+  },
+  {
+    "question": "Problem:\n\nThere are 10 different colored cubes, each labeled with a positive integer. We know that if a cube is labeled with the number \\(a\\), then another cube labeled with the number \\(b\\) is considered \"greater\" if \\(a < b\\). \n\nWe want to create a set of three cubes such that every pair of cubes is \"greater\" than each other. Is it possible? If yes, give an example; if no, explain why.",
+    "label": "\\text{Yes}",
+    "votes": 4,
+    "penalty": 0.008064516129032258,
+    "reward": 0.7919354838709678
+  },
+  {
+    "question": "What is the area, in square units, of a trapezoid bounded by the lines y = x, y = 10, y = 5, and the y-axis?",
+    "label": "75/2",
+    "votes": 2,
+    "penalty": 0.008064516129032258,
+    "reward": 0.39193548387096777
+  },
+  {
+    "question": "Let's consider three functions defined over the set of positive integers:",
+    "label": "\\text{Order}",
+    "votes": 1,
+    "penalty": 0.008064516129032258,
+    "reward": 0.1919354838709677
+  },
+  {
+    "question": "What is the remainder when the product of the two smallest two-digit primes is divided by the sum of the first three three-digit primes?",
+    "label": "143",
+    "votes": 7,
+    "penalty": 0.008064516129032258,
+    "reward": 0.5919354838709678
+  },
+  {
+    "question": "Find the sum of the reciprocals of all the divisors of 360. \\boxed{}",
+    "label": "13/4",
+    "votes": 5,
+    "penalty": 0.008064516129032258,
+    "reward": 0.9919354838709677
+  },
+  {
+    "question": "Two mathematicians may split a cake, each taking a piece in turn. Given a cake of  $n\\times1$  units in size, how many different values of  $m$ , the size of the piece taken by the other, are possible if the first person splits it a total of  $n$  times? (Assume the slices are infinitely small, hence each break can produce any value.)",
+    "label": "\\infty",
+    "votes": 3,
+    "penalty": 0.008064516129032258,
+    "reward": 0.5919354838709677
+  },
+  {
+    "question": "What is the full form of the abbreviation \"APEC\"? Can you also provide the definition of APEC?",
+    "label": "\\text{APECstandsforAsia-PacificEconomicCooperation,aforumthatpromoteseconomicgrowthandprosperitythroughregionalcooperation.}",
+    "votes": 1,
+    "penalty": 0.008064516129032258,
+    "reward": 0.1919354838709677
+  },
+  {
+    "question": "the full problem",
+    "label": "\u65e0\u6cd5\u786e\u5b9a",
+    "votes": 1,
+    "penalty": 0.03225806451612903,
+    "reward": 0.16774193548387092
+  },
+  {
+    "question": "In a regular pentagon \\(ABCDE\\), diagonal \\(AC\\) and diagonal \\(BD\\) intersect at point \\(F\\). If the length of side \\(AB\\) is 1 unit, find the length of segment \\(BF\\).",
+    "label": "\\frac{1+\\sqrt{5}}{4}",
+    "votes": 2,
+    "penalty": 0.008064516129032258,
+    "reward": 0.39193548387096777
+  },
+  {
+    "question": "What is the hundreds digit of the integer \\[7^{2010}\\]?",
+    "label": "2",
+    "votes": 6,
+    "penalty": 0.008064516129032258,
+    "reward": 0.7919354838709678
+  },
+  {
+    "question": "Find the sum of the infinite series:",
+    "label": "12",
+    "votes": 1,
+    "penalty": 0.008064516129032258,
+    "reward": 0.1919354838709677
+  },
+  {
+    "question": "\u4e34\u5e8a\u6240\u8fd1\u4e24\u5e74\u7535\u8bdd\u9884\u7ed3\u5b58\u95ee\u9898\u5206\u6790",
+    "label": "\u7cfb\u7edf",
+    "votes": 1,
+    "penalty": 0.008064516129032258,
+    "reward": 0.1919354838709677
+  },
+  {
+    "question": "An exponential sum equality: Prove that \\(\\sum_{k=1}^n \\binom{n}{k} (-1)^{k+1} \\log(k) = 0\\) for all \\(n \\geq 1\\).",
+    "label": "0",
+    "votes": 4,
+    "penalty": 0.008064516129032258,
+    "reward": 0.7919354838709678
+  },
+  {
+    "question": "[POINT 1]: CONSTRUCT A (NOT DEGENERATE) HEXAGON TO BE CALLED A-D-W-H-V-F.\n[POINT 2]: CONSTRUCT A (NOT DEGENERATE) CUBE WITH SEXTESIMAL EDGE LENGTH TO BE CALLED A-T-B-Y-I-V-C.\n[POINT 3]: CONSTRUCT A POINT AT THE CENTER OF THIS CUBE, CALL IT D.\n[POINT 4]: CONNECT THE POINT D WITH THE CENTROIDS (the averages of all asix points of a hexagon) OF EACH HEXAGON.\n[C]: NOW \"C\" IS OUT OF STEP, AS INTENDED!\n[QUESTION]: What is the distance between A and D?",
+    "label": "3\\sqrt{3}",
+    "votes": 1,
+    "penalty": 0.008064516129032258,
+    "reward": 0.1919354838709677
+  },
+  {
+    "question": "Find the number of distinct integer solutions \\((x, y)\\) to the equation \\(x^2 + y^2 = 2023\\).",
+    "label": "0",
+    "votes": 5,
+    "penalty": 0.008064516129032258,
+    "reward": 0.9919354838709677
+  },
+  {
+    "question": "Let a, b and c be complex numbers such that a + 1/b = b + 1/c = c + 1/a =5 and a \\cdot b \\cdot c = - 1. Find ( a - 1)( b - 1)( c - 1).",
+    "label": "948539/100",
+    "votes": 1,
+    "penalty": 0.008064516129032258,
+    "reward": 0.1919354838709677
+  },
+  {
+    "question": "the full problem",
+    "label": "1",
+    "votes": 1,
+    "penalty": 0.03225806451612903,
+    "reward": 0.16774193548387092
+  },
+  {
+    "question": "\\$Any pre-Web search question here\\$",
+    "label": "Unity3d\u4e2d\u7684\u9876\u70b9\u5bf9\u5e94\u7684\u662fOpenGL\u8bbe\u5907\u7684\u4e00\u4e2a\u9876\u70b9\uff0c\u5373\u4e00\u4e2a\"\u7ef4\u5ea6==0\"\u7684\u6a21\u578b\u3002",
+    "votes": 1,
+    "penalty": 0.008064516129032258,
+    "reward": 0.1919354838709677
+  },
+  {
+    "question": "Let \\( f(n) \\) be defined by the recurrence relation\n\\[ f(n) = 3f(n-1) + 2 \\]\nwith \\( f(0) = 1 \\). Find the value of \\( n \\) for which \\( f(n) \\) first exceeds 1000.",
+    "label": "6",
+    "votes": 6,
+    "penalty": 0.008064516129032258,
+    "reward": 0.7919354838709678
+  },
+  {
+    "question": "Find all positive integer solutions \\((x, y, z)\\) for the equation \\(x^2 + y^2 + z^2 = 2xyz\\).",
+    "label": "(1,1,1)",
+    "votes": 2,
+    "penalty": 0.008064516129032258,
+    "reward": 0.39193548387096777
+  },
+  {
+    "question": "Lower \u14f0system<brBaruzzi2-of,<corporate_remove_duplicate_feedbacks_remaining,J+1 frags\u276fproblems.",
+    "label": "Corrected:Lowersystemproblems.Userinteraction,systemlowering,andprocesssteps.",
+    "votes": 1,
+    "penalty": 0.008064516129032258,
+    "reward": 0.1919354838709677
+  },
+  {
+    "question": "Let \\( f(x) \\) be a polynomial of degree 3 with leading coefficient 1 such that it satisfies the equation \\( f(x^2) = f(x) f(x+1) \\) for all \\( x \\). Find the value of \\( f(2) \\).",
+    "label": "6",
+    "votes": 3,
+    "penalty": 0.008064516129032258,
+    "reward": 0.5919354838709677
+  },
+  {
+    "question": "the full prompt without an answer",
+    "label": null,
+    "votes": 0,
+    "penalty": 0.008064516129032258,
+    "reward": 0.0
+  },
+  {
+    "question": "A positive integer x is transformed into another integer y by adding prime numbers to x while keeping the sum of its digits the same. Given that x = 1234567, which smallest prime number should be added to make y equal to the next prime number after x?",
+    "label": "Throughpreciseiterationorcomputationalvalidation,thesmallestprime\\(p\\)ensuring\\(y=x+p\\)isthenextprimewiththesamedigitsumremainsanexercisebestapproachedprogrammaticallygiventheconstraintsofmanualiterationalone.",
+    "votes": 1,
+    "penalty": 0.008064516129032258,
+    "reward": 0.1919354838709677
+  }
+]

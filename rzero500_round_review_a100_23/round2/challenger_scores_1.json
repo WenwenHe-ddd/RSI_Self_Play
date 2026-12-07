@@ -1,0 +1,352 @@
+[
+  {
+    "question": "A princess disguised as a cat has to cross a river twice and then get past a gate guarded by two cunning guard dogs. It takes her 4 points to cross the first river and 4.5 points to cross the second river. To get past the gate, she needs 8 points in total. Does the princess have enough points to cross both rivers and get past the gate? If not, how many more points does she need?",
+    "label": "9/2",
+    "votes": 1,
+    "penalty": 0.0055248618784530384,
+    "reward": 0.19447513812154693
+  },
+  {
+    "question": "What is the largest positive integer \\(n\\) less than 100 for which the base-\\(n\\) number 123 is divisible by 3?",
+    "label": "99",
+    "votes": 3,
+    "penalty": 0.0055248618784530384,
+    "reward": 0.594475138121547
+  },
+  {
+    "question": "Consider the nonlinear system of differential equations:\n\ndx/dt = y + x(1 - x^2 - y^2)\ndy/dt = x(1 - x^2 - y^2)\n\nShow that the solution curves of this system are ellipses centered at the origin. Find the major and minor axes of the ellipse passing through the point (0, 1).",
+    "label": "2",
+    "votes": 1,
+    "penalty": 0.0055248618784530384,
+    "reward": 0.19447513812154693
+  },
+  {
+    "question": "Consider the polynomial $P(x) = x^3 + ax^2 + bx + c$ where $a, b, c$ are integers. If $P(1) = 0$ and $P(P(1)) = 1$, find the value of $c$. Your answer should be in the form of a single number.",
+    "label": "1",
+    "votes": 7,
+    "penalty": 0.0055248618784530384,
+    "reward": 0.5944751381215471
+  },
+  {
+    "question": "A spinner with four equally spaced regions is used in a game. If the spinner is spun twice, what is the probability that the sum of the numbers from the two spins is 5? Express your answer as a common fraction.",
+    "label": "1/4",
+    "votes": 7,
+    "penalty": 0.0055248618784530384,
+    "reward": 0.5944751381215471
+  },
+  {
+    "question": "What is the cosine of an angle that is zero degrees?",
+    "label": "1",
+    "votes": 1,
+    "penalty": 0.0055248618784530384,
+    "reward": 0.19447513812154693
+  },
+  {
+    "question": "Let $a$, $b$, and $c$ be positive integers satisfying $ab - c \\cdot 2^{a-1} = bc - a \\cdot 2^{b-1} = ca - b \\cdot 2^{c-1}$. Determine the smallest value of $abc$.",
+    "label": "1",
+    "votes": 2,
+    "penalty": 0.0055248618784530384,
+    "reward": 0.394475138121547
+  },
+  {
+    "question": "Find all positive integers  $n$  such that  $3^n + n^2$  is a perfect square. How many such  $n$  are there?",
+    "label": "2",
+    "votes": 6,
+    "penalty": 0.0055248618784530384,
+    "reward": 0.794475138121547
+  },
+  {
+    "question": "Full question",
+    "label": "2\\text{lines}",
+    "votes": 1,
+    "penalty": 0.0055248618784530384,
+    "reward": 0.19447513812154693
+  },
+  {
+    "question": "Imagine you have a pack of cards. You start with 1 card. In the first round, you double the number of cards. In the second round, you add 3 new cards. How many cards do you have in the third round if you triple the number of cards then?",
+    "label": "15",
+    "votes": 3,
+    "penalty": 0.0055248618784530384,
+    "reward": 0.594475138121547
+  },
+  {
+    "question": "What is the smallest positive integer \\( n \\) such that \\( n \\) is a multiple of both 24 and 90?",
+    "label": "360",
+    "votes": 8,
+    "penalty": 0.0055248618784530384,
+    "reward": 0.3944751381215469
+  },
+  {
+    "question": "the full problem",
+    "label": "158037/25000",
+    "votes": 1,
+    "penalty": 0.022099447513812154,
+    "reward": 0.1779005524861878
+  },
+  {
+    "question": "Find all positive integers \\( n \\) such that \\( n^2 - n + 1 \\) is a prime number and \\( n^3 + n^2 + 1 \\) is a perfect cube.",
+    "label": "\\emptyset",
+    "votes": 2,
+    "penalty": 0.0055248618784530384,
+    "reward": 0.394475138121547
+  },
+  {
+    "question": "Five friends each took out their full lines of credit. If the agreed upon payments were $300 per month for ten years, how much money did the five friends take out together in a month?",
+    "label": "1500",
+    "votes": 2,
+    "penalty": 0.0055248618784530384,
+    "reward": 0.394475138121547
+  },
+  {
+    "question": "Pan in front:",
+    "label": "Thetextisunclearandfragmented,requiringfurthercontextorclarificationforcoherentinterpretation.",
+    "votes": 1,
+    "penalty": 0.0055248618784530384,
+    "reward": 0.19447513812154693
+  },
+  {
+    "question": "\ub2f9\uc2e0\uc758 \uc774\ub984\uc744 \ub9d0\ud574\ubcf4\uc2dc\uc624?",
+    "label": "\uc800\ub294\"\"sistems\"\"\uac00\ub9de\uc2b5\ub2c8\ub2e4.",
+    "votes": 1,
+    "penalty": 0.0055248618784530384,
+    "reward": 0.19447513812154693
+  },
+  {
+    "question": "A square has a side length of 4 units. If you inscribe a circle in this square, what is the total area of the square that is outside the circle? Round your answer to two decimal places.",
+    "label": "343/100",
+    "votes": 2,
+    "penalty": 0.0055248618784530384,
+    "reward": 0.394475138121547
+  },
+  {
+    "question": "What is the sum of all the positive integral solutions less than or equal to 20 of the equation \\((x-6)(x+8) = 0\\)?",
+    "label": "6",
+    "votes": 8,
+    "penalty": 0.0055248618784530384,
+    "reward": 0.3944751381215469
+  },
+  {
+    "question": "A sequence is defined by the expression a_1 = 3 and a_n = 2a_{n-1} + 3 for all n greater than 1. If a_m = 3003, what is the value of m?",
+    "label": "10",
+    "votes": 3,
+    "penalty": 0.0055248618784530384,
+    "reward": 0.594475138121547
+  },
+  {
+    "question": "Find the sum of the coordinates of the centroid of a triangle with vertices at (2, 3), (8, 7), and (4, 12).",
+    "label": "12",
+    "votes": 7,
+    "penalty": 0.0055248618784530384,
+    "reward": 0.5944751381215471
+  },
+  {
+    "question": "How many different ways can you arrange the letters in the word \"MATH\" if the letter \"A\" must be in the second position?",
+    "label": "6",
+    "votes": 8,
+    "penalty": 0.0055248618784530384,
+    "reward": 0.3944751381215469
+  },
+  {
+    "question": "the full problem",
+    "label": "\\text{Frictionintroducedbyrecentusersinthesystemnecessitatesanalysisforresolution.}",
+    "votes": 1,
+    "penalty": 0.022099447513812154,
+    "reward": 0.1779005524861878
+  },
+  {
+    "question": "A parallelogram has a shorter side of 4 units and a longer side of 8 units. The height drawn to the longer side measures 5 units. Find the area of this parallelogram.",
+    "label": "40",
+    "votes": 6,
+    "penalty": 0.0055248618784530384,
+    "reward": 0.794475138121547
+  },
+  {
+    "question": "In a certain country, there are 10 cities connected by roads in such a way that each city is directly connected to exactly 6 other cities. A traveler wants to visit all 10 cities exactly once, starting and ending at the same city, but he cannot travel on any road twice. Is it possible for the traveler to complete this journey? If yes, find the number of distinct ways the traveler can complete the journey. If no, explain why not.\n\nNote: The cities form a graph where vertices represent cities and edges represent roads. The traveler's journey is a cycle that visits each vertex exactly once.",
+    "label": "\\text{Yes}",
+    "votes": 3,
+    "penalty": 0.0055248618784530384,
+    "reward": 0.594475138121547
+  },
+  {
+    "question": "The Great Prime GCD",
+    "label": "\\text{Thecodewillreturntheproductofallprimenumbersfrom2to1,000,000.}",
+    "votes": 1,
+    "penalty": 0.0055248618784530384,
+    "reward": 0.19447513812154693
+  },
+  {
+    "question": "In a magical forest, there is a mystical fountain that dispenses water in a very peculiar way: It fills a watermelon scale with the number of liters of water that corresponds to the missing digit in a friend's forgotten phone number. If one day, the friend's phone number was partially remembered as 1_8-23-_4, and the amount of water on the scale was 7 liters, what was the full phone number?",
+    "label": "178-23-74",
+    "votes": 3,
+    "penalty": 0.0055248618784530384,
+    "reward": 0.594475138121547
+  },
+  {
+    "question": "Find the area of the region in the coordinate plane that is below the graph of y = x^3, above the x-axis, and between the lines x = -2 and x = 3.",
+    "label": "97/4",
+    "votes": 3,
+    "penalty": 0.0055248618784530384,
+    "reward": 0.594475138121547
+  },
+  {
+    "question": "Given three functions, \\(f(x) = x^2 + 2x + 1\\), \\(g(x) = 3x + 2\\), and \\(h(x) = 4 - x\\), find the value of \\(x\\) for which the product \\(f(x) \\cdot g(x) \\cdot h(x) = 24\\). Enter your answer in the form of an ordered pair (x, y), where y is the corresponding value of \\(f(x) \\cdot g(x) \\cdot h(x)\\) that equals 24.",
+    "label": "f(-\\frac{1}{2})=-\\frac{a}{2}+4",
+    "votes": 1,
+    "penalty": 0.0055248618784530384,
+    "reward": 0.19447513812154693
+  },
+  {
+    "question": "What is the smallest positive integer \\( n \\) such that \\( n^3 + 2n^2 - 5n - 6 \\) is divisible by 5?",
+    "label": "2",
+    "votes": 9,
+    "penalty": 0.0055248618784530384,
+    "reward": 0.19447513812154693
+  },
+  {
+    "question": "A sequence of positive real numbers \\(a_1, a_2, \\ldots, a_n\\) satisfies the following property: For every pair of indices \\(i\\) and \\(j\\) (with \\(1 \\leq i < j \\leq n\\)), the sum \\(a_i + a_j\\) is an integer. Moreover, the sequence \\(a_1, \\ldots, a_n\\) is such that the product \\(a_1 \\cdot a_2 \\cdot \\ldots \\cdot a_n\\) is a power of \\(2\\). \n\nGiven that for \\(n = 2024\\), the smallest possible value of \\(a_1 + a_2 + \\ldots + a_{2024}\\) is 5060, determine the number of sequences \\(a_1, a_2, \\ldots, a_{2024}\\) that satisfy these conditions.",
+    "label": "1",
+    "votes": 5,
+    "penalty": 0.0055248618784530384,
+    "reward": 0.994475138121547
+  },
+  {
+    "question": "What is the remainder when $2^{49}$ is divided by $59$?",
+    "label": "31",
+    "votes": 3,
+    "penalty": 0.0055248618784530384,
+    "reward": 0.594475138121547
+  },
+  {
+    "question": "Find the smallest positive integer $n$ such that $\\binom{n}{20} > \\binom{n-1}{19} + 2 \\binom{n-2}{19} + 3 \\binom{n-3}{19} + \\cdots + 20 \\binom{3}{19}.$",
+    "label": "21",
+    "votes": 2,
+    "penalty": 0.0055248618784530384,
+    "reward": 0.394475138121547
+  },
+  {
+    "question": "Math problem",
+    "label": "x=2",
+    "votes": 2,
+    "penalty": 0.0055248618784530384,
+    "reward": 0.394475138121547
+  },
+  {
+    "question": "the full problem",
+    "label": "system",
+    "votes": 1,
+    "penalty": 0.022099447513812154,
+    "reward": 0.1779005524861878
+  },
+  {
+    "question": "What is the greatest integer less than or equal to 47/11?",
+    "label": "4",
+    "votes": 4,
+    "penalty": 0.0055248618784530384,
+    "reward": 0.794475138121547
+  },
+  {
+    "question": "Find the sum of the first 20 terms of the arithmetic sequence where the first term is \\(3\\) and the common difference is \\(4\\).",
+    "label": "820",
+    "votes": 9,
+    "penalty": 0.0055248618784530384,
+    "reward": 0.19447513812154693
+  },
+  {
+    "question": "The number of ordered pairs \\((a, b)\\) is \\(\\boxed{7}\\)",
+    "label": "7",
+    "votes": 4,
+    "penalty": 0.0055248618784530384,
+    "reward": 0.794475138121547
+  },
+  {
+    "question": "Consider a school with a special first day for new students. To welcome them, the school decided that every student will bring an equal number of treats to share. On the day, Sarah brings 50 cookies and decides to distribute them equally among her 5 friends, including herself. If each person after a certain point receives an additional cookie every hour, and after 2 hours each received a total of 13 cookies, calculate the number of cookies the last student received after the distribution. The choices are a) 6, b) 7, c) 8, d) 9, e) 10.",
+    "label": "9",
+    "votes": 2,
+    "penalty": 0.0055248618784530384,
+    "reward": 0.394475138121547
+  },
+  {
+    "question": "A high school mathematics competition involves a puzzle where contestants must find the value of $a + b + c$ given the polynomial equation $x^3 - 2x^2 - 5x + 6 = 0$, where $x = a, b,$ and $c$. Additionally, contestants are asked to prove that the roots of this polynomial are all real and distinct. What is the value of $a + b + c$?",
+    "label": "2",
+    "votes": 6,
+    "penalty": 0.0055248618784530384,
+    "reward": 0.794475138121547
+  },
+  {
+    "question": "Find all real numbers \\( x \\) such that \\( x^3 - 3x^2 + x - 1 = 0 \\).",
+    "label": "2531/1000",
+    "votes": 1,
+    "penalty": 0.0055248618784530384,
+    "reward": 0.19447513812154693
+  },
+  {
+    "question": "the full problem",
+    "label": "\\frac{\\pi^2}{6}",
+    "votes": 1,
+    "penalty": 0.022099447513812154,
+    "reward": 0.1779005524861878
+  },
+  {
+    "question": "Let $a, b$, and $c$ be real numbers such that the two quadratic equations \\[\na x^2 + b x + c = 0\n\\]and\\[\nc x^2 + b x + a = 0\n\\]have a common real root. What is the maximum possible value of\\[\n\\frac{b + c}{a + b + c} ?\n\\]",
+    "label": "1",
+    "votes": 3,
+    "penalty": 0.0055248618784530384,
+    "reward": 0.594475138121547
+  },
+  {
+    "question": "There are 6 islands, of which 3 are rangerless and 3 have rangers on the ground. The border between a rangerless island and a rangers' island is patrolled by 2 rangers, while the border between two rangerless islands is patrolled by 1 ranger. The southern border is guarded by a single ranger. It can be proven that it is possible to place a total of 23 rangers on the 6 islands so that everyone is on guard. How many rangers are on each rangerless island?",
+    "label": "4",
+    "votes": 1,
+    "penalty": 0.0055248618784530384,
+    "reward": 0.19447513812154693
+  },
+  {
+    "question": "Find the value of the following integral: $\\int_{0}^{\\pi/2} \\frac{ \\sin^4 x }{\\sin^4 x + \\cos^4 x} dx$. Express your answer as a common fraction.",
+    "label": "\\frac{\\pi}{4}",
+    "votes": 7,
+    "penalty": 0.0055248618784530384,
+    "reward": 0.5944751381215471
+  },
+  {
+    "question": "Let \\( f(x) \\) be a real-valued function defined for all real numbers \\( x \\) such that \\( f(1) = 1 \\) and\n\\[ f(x + y) = f(x) f(y) - x^2 y^2 \\]\nfor all real numbers \\( x \\) and \\( y \\). Find the value of \\( f(3) \\).",
+    "label": "-4",
+    "votes": 7,
+    "penalty": 0.0055248618784530384,
+    "reward": 0.5944751381215471
+  },
+  {
+    "question": "(a) It turns out that \\frac{\\int_{0}^{\\ln n} e^x dx}{\\sum_{k=1}^n \\frac{1}{n}} converges to positive constant for positive n. Compute this constant. (b) Find all real numbers c>0 such that 2\\int_{0}^{c}e^{-x} dx = \\sum_{k=1}^{\\infty}e^{-k}",
+    "label": "n",
+    "votes": 1,
+    "penalty": 0.0055248618784530384,
+    "reward": 0.19447513812154693
+  },
+  {
+    "question": "Which of the following two numbers is larger?\n\\begin{align*}\nA & = 3^{\\frac{1}{1001}} + 3^{-\\frac{1}{1001}} \\text{ and} \\\\\nB & = 2^{\\frac{1}{1001}} + 2^{-\\frac{1}{1001}}.\n\\end{align*}",
+    "label": "A",
+    "votes": 5,
+    "penalty": 0.0055248618784530384,
+    "reward": 0.994475138121547
+  },
+  {
+    "question": "In the three-dimensional coordinate system, the line $l$ is given as $\\mathbf{r}(t) = (1 + 2t, 3 - t, -t)$. Point $P$ is located on line $l$, and point $Q$ is found in the $xy$-plane. How many distinct lines $L$ in the three-dimensional space $S^2$ can be determined by pairs of points $P$ and $Q$, where $P \\neq Q$?",
+    "label": "\\infty",
+    "votes": 7,
+    "penalty": 0.0055248618784530384,
+    "reward": 0.5944751381215471
+  },
+  {
+    "question": "\u4e09\u4e2a\u4ed6 \u7684\u96c6\u5408\u4f5c\u4e3a\u4e00\u4e2a\u4fdd\u9669\u5206\u6563\u98ce\u9669\uff0c\u4f46\u4e0d\u5e78\u5bfc\u81f4\u4e24\u4e2a\u610f\u5916\u4e8b\u6545\u3002\u4e00\u7ea7\u4fdd\u9669\u4eba\u5199\u8d54\u507f\u989dX\uff0c\u7b2c\u4e8c\u4e2a\u4fdd\u9669\u4eba\u5199\u8d54\u507f\u989dY\u3002\u5bf9\u4e8e\u4e24\u4e2a\u4fdd\u9669\uff0c\u8d54\u507f\u989d\u7684\u51fd\u6570\u4e3amax(X\u2212c1,0)+max(Y\u2212c2,0)\uff0c\u5047\u8bbeX,Y\u662f\u72ec\u7acb\u7684\u540c\u4e00\u6307\u6570\u5206\u5e03 \uff0c\u03c3 \u3002\u73b0\u5728\u8ba9\u8fd9\u4e9b\u7d22\u8d54\u5728\u4e24\u4e2a\u4fdd\u9669\u516c\u53f8\u4e4b\u95f4\u6309\u8d54\u507f\u9650\u989d\u03b71\u548c\u03b72\u3002\u7528\u5355\u53d8\u91cf\u5fae\u79ef\u5206\u548c\u79ef\u5206\u6765\u89e3\u8fd9\u4e2a\u95ee\u9898\uff0c\u5199\u51fa\u4e00\u4e2ax\u548cy\u7a7a\u95f4\u4e2d\u7684\u533a\u57df \u56e0\u4e3a\u4efb\u4f55\u7ed9\u5b9a\u7684\u4e00\u4e9b\u4fdd\u9669\u516c\u53f8\u4e5f\u6309\u7167\u4e24\u8005\u4e4b\u95f4\u7684\u7d22\u8d54\u6765\u8d54\u507f\u6781\u9650\u3002\u8be2\u95ee\u6781\u9650\u548c\u7d22\u8d54\u90fd\u4f4e\u7684\u4e00\u4e9b\u4f8b\u5b50",
+    "label": "E[\\text{\u8d54\u507f\u989d}]=2(e^{-\\lambdac_1}(-\\frac{\\eta_1e^{-\\lambda\\eta_1}}{\\lambda}+\\frac{1-e^{-\\lambda\\eta_1}}{\\lambda^2})+\\eta_1e^{-\\lambda(c_1+\\eta_1)})",
+    "votes": 1,
+    "penalty": 0.0055248618784530384,
+    "reward": 0.19447513812154693
+  },
+  {
+    "question": "The first term of the sequence is $a_1$, and the $k$-th term is determined by the recurrence relation $a_k=2a_{k-1}+k$. Given that $a_1=1$, find the sum of the first $n$ terms of this sequence for $n=2023$ using the given information.",
+    "label": "39785790474392734369987535087823402509027253536946608887530511042680862777116099387524086330967948439065942190181753090136496105\\ldots29897920735210537223525899783108376707564717201299799457766277417690085768207320818790900735192972188918638683067577271442436858",
+    "votes": 1,
+    "penalty": 0.0055248618784530384,
+    "reward": 0.19447513812154693
+  }
+]

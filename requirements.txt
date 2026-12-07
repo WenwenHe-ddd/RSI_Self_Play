@@ -1,0 +1,5 @@
+vllm==0.10.2
+transformers==4.55.4
+peft==0.17.1
+nltk==3.9.2
+scikit-learn==1.7.2

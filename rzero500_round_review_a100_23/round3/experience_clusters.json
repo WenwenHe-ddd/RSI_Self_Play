@@ -1,0 +1,40 @@
+[
+  {
+    "inquiries": [
+      "candidate-139",
+      "candidate-361"
+    ],
+    "method": "nested_evaluation",
+    "experience": "For a composed function, evaluate the innermost input first and substitute the result into the outer function. Check each intermediate input is in its domain.",
+    "usable": true,
+    "representative_question": "Let \\( f: \\mathbb{Z}^+ \\to \\mathbb{Z}^+ \\) be a function defined on the positive integers such that\n\\[ f(1) = 1 \\]\nand\n\\[ f(n) + f(n + 1) + f(f(n)) = 3n + 1 \\]\nfor all positive integers \\( n \\). Find \\( f(2023) \\)."
+  },
+  {
+    "inquiries": [
+      "candidate-327",
+      "candidate-401"
+    ],
+    "method": "modular_powers",
+    "experience": "For powers modulo a divisor, reduce the bases first. Find a repeat cycle when needed, then combine the residues and reduce the final result.",
+    "usable": true,
+    "representative_question": "What is the remainder when \\( 2^{35} \\) is divided by 5?"
+  },
+  {
+    "inquiries": [
+      "candidate-106"
+    ],
+    "method": "geometric_sequence",
+    "experience": "For a geometric sequence, express each term as the first term times a power of the common ratio. Solve for all allowable ratios and check whether the target term depends on the choice.",
+    "usable": true,
+    "representative_question": "In the geometric sequence \\(a_1, a_2, a_3, \\ldots\\), each term after the first is found by multiplying the previous term by a constant ratio \\(r\\). If the first term \\(a_1 = 2\\) and the fifth term \\(a_5 = 162\\), find the third term \\(a_3\\)."
+  },
+  {
+    "inquiries": [
+      "candidate-150"
+    ],
+    "method": "floor_ceiling",
+    "experience": "For floor and ceiling, locate the input between consecutive integers. Floor takes the lower bound and ceiling the upper bound. At an integer both return that integer.",
+    "usable": true,
+    "representative_question": "What is the value of \\( \\left\\lfloor \\frac{123456}{875} \\right\\rfloor \\)?"
+  }
+]
